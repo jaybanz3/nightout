@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T00:11:46-05:00",
+  "updated": "2026-12-03T08:18:55-05:00",
   "events": [
     {
       "id": "hispanic-chamber-member-connections-2026-12-03-florida-blue",
@@ -193,6 +193,17 @@
       "source": "City of Orlando"
     },
     {
+      "id": "orlando-solar-bears-vs-cincinnati-cyclones-2026-12-06-kia-center",
+      "title": "Orlando Solar Bears vs. Cincinnati Cyclones",
+      "category": "fun",
+      "start": "2026-12-06T15:00:00-05:00",
+      "venue": "Kia Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://orlandosolarbearshockey.com/games/2026/12/06/cincinnati-cyclones",
+      "source": "Orlando Solar Bears"
+    },
+    {
       "id": "state-champs-2026-12-06-house-of-blues",
       "title": "State Champs: 10 Years of Around the World and Back",
       "category": "fun",
@@ -348,6 +359,17 @@
       "source": "Meetup"
     },
     {
+      "id": "orlando-magic-vs-chicago-bulls-2026-12-10-kia-center",
+      "title": "Orlando Magic vs. Chicago Bulls",
+      "category": "fun",
+      "start": "2026-12-10T19:00:00-05:00",
+      "venue": "Kia Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.kiacenter.com/events/detail/orlando-magic-vs-chicago-bulls-121026",
+      "source": "Kia Center"
+    },
+    {
       "id": "village-business-connector-2026-12-11-hearthstone-nona-lakes",
       "title": "Village Business Connector",
       "category": "business",
@@ -418,6 +440,17 @@
       "source": "Visit Orlando"
     },
     {
+      "id": "hall-of-fame-orlando-2026-12-12-kia-center",
+      "title": "Hall of Fame Orlando: UF vs GT and FAU vs VCU",
+      "category": "fun",
+      "start": "2026-12-12T12:00:00-05:00",
+      "venue": "Kia Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.kiacenter.com/events/detail/hall-of-fame-game-2026",
+      "source": "Kia Center"
+    },
+    {
       "id": "thornton-park-district-santacon-2026-12-12",
       "title": "Thornton Park District SantaCon",
       "category": "fun",
@@ -430,17 +463,6 @@
       "source": "City of Orlando"
     },
     {
-      "id": "violectric-holiday-show-2026-12-12-lake-eola",
-      "title": "14th Annual Violectric Holiday Show",
-      "category": "fun",
-      "start": "2026-12-12T19:00:00-05:00",
-      "venue": "Lake Eola Park",
-      "area": "Downtown Orlando",
-      "price": "Free",
-      "url": "https://www.downtownorlando.com/Fun/Events/Violectric-Holiday-Show-2026",
-      "source": "Downtown Orlando"
-    },
-    {
       "id": "holiday-movie-elf-2026-12-12-lake-eola",
       "title": "Holiday Movies at Lake Eola Park: Elf",
       "category": "fun",
@@ -450,6 +472,17 @@
       "price": "Free",
       "url": "https://www.orlando.gov/Events/Holiday-Movies-at-Lake-Eola-Park-Elf-2026",
       "source": "City of Orlando"
+    },
+    {
+      "id": "violectric-holiday-show-2026-12-12-lake-eola",
+      "title": "14th Annual Violectric Holiday Show",
+      "category": "fun",
+      "start": "2026-12-12T19:00:00-05:00",
+      "venue": "Lake Eola Park",
+      "area": "Downtown Orlando",
+      "price": "Free",
+      "url": "https://www.downtownorlando.com/Fun/Events/Violectric-Holiday-Show-2026",
+      "source": "Downtown Orlando"
     },
     {
       "id": "approximately-12-pubs-of-christmas-2026-12-12-mills-50",
@@ -521,6 +554,17 @@
       "source": "Meetup"
     },
     {
+      "id": "orlando-solar-bears-vs-jacksonville-icemen-2026-12-15-kia-center",
+      "title": "Orlando Solar Bears vs. Jacksonville Icemen",
+      "category": "fun",
+      "start": "2026-12-15T19:00:00-05:00",
+      "venue": "Kia Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.kiacenter.com/events/detail/orlando-solar-bears-vs-jacksonville-icemen-31",
+      "source": "Kia Center"
+    },
+    {
       "id": "kaleidoscope-polar-express-2026-12-16-luminary-green",
       "title": "Kaleidoscope 360° & Luminary Market-Movie Night: The Polar Express",
       "category": "fun",
@@ -531,6 +575,18 @@
       "price": "See link",
       "url": "https://www.orlando.gov/Events/Kaleidoscope-360-The-Polar-Express-2026",
       "source": "City of Orlando"
+    },
+    {
+      "id": "multi-vertical-business-networking-2026-12-16-selva-rosa",
+      "title": "Multi-Vertical Business Networking | Elevating Your Potential",
+      "category": "business",
+      "start": "2026-12-16T18:00:00-05:00",
+      "end": "2026-12-16T20:00:00-05:00",
+      "venue": "Selva Rosa Cocina & Bar",
+      "area": "Maitland",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/multi-vertical-business-networking-elevating-your-potential-orlando-tickets-2001005149267",
+      "source": "Eventbrite"
     },
     {
       "id": "ococ-christmas-party-2026-12-16-eola-view",
@@ -544,18 +600,6 @@
       "url": "https://www.orlandochamberofcommerce.com/event-detail-page.php?id=6902951",
       "image": "https://app.orlandochamberofcommerce.com/storage/events/01M8M33XMPJ0WX0QEF76BANZ4M.jpg",
       "source": "Orlando Chamber of Commerce"
-    },
-    {
-      "id": "multi-vertical-business-networking-2026-12-16-selva-rosa",
-      "title": "Multi-Vertical Business Networking | Elevating Your Potential",
-      "category": "business",
-      "start": "2026-12-16T18:00:00-05:00",
-      "end": "2026-12-16T20:00:00-05:00",
-      "venue": "Selva Rosa Cocina & Bar",
-      "area": "Maitland",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/multi-vertical-business-networking-elevating-your-potential-orlando-tickets-2001005149267",
-      "source": "Eventbrite"
     },
     {
       "id": "orlando-magic-vs-cleveland-cavaliers-2026-12-16-kia-center",
@@ -594,6 +638,17 @@
       "source": "Meetup"
     },
     {
+      "id": "faithtech-orlando-december-meetup-2026-12-17-ucf-bip",
+      "title": "FaithTech Orlando December Meetup",
+      "category": "business",
+      "start": "2026-12-17T18:30:00-05:00",
+      "end": "2026-12-17T20:30:00-05:00",
+      "venue": "UCF Business Incubation Program - Research Park",
+      "price": "Free",
+      "url": "https://www.eventbrite.com/e/faithtech-orlando-december-meetup-tickets-1993944747415",
+      "source": "Eventbrite"
+    },
+    {
       "id": "holiday-connections-for-a-cause-2026-12-17-debonair",
       "title": "Holiday Connections For a Cause",
       "category": "business",
@@ -618,6 +673,18 @@
       "source": "Live Nation"
     },
     {
+      "id": "orlando-solar-bears-vs-savannah-ghost-pirates-2026-12-17-kia-center",
+      "title": "Orlando Solar Bears vs. Savannah Ghost Pirates",
+      "category": "fun",
+      "start": "2026-12-17T19:00:00-05:00",
+      "venue": "Kia Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.kiacenter.com/events/detail/orlando-solar-bears-vs-savannah-ghost-pirates-16",
+      "image": "https://www.kiacenter.com/assets/img/AM-Matchup_SAV-4707ddd270.jpg",
+      "source": "Kia Center"
+    },
+    {
       "id": "patti-labelle-2026-12-17-dr-phillips",
       "title": "Patti LaBelle",
       "category": "fun",
@@ -627,6 +694,29 @@
       "price": "See link",
       "url": "https://www.drphillipscenter.org/show/patti-labelle-1dmr",
       "source": "Dr. Phillips Center"
+    },
+    {
+      "id": "helen-55-doolittle-twin-rova-2026-12-18-the-conduit",
+      "title": "Helen 55, Doolittle, and Twin Rova",
+      "category": "fun",
+      "start": "2026-12-18T19:00:00-05:00",
+      "venue": "The Conduit",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.livenation.com/event/rZ7HnEZ1AfuU4V/helen-55-letters-to-part-and-doolittle-in-orlando",
+      "source": "Live Nation"
+    },
+    {
+      "id": "david-bisbal-tour-eternos-2026-12-18-hard-rock-live",
+      "title": "David Bisbal - Tour Eternos 2026",
+      "category": "fun",
+      "start": "2026-12-18T20:00:00-05:00",
+      "end": "2026-12-18T22:00:00-05:00",
+      "venue": "Hard Rock Live Orlando",
+      "area": "Universal Orlando",
+      "price": "$59.50–$129.50",
+      "url": "https://www.livenation.com/event/17FOv0G65l6e4js/david-bisbal-tour-eternos-2026",
+      "source": "Live Nation"
     }
   ]
 }
