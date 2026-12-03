@@ -34,14 +34,17 @@ button{display:inline-flex;align-items:center;justify-content:center;min-height:
 .muted{color:var(--mute);font-size:13px}
 .err{color:var(--hot);font-size:14px;margin:8px 0 0}
 #status{min-height:1.4em}
+body.venue-report #siteStats{display:none}
+body.venue-report #venues>h2{display:none}
 </style>
 </head>
 <body>
 <main>
   <div class="logo">Night<i>Out</i> stats</div>
   <h1>Link hits</h1>
-  <p class="lead">Counts only — no names, emails, or device data. Today is Eastern Time.</p>
   <p class="muted" id="status">Loading…</p>
+  <div id="siteStats">
+  <p class="lead">Counts only — no names, emails, or device data. Today is Eastern Time.</p>
 
   <div class="grid">
     <div class="card">
@@ -92,6 +95,25 @@ button{display:inline-flex;align-items:center;justify-content:center;min-height:
         <thead><tr><th>Source</th><th class="n">Today</th><th class="n">All time</th></tr></thead>
         <tbody id="tapRows"></tbody>
       </table>
+    </div>
+  </section>
+
+  </div>
+
+  <section class="section" id="venues">
+    <h2>Venue reports</h2>
+    <p class="muted" id="venueIntro">Impressions (once per visit) and taps on Visit, Directions, and a clip play, for today (Eastern) and all time.</p>
+    <div class="card" id="venueCard">
+      <table>
+        <thead><tr><th>Venue</th><th class="n">Seen today</th><th class="n">Seen all time</th><th class="n">Taps today</th><th class="n">Taps all time</th></tr></thead>
+        <tbody id="venueRows"></tbody>
+      </table>
+      <p class="muted" id="venueEmpty" hidden>No venues in sponsors.json yet. Look up an id below, or add a sponsor and reload.</p>
+      <form id="venueLookup" style="margin-top:14px">
+        <input name="venue" maxlength="40" placeholder="Venue id, e.g. demo-venue" aria-label="Venue id">
+        <button type="submit">Show report</button>
+      </form>
+      <p class="muted" id="venueLink" hidden></p>
     </div>
   </section>
 
@@ -181,7 +203,121 @@ document.getElementById("lookup").addEventListener("submit",async e=>{
   msg.hidden=true;
   await refresh(s);
 });
-refresh();
+
+async function venueCounts(id){
+  const d=day();
+  const kinds=["imp","link","maps","play"];
+  const keys=[];
+  kinds.forEach(k=>{keys.push("sp-"+id+"-"+k);keys.push("sp-"+id+"-"+k+"-"+d)});
+  const vals=await Promise.all(keys.map(getCount));
+  const out={};
+  kinds.forEach((k,i)=>{
+    out[k+"All"]=vals[i*2];
+    out[k+"Today"]=vals[i*2+1];
+  });
+  out.tapsAll=(out.linkAll||0)+(out.mapsAll||0)+(out.playAll||0);
+  out.tapsToday=(out.linkToday||0)+(out.mapsToday||0)+(out.playToday||0);
+  return out;
+}
+function venueRow(name,c){
+  const tr=document.createElement("tr");
+  tr.innerHTML="<td></td><td class='n'></td><td class='n'></td><td class='n'></td><td class='n'></td>";
+  tr.cells[0].textContent=name;
+  tr.cells[1].textContent=fmt(c.impToday);
+  tr.cells[2].textContent=fmt(c.impAll);
+  tr.cells[3].textContent=fmt(c.tapsToday);
+  tr.cells[4].textContent=fmt(c.tapsAll);
+  return tr;
+}
+function detailBlock(title,c){
+  const wrap=document.createElement("div");
+  wrap.className="grid";
+  wrap.style.marginTop="12px";
+  const cells=[
+    ["Seen today",c.impToday],["Seen all time",c.impAll],
+    ["Visit taps today",c.linkToday],["Visit taps all time",c.linkAll],
+    ["Directions today",c.mapsToday],["Directions all time",c.mapsAll],
+    ["Clip plays today",c.playToday],["Clip plays all time",c.playAll]
+  ];
+  cells.forEach(([label,val])=>{
+    const card=document.createElement("div");card.className="card";
+    const h=document.createElement("h2");h.textContent=label;
+    const n=document.createElement("div");n.className="num";n.textContent=fmt(val);
+    card.append(h,n);wrap.appendChild(card);
+  });
+  return wrap;
+}
+function reportUrl(id){
+  const u=new URL(location.href);
+  u.search="?venue="+encodeURIComponent(id);
+  u.hash="";
+  return u.toString();
+}
+async function loadSponsors(){
+  try{
+    const r=await fetch("sponsors.json?t="+Date.now(),{cache:"no-store"});
+    if(!r.ok)return {sponsors:[]};
+    return await r.json();
+  }catch(e){return {sponsors:[]}}
+}
+async function renderVenues(focusId){
+  const pack=await loadSponsors();
+  const list=Array.isArray(pack.sponsors)?pack.sponsors:[];
+  const rows=document.getElementById("venueRows");
+  const empty=document.getElementById("venueEmpty");
+  const intro=document.getElementById("venueIntro");
+  const card=document.getElementById("venueCard");
+  const status=document.getElementById("status");
+  rows.textContent="";
+  const focus=slug(focusId||"");
+  if(focus){
+    document.body.classList.add("venue-report");
+    const h=document.querySelector("h1");
+    const name=(list.find(s=>slug(s.id||s.name)===focus)||{}).name||focus;
+    if(h)h.textContent="Report for "+name;
+    intro.textContent="Your NightOut numbers only — today (Eastern) and all time. Opening this page does not add a view.";
+    const c=await venueCounts(focus);
+    rows.appendChild(venueRow(name,c));
+    empty.hidden=true;
+    const old=card.querySelector(".venue-detail");
+    if(old)old.remove();
+    const detail=detailBlock(name,c);
+    detail.classList.add("venue-detail");
+    card.insertBefore(detail, card.querySelector("#venueLookup"));
+    status.textContent="Updated for "+day()+" (Eastern).";
+    document.getElementById("venueLink").hidden=false;
+    document.getElementById("venueLink").innerHTML="Share this report: <code></code>";
+    document.getElementById("venueLink").querySelector("code").textContent=reportUrl(focus);
+    return;
+  }
+  const ids=[];
+  for(const s of list){
+    const id=slug(s.id||s.name);
+    if(!id||ids.includes(id))continue;
+    ids.push({id,name:s.name||id});
+  }
+  if(!ids.length){
+    empty.hidden=false;
+  }else{
+    empty.hidden=true;
+    for(const v of ids){
+      rows.appendChild(venueRow(v.name, await venueCounts(v.id)));
+    }
+  }
+}
+document.getElementById("venueLookup").addEventListener("submit",e=>{
+  e.preventDefault();
+  const id=slug(new FormData(e.target).get("venue"));
+  if(!id)return;
+  const link=document.getElementById("venueLink");
+  link.hidden=false;
+  const url=reportUrl(id);
+  link.innerHTML="Venue report link: <a></a>";
+  const a=link.querySelector("a");a.href=url;a.textContent=url;
+  renderVenues(id);
+});
+const venueParam=slug(new URLSearchParams(location.search).get("venue")||"");
+Promise.all([refresh(), renderVenues(venueParam)]);
 </script>
 </body>
 </html>

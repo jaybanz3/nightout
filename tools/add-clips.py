@@ -21,9 +21,16 @@ What it does:
   - Writes clips/tonight-1.mp4 as the newest, shifts older clips down, keeps 4
   - Updates clips.json so the page picks them up without editing HTML
 
+clips.json may list a clip as a path string, or as an object:
+  { "src": "clips/tonight-2.mp4", "sponsored": true, "venue": "Venue name", "sponsorId": "venue-id" }
+Sponsored clips stay unlocked on the page and show a "Sponsored · venue" tag.
+This script keeps those flags when a clip is shifted down the row. To mark a
+clip as sponsored, edit clips.json after running this (or add the fields
+before you run it). Featured tonight cards live in sponsors.json, not here.
+
 It prints the files that changed so they can be pushed with the GitHub
-connector. It does not push, and it does not touch events.json or raw-clip*.
-Inbox files are left in place (Drive is the upload inbox).
+connector. It does not push, and it does not touch events.json, sponsors.json,
+or raw-clip*. Inbox files are left in place (Drive is the upload inbox).
 """
 from __future__ import annotations
 
@@ -138,25 +145,43 @@ def list_inbox(inbox: Path) -> list[Path]:
     return files
 
 
-def load_playlist(site: Path) -> list[Path]:
+def clip_src(item) -> str:
+    if isinstance(item, str):
+        return item
+    if isinstance(item, dict):
+        return str(item.get("src") or item.get("clip") or "")
+    return ""
+
+
+def clip_meta(item) -> dict:
+    if not isinstance(item, dict):
+        return {}
+    return {k: v for k, v in item.items() if k not in ("src", "clip") and v not in (None, "")}
+
+
+def load_playlist(site: Path) -> list[tuple[Path, dict]]:
     clips_dir = site / "clips"
     manifest = site / "clips.json"
-    paths: list[Path] = []
+    items: list[tuple[Path, dict]] = []
+    seen: set[Path] = set()
     if manifest.exists():
         try:
             data = json.loads(manifest.read_text())
             for item in data.get("clips") or []:
-                if not isinstance(item, str):
+                rel = clip_src(item)
+                if rel.startswith("./"):
+                    rel = rel[2:]
+                if not rel:
                     continue
-                rel = item[2:] if item.startswith("./") else item
                 path = site / rel
-                if path.exists() and path not in paths:
-                    paths.append(path)
+                if path.exists() and path not in seen:
+                    seen.add(path)
+                    items.append((path, clip_meta(item)))
         except json.JSONDecodeError:
             pass
-    if not paths and clips_dir.exists():
-        paths = sorted(clips_dir.glob("tonight-*.mp4"))
-    return paths
+    if not items and clips_dir.exists():
+        items = [(path, {}) for path in sorted(clips_dir.glob("tonight-*.mp4"))]
+    return items
 
 
 def main() -> int:
@@ -205,26 +230,30 @@ def main() -> int:
         existing = load_playlist(site)
         # If an existing file is also being replaced as a new encode, keep the new one only.
         incoming_names = {p.name for p in incoming}
-        existing = [p for p in existing if p.name not in incoming_names]
+        existing = [(path, meta) for path, meta in existing if path.name not in incoming_names]
 
         # Build final source list: newest encodes first, then previous playlist, cap at keep.
         # Copy everything into a stage folder, then swap into tonight-N.mp4.
-        final_sources: list[tuple[Path, str]] = []
+        # Each entry is (src_path, note, extra clips.json fields to preserve).
+        final_sources: list[tuple[Path, str, dict]] = []
         for meta in staged_new:
-            final_sources.append((meta["dest"], f"new from {meta['src'].name} ({meta['kind']} {meta['src_size']})"))
-        for old in existing:
-            final_sources.append((old, f"shifted from {old.relative_to(site) if site in old.parents else old}"))
+            final_sources.append((meta["dest"], f"new from {meta['src'].name} ({meta['kind']} {meta['src_size']})", {}))
+        for old, extra in existing:
+            rel = old.relative_to(site) if site in old.parents else old
+            final_sources.append((old, f"shifted from {rel}", extra))
         final_sources = final_sources[: args.keep]
 
         stage = tmp / "out"
         stage.mkdir()
         written: list[Path] = []
         notes: list[str] = []
-        for i, (src, note) in enumerate(final_sources, 1):
+        preserved: list[dict] = []
+        for i, (src, note, extra) in enumerate(final_sources, 1):
             dest = stage / f"tonight-{i}.mp4"
             shutil.copy2(src, dest)
             written.append(dest)
             notes.append(f"clips/tonight-{i}.mp4  ({note})")
+            preserved.append(extra)
 
         # Replace live tonight-*.mp4 with the staged set.
         for old in clips_dir.glob("tonight-*.mp4"):
@@ -232,7 +261,15 @@ def main() -> int:
         for dest in written:
             shutil.copy2(dest, clips_dir / dest.name)
 
-    playlist = [f"clips/tonight-{i}.mp4" for i in range(1, len(final_sources) + 1)]
+    playlist = []
+    for i, extra in enumerate(preserved, 1):
+        src = f"clips/tonight-{i}.mp4"
+        if extra:
+            entry = {"src": src}
+            entry.update(extra)
+            playlist.append(entry)
+        else:
+            playlist.append(src)
     manifest = site / "clips.json"
     manifest.write_text(json.dumps({"clips": playlist}, indent=2) + "\n")
 

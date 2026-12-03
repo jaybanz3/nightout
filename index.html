@@ -93,6 +93,12 @@ footer{padding:44px 20px 110px;color:var(--mute);font-size:13px}
 .event-tag{display:inline-flex;align-self:start;margin-bottom:2px;padding:2px 10px;border-radius:999px;border:1px solid var(--line);font-size:12px;font-weight:700;color:var(--mute)}
 #teaser .btn{margin-top:16px}
 @media (max-width:380px){.tabs button{font-size:13px;padding:0 2px}}
+#featured{scroll-margin-top:120px}#featured .card{display:grid;gap:4px;scroll-margin-top:120px}#featured .event-tag{justify-self:start}
+#featured .btns{margin-top:14px}
+.sponsor-media{margin-top:12px;border-radius:14px;overflow:hidden;background:var(--line);aspect-ratio:16/9;position:relative}
+.sponsor-media video,.sponsor-media img{width:100%;height:100%;object-fit:cover;display:block}
+.clip-sponsor{position:absolute;left:8px;top:8px;z-index:3;padding:2px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.4);background:rgba(26,16,48,.55);color:#fff;font-size:12px;font-weight:700;pointer-events:none}
+
 
 body.is-locked .gate-body{filter:blur(12px);pointer-events:none;user-select:none;-webkit-user-select:none;max-height:240px;overflow:hidden}
 body.is-locked .clips-gate .clip{user-select:none;-webkit-user-select:none}
@@ -134,6 +140,8 @@ body.is-unlocked .gate-body{max-height:none;overflow:visible;filter:none;pointer
     <a class="btn hero-watch" id="heroWatch" href="https://square.link/u/WXuFJm6o">Watch 5 minutes — $2</a>
     <button class="btn alt" type="button" data-go="book">Request a table</button>
   </div>
+
+  <section id="featured" aria-labelledby="featured-h"></section>
 
   <section id="tonight" aria-labelledby="t-h">
     <div class="card">
@@ -284,7 +292,41 @@ function trackRedeem(){
   const src=trackSource(),day=trackDay();
   return trackHits(["redeem","redeem-"+day,"rd-"+src,"rd-"+src+"-"+day]);
 }
-window.NightOutTrack={visit:trackVisit,unlock:trackUnlock,redeem:trackRedeem,source:trackSource,enabled:trackEnabled,day:trackDay};
+function trackSponsor(id,kind){
+  if(!trackEnabled()||!id)return Promise.resolve(null);
+  const key=trackSlug(id);
+  if(!key)return Promise.resolve(null);
+  const day=trackDay();
+  const action=trackSlug(kind)||"tap";
+  return trackHits(["sp-"+key+"-"+action,"sp-"+key+"-"+action+"-"+day]);
+}
+function trackSponsorImp(id){
+  if(!trackEnabled()||!id)return Promise.resolve(null);
+  const key=trackSlug(id);
+  if(!key)return Promise.resolve(null);
+  try{
+    const sk="nightout-sp-imp-"+key;
+    if(sessionStorage.getItem(sk))return Promise.resolve(null);
+    sessionStorage.setItem(sk,"1");
+  }catch(e){}
+  return trackSponsor(key,"imp");
+}
+function armSponsorTap(el,id,kind){
+  if(!el||!id)return;
+  el.addEventListener("click",()=>{trackSponsor(id,kind);});
+}
+function armSponsorPlay(el,id){
+  if(!el||!id)return;
+  el.addEventListener("pointerdown",()=>{
+    try{
+      const sk="nightout-sp-play-"+id;
+      if(sessionStorage.getItem(sk))return;
+      sessionStorage.setItem(sk,"1");
+    }catch(e){}
+    trackSponsor(id,"play");
+  });
+}
+window.NightOutTrack={visit:trackVisit,unlock:trackUnlock,redeem:trackRedeem,sponsor:trackSponsor,sponsorImp:trackSponsorImp,source:trackSource,enabled:trackEnabled,day:trackDay};
 const PASS_KEY="nightout-watch-pass";
 const PASS_MS=5*60*1000;
 const PASS_EXPIRED_KEY="nightout-watch-expired";
@@ -399,15 +441,28 @@ function makeUnlock(){
     const v=e.target;
     if(e.isIntersecting){v.play().catch(()=>{})}else{v.pause()}
   }),{threshold:.4});
+  function clipSrcOk(u){
+    return typeof u==="string"&&(u.indexOf("https://")===0||u.indexOf("/_blob/")===0||u.indexOf("clips/")===0);
+  }
+  function normalizeClip(item){
+    if(typeof item==="string")return{src:item,sponsored:false,venue:"",sponsorId:""};
+    if(!item||typeof item!=="object")return{src:"",sponsored:false,venue:"",sponsorId:""};
+    const src=item.src||item.clip||item.url||"";
+    const sponsored=item.sponsored===true||item.sponsored==="true"||!!item.sponsorId||item.tier==="sponsored";
+    return{src:src,sponsored:sponsored,venue:item.venue||item.name||"",sponsorId:trackSlug(item.sponsorId||item.id||""),playTracked:false};
+  }
   function renderClipRow(){
     const box=document.getElementById("clips");
     const row=document.getElementById("clipsRow");
     if(!box||!row||row.dataset.ready)return;
     row.dataset.ready="1";
-    const n=Math.max(CONFIG.clips.length,3);
-    let gate=null,gateBody=null;
+    const list=CONFIG.clips.map(normalizeClip);
+    const n=Math.max(list.length,3);
+    let gate=null,gateBody=null,locked=false;
     for(let i=0;i<n;i++){
-      if(i===1&&!gate){
+      const item=list[i]||{src:"",sponsored:false};
+      const isFree=i===0||item.sponsored;
+      if(!isFree&&!gate){
         gate=document.createElement("div");
         gate.className="gate clips-gate";
         gate.setAttribute("data-gate","clips");
@@ -415,14 +470,20 @@ function makeUnlock(){
         gateBody.className="gate-body clips";
         gate.appendChild(gateBody);
         row.appendChild(gate);
+        locked=true;
       }
       const d=document.createElement("div");d.className="clip";
-      const u=CONFIG.clips[i];
-      if(typeof u==="string"&&(u.indexOf("https://")===0||u.indexOf("/_blob/")===0||u.indexOf("clips/")===0)){
-        const v=document.createElement("video");v.src=u;v.muted=true;v.loop=true;v.playsInline=true;v.setAttribute("playsinline","");v.preload="metadata";
-        if(i===0)v.autoplay=true;
+      if(clipSrcOk(item.src)){
+        const v=document.createElement("video");v.src=item.src;v.muted=true;v.loop=true;v.playsInline=true;v.setAttribute("playsinline","");v.preload="metadata";
+        if(isFree)v.autoplay=true;
         io.observe(v);d.appendChild(v);
-        if(i>0){
+        if(item.sponsored){
+          const tag=document.createElement("span");
+          tag.className="clip-sponsor";
+          tag.textContent=item.venue?("Sponsored · "+item.venue):"Sponsored";
+          d.appendChild(tag);
+          if(item.sponsorId) armSponsorPlay(v,item.sponsorId);
+        }else if(!isFree){
           const lock=document.createElement("a");
           lock.className="clip-lock";
           lock.href=CONFIG.passLink;
@@ -431,7 +492,7 @@ function makeUnlock(){
           d.appendChild(lock);
         }
       }else{d.textContent="Clip coming tonight"}
-      (i===0||!gateBody?box:gateBody).appendChild(d);
+      (isFree||!gateBody?box:gateBody).appendChild(d);
     }
     if(gate){
       const u=makeUnlock();
@@ -440,15 +501,92 @@ function makeUnlock(){
     }
     document.querySelectorAll("[data-gate]:not(.clips-gate)").forEach(g=>{if(!g.querySelector(".unlock"))g.appendChild(makeUnlock())});
   }
+  function sponsorActive(s,today){
+    if(!s||!s.name)return false;
+    const start=(s.start||"").slice(0,10);
+    const end=(s.end||"").slice(0,10);
+    if(start&&today<start)return false;
+    if(end&&today>end)return false;
+    return true;
+  }
+  function renderFeatured(pack){
+    const host=document.getElementById("featured");
+    if(!host)return;
+    host.textContent="";
+    const advertise=(pack&&pack.advertise)||"#advertise";
+    const today=new Date().toLocaleDateString("en-CA",{timeZone:"America/New_York"});
+    const items=(pack&&Array.isArray(pack.sponsors)?pack.sponsors:[]).filter(s=>sponsorActive(s,today));
+    const featured=items.filter(s=>{
+      const tier=String(s.tier||"featured").toLowerCase();
+      return tier==="featured"||tier==="standard"||tier==="";
+    });
+    if(!featured.length){
+      const card=document.createElement("div");card.className="card";
+      const h=document.createElement("h2");h.id="featured-h";h.textContent="Your venue here";
+      const p=document.createElement("p");p.className="mute";p.textContent="Advertise on NightOut";
+      const btns=document.createElement("div");btns.className="btns";
+      const a=document.createElement("a");a.className="btn alt";a.href=advertise;a.textContent="Advertise on NightOut";
+      btns.appendChild(a);
+      card.append(h,p,btns);
+      host.appendChild(card);
+      return;
+    }
+    featured.forEach((s,i)=>{
+      const id=trackSlug(s.id||s.name);
+      const card=document.createElement("div");card.className="card";
+      const tag=document.createElement("span");tag.className="event-tag";tag.textContent="Sponsored";
+      const h=document.createElement("h2");if(i===0)h.id="featured-h";h.textContent=s.name;
+      const kicker=document.createElement("p");kicker.className="event-when";kicker.textContent="Featured tonight";
+      const line=document.createElement("p");line.className="mute";line.textContent=s.tagline||"";
+      card.append(tag,kicker,h);
+      if(s.tagline)card.appendChild(line);
+      const mediaSrc=s.clip||s.image||"";
+      if(mediaSrc){
+        const wrap=document.createElement("div");wrap.className="sponsor-media";
+        if(/\.mp4($|\?)/i.test(mediaSrc)||mediaSrc.indexOf("clips/")===0){
+          const v=document.createElement("video");v.src=mediaSrc;v.muted=true;v.loop=true;v.playsInline=true;v.setAttribute("playsinline","");v.preload="metadata";v.setAttribute("autoplay","");
+          io.observe(v);
+          if(id) armSponsorPlay(v,id);
+          wrap.appendChild(v);
+        }else{
+          const img=document.createElement("img");img.src=mediaSrc;img.alt="";wrap.appendChild(img);
+        }
+        card.appendChild(wrap);
+      }
+      const btns=document.createElement("div");btns.className="btns";
+      if(s.mapsUrl){
+        const maps=document.createElement("a");maps.className="btn";maps.href=s.mapsUrl;maps.target="_blank";maps.rel="noopener";maps.textContent="Directions";
+        armSponsorTap(maps,id,"maps");
+        btns.appendChild(maps);
+      }
+      if(s.url){
+        const link=document.createElement("a");link.className="btn alt";link.href=s.url;link.target="_blank";link.rel="noopener";link.textContent="Visit";
+        armSponsorTap(link,id,"link");
+        btns.appendChild(link);
+      }
+      if(btns.childElementCount)card.appendChild(btns);
+      host.appendChild(card);
+      if(id)trackSponsorImp(id);
+    });
+  }
   (async()=>{
+    let sponsorPack={advertise:"#advertise",sponsors:[]};
     try{
-      const r=await fetch("clips.json?t="+Date.now(),{cache:"no-store"});
-      if(r.ok){
-        const d=await r.json();
+      const [clipsRes,spRes]=await Promise.all([
+        fetch("clips.json?t="+Date.now(),{cache:"no-store"}),
+        fetch("sponsors.json?t="+Date.now(),{cache:"no-store"})
+      ]);
+      if(clipsRes.ok){
+        const d=await clipsRes.json();
         if(d&&Array.isArray(d.clips)&&d.clips.length) CONFIG.clips=d.clips;
+      }
+      if(spRes.ok){
+        const d=await spRes.json();
+        if(d&&typeof d==="object") sponsorPack=d;
       }
     }catch(e){}
     renderClipRow();
+    renderFeatured(sponsorPack);
   })();
 })();
 async function send(kind,form,msg){
