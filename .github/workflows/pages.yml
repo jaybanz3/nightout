@@ -26,9 +26,13 @@ jobs:
           set -euo pipefail
           mkdir -p _site/clips
           cp index.html _site/
+          if [ -f stats.html ]; then cp stats.html _site/; fi
+          if [ -f clips.json ]; then cp clips.json _site/; fi
+          if [ -f sponsors.json ]; then cp sponsors.json _site/; fi
           if [ -f .nojekyll ]; then cp .nojekyll _site/; fi
           if [ -f README.md ]; then cp README.md _site/; fi
           # Ship encoded clips only; never raw phone footage or base64 upload parts
+          # Do not copy events.json — the page fetches Brax's feed from GitHub raw
           find clips -maxdepth 1 -type f -name 'tonight-*.mp4' -exec cp {} _site/clips/ \;
       - uses: actions/upload-pages-artifact@v3
         with:
