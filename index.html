@@ -23,8 +23,14 @@ body.is-locked .pass-bar{display:flex}
 .pass-bar-copy p{margin:3px 0 0;font-size:13px;line-height:1.3;opacity:.95}
 .pass-bar .btn{flex:0 0 auto;min-height:44px;padding:0 16px;background:#fff;color:#d8206f;border-color:#fff;font-size:15px;white-space:nowrap}
 .pass-bar .btn:focus-visible{outline-color:#fff}
-.pass-chip{display:none;margin:0;padding:6px 12px;border-radius:999px;border:1px solid color-mix(in srgb,var(--hot) 35%,var(--line));background:color-mix(in srgb,var(--hot) 14%,var(--card));color:var(--hot);font:700 12px/1.2 "DM Sans",system-ui,sans-serif;white-space:nowrap}
-body.is-unlocked .pass-chip{display:inline-flex;align-items:center;font-variant-numeric:tabular-nums;letter-spacing:.01em}
+.pass-chip,.member-chip{display:none;margin:0;padding:6px 12px;border-radius:999px;border:1px solid color-mix(in srgb,var(--hot) 35%,var(--line));background:color-mix(in srgb,var(--hot) 14%,var(--card));color:var(--hot);font:700 12px/1.2 "DM Sans",system-ui,sans-serif;white-space:nowrap}
+body.is-unlocked .pass-chip,body.is-member .member-chip{display:inline-flex;align-items:center}
+body.is-unlocked .pass-chip{font-variant-numeric:tabular-nums;letter-spacing:.01em}
+.header-chips{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.join-bar-cta{display:none;box-sizing:border-box;max-width:640px;width:calc(100% - 40px);margin:10px auto 0;font-size:14px;line-height:1.35;color:var(--mute)}
+body.is-locked:not(.is-member) .join-bar-cta{display:block}
+.join-bar-cta a{color:var(--hot);font-weight:700;text-decoration:none}
+#join{scroll-margin-top:120px}body.is-member #join-h,body.is-member #joinLead,body.is-member #joinForm{display:none}#joinIn .join-in-h{margin:8px 0 0;font:800 28px/1.1 "Bricolage Grotesque","DM Sans",system-ui,sans-serif;letter-spacing:-.03em}#join .mute.inline,#join label .mute{display:inline;margin:0;font-size:13px}
 @media (max-width:360px){.pass-bar{flex-wrap:wrap}.pass-bar .btn{width:100%}}
 body{background:
   radial-gradient(1200px 480px at 50% -40px,color-mix(in srgb,var(--hot) 16%,transparent),transparent 70%),
@@ -124,7 +130,7 @@ body.is-unlocked .gate-body{max-height:none;overflow:visible;filter:none;pointer
 </style>
 </head>
 <body class="is-locked">
-<header><span class="logo">Night<i>Out</i></span><p class="pass-chip" id="passChip" aria-live="polite">Watching: 5:00 left</p></header>
+<header><span class="logo">Night<i>Out</i></span><div class="header-chips"><p class="member-chip" id="memberChip">Member</p><p class="pass-chip" id="passChip" aria-live="polite">Watching: 5:00 left</p></div></header>
 <aside class="pass-bar" id="passBar" aria-label="Watch for $2">
   <div class="pass-bar-copy">
     <strong id="passBarTitle">5 minutes of the night: $2</strong>
@@ -132,6 +138,7 @@ body.is-unlocked .gate-body{max-height:none;overflow:visible;filter:none;pointer
   </div>
   <a class="btn" id="passBarBtn" href="https://square.link/u/WXuFJm6o">Watch for $2</a>
 </aside>
+<p class="join-bar-cta" id="joinBarCta"><a href="#join">Join NightOut, it’s free</a> — first look at where the party’s at.</p>
 <main>
   <div class="view on" id="v-tonight">
   <h1>Orlando is out. Watch it first.</h1>
@@ -152,6 +159,33 @@ body.is-unlocked .gate-body{max-height:none;overflow:visible;filter:none;pointer
       <div class="clips-row" id="clipsRow"><div class="clips" id="clips"></div></div>
       <button class="btn alt" id="share" type="button">Share tonight</button>
       <p class="msg" id="shareMsg" role="status"></p>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="join-h">
+    <div class="card">
+      <h2 id="join-h">Join NightOut, it’s free.</h2>
+      <p class="mute" id="joinLead">The night moves fast. Members get a first look at where the party’s at, picks texted or emailed, and early access when paid member perks drop.</p>
+      <form id="joinForm" action="https://formsubmit.co/67ac10a857a1b6db10b9fe698495a747" method="POST">
+        <input type="hidden" name="_subject" value="New NightOut member">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_next" id="joinNext" value="https://jaybanz3.github.io/nightout/?joined=1">
+        <input type="hidden" name="kind" value="member">
+        <label><span>First name <span class="mute">(optional)</span></span><input name="name" autocomplete="given-name" maxlength="80"></label>
+        <div class="two">
+          <label>Email<input name="email" type="email" autocomplete="email" inputmode="email"></label>
+          <label>Phone<input name="phone" type="tel" autocomplete="tel" inputmode="tel"></label>
+        </div>
+        <p class="mute">Email or phone — one is enough.</p>
+        <button class="btn" type="submit">Join free</button>
+        <p class="msg" id="joinMsg" role="status"></p>
+      </form>
+      <div id="joinIn" hidden>
+        <p class="member-chip" id="joinInChip">Member</p>
+        <h2 class="join-in-h">You’re in.</h2>
+        <p class="mute">We’ll send the picks when the night is worth leaving the house for.</p>
+      </div>
     </div>
   </section>
 
@@ -326,7 +360,13 @@ function armSponsorPlay(el,id){
     trackSponsor(id,"play");
   });
 }
-window.NightOutTrack={visit:trackVisit,unlock:trackUnlock,redeem:trackRedeem,sponsor:trackSponsor,sponsorImp:trackSponsorImp,source:trackSource,enabled:trackEnabled,day:trackDay};
+function trackMemberJoin(){
+  if(!trackEnabled())return Promise.resolve();
+  const src=trackSource();
+  const day=trackDay();
+  return trackHits(["member-join","member-join-"+day,"mj-"+src,"mj-"+src+"-"+day]);
+}
+window.NightOutTrack={visit:trackVisit,unlock:trackUnlock,redeem:trackRedeem,sponsor:trackSponsor,sponsorImp:trackSponsorImp,member:trackMemberJoin,source:trackSource,enabled:trackEnabled,day:trackDay};
 const PASS_KEY="nightout-watch-pass";
 const PASS_MS=5*60*1000;
 const PASS_EXPIRED_KEY="nightout-watch-expired";
@@ -392,6 +432,7 @@ function applyPass(){
   }else if(passTick){
     clearInterval(passTick);passTick=null;
   }
+  if(typeof applyMember==="function")applyMember();
 }
 function tickPass(){
   const ms=passRemaining();
@@ -417,16 +458,53 @@ function makeUnlock(){
   box.append(h,p,a,b,note);
   return box;
 }
+const MEMBER_KEY="nightout-member";
+function isMember(){
+  try{return localStorage.getItem(MEMBER_KEY)==="1"}catch(e){return false}
+}
+function markMember(){
+  try{localStorage.setItem(MEMBER_KEY,"1")}catch(e){}
+}
+function applyMember(){
+  const on=isMember();
+  document.body.classList.toggle("is-member",on);
+  const joined=document.getElementById("joinIn");
+  if(joined)joined.hidden=!on;
+  const cta=document.getElementById("joinBarCta");
+  if(cta){
+    if(!hasPass()&&wasExpired()){
+      cta.innerHTML="<a href=\"#join\">Join free</a> — we’ll tell you where it’s going.";
+    }else{
+      cta.innerHTML="<a href=\"#join\">Join NightOut, it’s free</a> — first look at where the party’s at.";
+    }
+  }
+}
+function joinNextUrl(){
+  const u=new URL(location.href);
+  u.searchParams.delete("pass");
+  u.searchParams.set("joined","1");
+  u.hash="";
+  return u.toString();
+}
 (function claimPassFromUrl(){
   const params=new URLSearchParams(location.search);
   if(params.get("pass")==="paid"){
     grantPass();
     window.NightOutTrack.lastRedeem=trackRedeem();
     params.delete("pass");
-    const q=params.toString();
+  }
+  if(params.get("joined")==="1"){
+    const already=isMember();
+    markMember();
+    if(!already) window.NightOutTrack.lastMember=trackMemberJoin();
+    params.delete("joined");
+  }
+  const q=params.toString();
+  if(location.search!==(q?"?"+q:"")){
     history.replaceState(null,"",location.pathname+(q?"?"+q:"")+location.hash);
   }
   applyPass();
+  applyMember();
   window.NightOutTrack.ready=trackVisit();
 })();
 (function(){
@@ -617,6 +695,24 @@ document.getElementById("share").addEventListener("click",async()=>{
 });
 document.getElementById("bookForm").addEventListener("submit",e=>{e.preventDefault();send("booking",e.target,document.getElementById("bookMsg"))});
 document.getElementById("listForm").addEventListener("submit",e=>{e.preventDefault();send("list",e.target,document.getElementById("listMsg"))});
+document.getElementById("joinForm").addEventListener("submit",e=>{
+  const form=e.target;
+  const email=(form.email.value||"").trim();
+  const phone=(form.phone.value||"").trim();
+  const msg=document.getElementById("joinMsg");
+  if(!email&&!phone){
+    e.preventDefault();
+    if(msg)msg.textContent="Add an email or a phone number.";
+    return;
+  }
+  if(email&&!form.email.checkValidity()){
+    e.preventDefault();
+    if(msg)msg.textContent="That email doesn’t look right.";
+    return;
+  }
+  const next=document.getElementById("joinNext");
+  if(next)next.value=joinNextUrl();
+});
 
 (function(){
   const FEED="https://raw.githubusercontent.com/jaybanz3/nightout/main/events.json";

@@ -71,6 +71,14 @@ body.venue-report #venues>h2{display:none}
       <h2>Passes all time</h2>
       <div class="num" id="redeemAll">—</div>
     </div>
+    <div class="card">
+      <h2>Members today</h2>
+      <div class="num" id="memberToday">—</div>
+    </div>
+    <div class="card">
+      <h2>Members all time</h2>
+      <div class="num" id="memberAll">—</div>
+    </div>
   </div>
 
   <section class="section">
@@ -94,6 +102,16 @@ body.venue-report #venues>h2{display:none}
       <table>
         <thead><tr><th>Source</th><th class="n">Today</th><th class="n">All time</th></tr></thead>
         <tbody id="tapRows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Member signups by link</h2>
+    <div class="card">
+      <table>
+        <thead><tr><th>Source</th><th class="n">Today</th><th class="n">All time</th></tr></thead>
+        <tbody id="memberRows"></tbody>
       </table>
     </div>
   </section>
@@ -171,13 +189,21 @@ async function loadTaps(keys, tbody){
     tbody.appendChild(row(LABELS[key]||("ref="+key), today, all));
   }
 }
+async function loadMembers(keys, tbody){
+  tbody.textContent="";
+  const d=day();
+  for(const key of keys){
+    const [all,today]=await Promise.all([getCount("mj-"+key),getCount("mj-"+key+"-"+d)]);
+    tbody.appendChild(row(LABELS[key]||("ref="+key), today, all));
+  }
+}
 async function refresh(extra){
   const status=document.getElementById("status");
   const d=day();
   status.textContent="Loading…";
-  const [vAll,vToday,uAll,uToday,rAll,rToday]=await Promise.all([
+  const [vAll,vToday,uAll,uToday,rAll,rToday,mAll,mToday]=await Promise.all([
     getCount("visits"),getCount("visits-"+d),getCount("unlock"),getCount("unlock-"+d),
-    getCount("redeem"),getCount("redeem-"+d)
+    getCount("redeem"),getCount("redeem-"+d),getCount("member-join"),getCount("member-join-"+d)
   ]);
   if(vAll===null&&uAll===null){
     status.textContent="Couldn’t load counts. Check your connection and try again.";
@@ -189,10 +215,13 @@ async function refresh(extra){
   document.getElementById("unlockToday").textContent=fmt(uToday);
   document.getElementById("redeemAll").textContent=fmt(rAll);
   document.getElementById("redeemToday").textContent=fmt(rToday);
+  document.getElementById("memberAll").textContent=fmt(mAll);
+  document.getElementById("memberToday").textContent=fmt(mToday);
   const refs=REFS.slice();
   if(extra&&!refs.includes(extra))refs.push(extra);
   await loadRefs(refs, document.getElementById("refRows"));
   await loadTaps(refs, document.getElementById("tapRows"));
+  await loadMembers(refs, document.getElementById("memberRows"));
   status.textContent="Updated for "+d+" (Eastern).";
 }
 document.getElementById("lookup").addEventListener("submit",async e=>{
