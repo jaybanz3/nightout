@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NightOut stats</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f8f4fc;--card:#fff;--ink:#1a1030;--mute:#5d5278;--line:#e1d8ee;--hot:#d8206f;--hot-ink:#fff;--glow:#6c4dff;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#140e26;--card:#1e1636;--ink:#f4eeff;--mute:#b3a6d1;--line:#33284f;--hot:#ff4f9a;--hot-ink:#1a0a14;--glow:#8f78ff;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 "DM Sans",system-ui,sans-serif}
+main{max-width:640px;margin:0 auto;padding:24px 20px 80px}
+.logo{font:800 22px "Bricolage Grotesque","DM Sans",system-ui,sans-serif;letter-spacing:-.02em}
+.logo i{font-style:normal;color:var(--hot)}
+h1{font:800 clamp(32px,9vw,48px)/1.05 "Bricolage Grotesque","DM Sans",system-ui,sans-serif;letter-spacing:-.03em;margin:28px 0 8px}
+.lead{color:var(--mute);margin:0 0 24px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+.card h2{font:700 13px/1.2 "DM Sans",system-ui,sans-serif;color:var(--mute);margin:0 0 8px;text-transform:uppercase;letter-spacing:.04em}
+.num{font:800 36px/1 "Bricolage Grotesque","DM Sans",system-ui,sans-serif;letter-spacing:-.03em}
+.sub{color:var(--mute);font-size:14px;margin:6px 0 0}
+.section{margin-top:28px}
+.section h2{font:700 22px "Bricolage Grotesque","DM Sans",system-ui,sans-serif;letter-spacing:-.02em;margin:0 0 12px}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+th{color:var(--mute);font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.04em}
+td.n,th.n{text-align:right}
+form{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+input{flex:1;min-width:140px;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px;min-height:48px}
+button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 18px;border-radius:999px;border:2px solid var(--hot);background:var(--hot);color:var(--hot-ink);font:700 15px "DM Sans",system-ui,sans-serif;cursor:pointer}
+.muted{color:var(--mute);font-size:13px}
+.err{color:var(--hot);font-size:14px;margin:8px 0 0}
+#status{min-height:1.4em}
+</style>
+</head>
+<body>
+<main>
+  <div class="logo">Night<i>Out</i> stats</div>
+  <h1>Link hits</h1>
+  <p class="lead">Counts only — no names, emails, or device data. Today is Eastern Time.</p>
+  <p class="muted" id="status">Loading…</p>
+
+  <div class="grid">
+    <div class="card">
+      <h2>Visits today</h2>
+      <div class="num" id="visitsToday">—</div>
+    </div>
+    <div class="card">
+      <h2>Visits all time</h2>
+      <div class="num" id="visitsAll">—</div>
+    </div>
+    <div class="card">
+      <h2>$2 taps today</h2>
+      <div class="num" id="unlockToday">—</div>
+    </div>
+    <div class="card">
+      <h2>$2 taps all time</h2>
+      <div class="num" id="unlockAll">—</div>
+    </div>
+  </div>
+
+  <section class="section">
+    <h2>Visits by link</h2>
+    <div class="card">
+      <table>
+        <thead><tr><th>Source</th><th class="n">Today</th><th class="n">All time</th></tr></thead>
+        <tbody id="refRows"></tbody>
+      </table>
+      <form id="lookup">
+        <input name="ref" maxlength="24" placeholder="Look up another ?ref=" aria-label="Look up another ref">
+        <button type="submit">Check</button>
+      </form>
+      <p class="err" id="lookMsg" hidden></p>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>$2 taps by link</h2>
+    <div class="card">
+      <table>
+        <thead><tr><th>Source</th><th class="n">Today</th><th class="n">All time</th></tr></thead>
+        <tbody id="tapRows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <p class="muted" style="margin-top:28px">Share links with <code>?ref=ig</code>, <code>?ref=tiktok</code>, <code>?ref=flyer</code>, or <code>?ref=text</code> so each source is counted separately. This page only reads the totals; opening it does not add a visit.</p>
+</main>
+<script>
+const NS="jaybanz3-nightout";
+const BASE="https://abacus.jasoncameron.dev";
+const REFS=["direct","ig","tiktok","flyer","text"];
+const LABELS={direct:"Direct / no ref",ig:"Instagram",tiktok:"TikTok",flyer:"Flyer",text:"Text"};
+function day(){
+  return new Date().toLocaleDateString("en-CA",{timeZone:"America/New_York"});
+}
+function slug(raw){
+  return String(raw||"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"").slice(0,24);
+}
+async function getCount(key){
+  try{
+    const r=await fetch(BASE+"/get/"+NS+"/"+encodeURIComponent(key),{mode:"cors",cache:"no-store"});
+    if(r.status===404)return 0;
+    if(!r.ok)return null;
+    const d=await r.json();
+    return typeof d.value==="number"?d.value:0;
+  }catch(e){return null}
+}
+function fmt(n){
+  if(n===null||n===undefined)return "—";
+  return Number(n).toLocaleString("en-US");
+}
+function row(label, today, all){
+  const tr=document.createElement("tr");
+  tr.innerHTML="<td></td><td class='n'></td><td class='n'></td>";
+  tr.cells[0].textContent=label;
+  tr.cells[1].textContent=fmt(today);
+  tr.cells[2].textContent=fmt(all);
+  return tr;
+}
+async function loadRefs(keys, tbody){
+  tbody.textContent="";
+  const d=day();
+  let any=false;
+  for(const key of keys){
+    const [all,today]=await Promise.all([getCount("r-"+key),getCount("r-"+key+"-"+d)]);
+    const [uAll,uToday]=[null,null];
+    if((all||0)+(today||0)>0)any=true;
+    tbody.appendChild(row(LABELS[key]||("ref="+key), today, all));
+  }
+  return any;
+}
+async function loadTaps(keys, tbody){
+  tbody.textContent="";
+  const d=day();
+  for(const key of keys){
+    const [all,today]=await Promise.all([getCount("u-"+key),getCount("u-"+key+"-"+d)]);
+    tbody.appendChild(row(LABELS[key]||("ref="+key), today, all));
+  }
+}
+async function refresh(extra){
+  const status=document.getElementById("status");
+  const d=day();
+  status.textContent="Loading…";
+  const [vAll,vToday,uAll,uToday]=await Promise.all([
+    getCount("visits"),getCount("visits-"+d),getCount("unlock"),getCount("unlock-"+d)
+  ]);
+  if(vAll===null&&uAll===null){
+    status.textContent="Couldn’t load counts. Check your connection and try again.";
+    return;
+  }
+  document.getElementById("visitsAll").textContent=fmt(vAll);
+  document.getElementById("visitsToday").textContent=fmt(vToday);
+  document.getElementById("unlockAll").textContent=fmt(uAll);
+  document.getElementById("unlockToday").textContent=fmt(uToday);
+  const refs=REFS.slice();
+  if(extra&&!refs.includes(extra))refs.push(extra);
+  await loadRefs(refs, document.getElementById("refRows"));
+  await loadTaps(refs, document.getElementById("tapRows"));
+  status.textContent="Updated for "+d+" (Eastern).";
+}
+document.getElementById("lookup").addEventListener("submit",async e=>{
+  e.preventDefault();
+  const msg=document.getElementById("lookMsg");
+  const s=slug(new FormData(e.target).get("ref"));
+  if(!s){msg.hidden=false;msg.textContent="Enter a ref like ig or tiktok.";return}
+  msg.hidden=true;
+  await refresh(s);
+});
+refresh();
+</script>
+</body>
+</html>

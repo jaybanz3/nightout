@@ -218,7 +218,52 @@ body.is-unlocked .gate-body{max-height:none;overflow:visible;filter:none;pointer
 <script>
 const CONFIG={club:"downtown Orlando",level:68,threshold:40,demo:true,endpoint:"https://formsubmit.co/ajax/67ac10a857a1b6db10b9fe698495a747",passLink:"https://square.link/u/WXuFJm6o",clips:["clips/tonight-1.mp4","clips/tonight-2.mp4","clips/tonight-4.mp4","clips/tonight-3.mp4"]};
 document.getElementById("club").textContent=CONFIG.club;
-const passBarBtn=document.getElementById("passBarBtn");if(passBarBtn)passBarBtn.href=CONFIG.passLink;
+const TRACK={ns:"jaybanz3-nightout",base:"https://abacus.jasoncameron.dev"};
+function trackDay(){
+  return new Date().toLocaleDateString("en-CA",{timeZone:"America/New_York"});
+}
+function trackSlug(raw){
+  return String(raw||"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"").slice(0,24);
+}
+function trackSource(){
+  const p=new URLSearchParams(location.search);
+  return trackSlug(p.get("ref")||p.get("utm_source")||"")||"direct";
+}
+function trackEnabled(){
+  const p=new URLSearchParams(location.search);
+  if(p.get("track")==="0")return false;
+  if(p.get("track")==="1")return true;
+  const h=location.hostname;
+  return h!=="localhost"&&h!=="127.0.0.1"&&location.protocol!=="file:";
+}
+function trackHit(key){
+  return fetch(TRACK.base+"/hit/"+TRACK.ns+"/"+encodeURIComponent(key),{mode:"cors",cache:"no-store"})
+    .then(r=>r.ok?r.json():null)
+    .catch(()=>null);
+}
+function trackHits(keys){return Promise.all(keys.map(trackHit))}
+function trackVisit(){
+  if(!trackEnabled())return Promise.resolve(null);
+  try{
+    if(sessionStorage.getItem("nightout-visit"))return Promise.resolve(null);
+    sessionStorage.setItem("nightout-visit","1");
+  }catch(e){}
+  const src=trackSource(),day=trackDay();
+  return trackHits(["visits","visits-"+day,"r-"+src,"r-"+src+"-"+day]);
+}
+function trackUnlock(){
+  if(!trackEnabled())return Promise.resolve(null);
+  const src=trackSource(),day=trackDay();
+  return trackHits(["unlock","unlock-"+day,"u-"+src,"u-"+src+"-"+day]);
+}
+function armUnlockTrack(el){
+  if(!el||el.dataset.trackUnlock)return;
+  el.dataset.trackUnlock="1";
+  el.addEventListener("click",()=>{window.NightOutTrack.lastUnlock=trackUnlock();});
+}
+const passBarBtn=document.getElementById("passBarBtn");
+if(passBarBtn){passBarBtn.href=CONFIG.passLink;armUnlockTrack(passBarBtn)}
+window.NightOutTrack={visit:trackVisit,unlock:trackUnlock,source:trackSource,enabled:trackEnabled,day:trackDay};
 const PASS_KEY="nightout-tonight-pass";
 const PASS_TZ="America/New_York";
 function tzParts(date){
@@ -273,6 +318,7 @@ function makeUnlock(){
   const h=document.createElement("h3");h.className="unlock-title";h.textContent="Unlock tonight for $2";
   const p=document.createElement("p");p.className="mute";p.textContent="Get every clip, the full events list, and hottest spots, until 6:00 AM Eastern.";
   const a=document.createElement("a");a.className="btn";a.href=CONFIG.passLink;a.textContent="Unlock tonight for $2";
+  armUnlockTrack(a);
   const b=document.createElement("button");b.type="button";b.className="already";b.textContent="Already paid? Tap here";
   const note=document.createElement("p");note.className="mute already-msg";note.hidden=true;note.textContent="Your Tonight Pass stays on this phone or computer until 6:00 AM Eastern. If you paid on a different device, open this page on the one you paid with.";
   b.addEventListener("click",()=>{note.hidden=!note.hidden;b.setAttribute("aria-expanded",note.hidden?"false":"true")});
@@ -288,6 +334,7 @@ function makeUnlock(){
     history.replaceState(null,"",location.pathname+(q?"?"+q:"")+location.hash);
   }
   applyPass();
+  window.NightOutTrack.ready=trackVisit();
 })();
 (function(){
   const lv=Math.max(0,Math.min(100,CONFIG.level));
