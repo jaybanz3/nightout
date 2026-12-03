@@ -63,6 +63,22 @@ footer{padding:44px 20px 110px;color:var(--mute);font-size:13px}
 .event-tag{display:inline-flex;align-self:start;margin-bottom:2px;padding:2px 10px;border-radius:999px;border:1px solid var(--line);font-size:12px;font-weight:700;color:var(--mute)}
 #teaser .btn{margin-top:16px}
 @media (max-width:380px){.tabs button{font-size:13px;padding:0 2px}}
+
+body.is-locked .gate-body{filter:blur(12px);pointer-events:none;user-select:none;-webkit-user-select:none;max-height:240px;overflow:hidden}
+body.is-locked .clips-gate .gate-body{display:flex;gap:10px;max-height:none;padding:0 4px 8px;overflow:hidden}
+.gate{position:relative;margin-top:8px}
+.unlock{display:none;position:absolute;left:10px;right:10px;top:50%;transform:translateY(-50%);background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px;box-shadow:0 10px 30px rgba(26,16,48,.18);z-index:2}
+body.is-locked .unlock{display:grid;gap:8px;justify-items:center;text-align:center}
+.unlock-title{font:800 20px "Bricolage Grotesque","DM Sans",system-ui,sans-serif;letter-spacing:-.02em;margin:0}
+.unlock .btn{width:100%;max-width:280px}
+.unlock .already{background:none;border:0;color:var(--mute);font:700 14px "DM Sans",system-ui,sans-serif;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:8px;min-height:44px}
+.unlock .already:focus-visible{outline:3px solid var(--glow);outline-offset:2px}
+.unlock .already-msg{max-width:36ch}
+.spot-skel{display:grid;gap:10px;margin-top:14px}
+.spot-row{height:52px;border-radius:12px;background:var(--line)}
+body.is-unlocked #spotsSkel{display:none}
+body.is-unlocked .gate-body{max-height:none;overflow:visible;filter:none;pointer-events:auto}
+@media (prefers-reduced-motion:reduce){body.is-locked .gate-body{filter:blur(8px)}}
 @media (prefers-reduced-motion:reduce){.fill{transition:none}.fill,.clip{animation:none}html{scroll-behavior:auto}}
 .view{display:none}.view.on{display:block}
 .tabs{position:fixed;left:0;right:0;bottom:0;z-index:5;display:flex;gap:4px;background:var(--card);border-top:1px solid var(--line);padding:6px 8px calc(8px + env(safe-area-inset-bottom,0px))}
@@ -71,7 +87,7 @@ footer{padding:44px 20px 110px;color:var(--mute);font-size:13px}
 .tabs button:focus-visible{outline:3px solid var(--glow);outline-offset:-3px}
 </style>
 </head>
-<body>
+<body class="is-locked">
 <header><span class="logo">Night<i>Out</i></span></header>
 <main>
   <div class="view on" id="v-tonight">
@@ -101,6 +117,18 @@ footer{padding:44px 20px 110px;color:var(--mute);font-size:13px}
       <div id="teaserList" class="event-list"></div>
       <p class="mute" id="teaserEmpty" hidden>Events coming soon</p>
       <button class="btn alt" type="button" data-go="events">See all events</button>
+    </div>
+  </section>
+
+  <section id="spots" aria-labelledby="spots-h">
+    <div class="card">
+      <h2 id="spots-h">Hottest spots</h2>
+      <div class="gate" data-gate="spots">
+        <div class="gate-body">
+          <p class="mute" id="spotsMsg">Hottest spots will list the rooms that are actually popping, once live crowd data is connected. Nothing to show yet.</p>
+          <div class="spot-skel" id="spotsSkel" aria-hidden="true"><div class="spot-row"></div><div class="spot-row"></div><div class="spot-row"></div></div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -149,6 +177,9 @@ footer{padding:44px 20px 110px;color:var(--mute);font-size:13px}
       <button type="button" data-filter="business" aria-pressed="false">Business</button>
     </div>
     <div id="eventsList" class="event-list"></div>
+    <div class="gate" data-gate="events" id="eventsGate" hidden>
+      <div id="eventsRest" class="event-list gate-body"></div>
+    </div>
     <p class="mute" id="eventsEmpty" hidden>Events coming soon</p>
   </section>
 </main>
@@ -162,8 +193,78 @@ footer{padding:44px 20px 110px;color:var(--mute);font-size:13px}
   <p>Filming notice: clips come only from rooms with signage at the door and on the floor. Crowd info is anonymous and we never show anyone’s location. Clips play with the sound off.</p>
 </footer>
 <script>
-const CONFIG={club:"downtown Orlando",level:68,threshold:40,demo:true,endpoint:"https://formsubmit.co/ajax/67ac10a857a1b6db10b9fe698495a747",clips:["clips/tonight-1.mp4","clips/tonight-2.mp4","clips/tonight-4.mp4","clips/tonight-3.mp4"]};
+const CONFIG={club:"downtown Orlando",level:68,threshold:40,demo:true,endpoint:"https://formsubmit.co/ajax/67ac10a857a1b6db10b9fe698495a747",passLink:"https://square.link/u/WXuFJm6o",clips:["clips/tonight-1.mp4","clips/tonight-2.mp4","clips/tonight-4.mp4","clips/tonight-3.mp4"]};
 document.getElementById("club").textContent=CONFIG.club;
+const PASS_KEY="nightout-tonight-pass";
+const PASS_TZ="America/New_York";
+function tzParts(date){
+  const map={};
+  const fmt=new Intl.DateTimeFormat("en-US",{timeZone:PASS_TZ,year:"numeric",month:"numeric",day:"numeric",hour:"numeric",minute:"numeric",second:"numeric",hourCycle:"h23"});
+  for(const {type,value} of fmt.formatToParts(date)){if(type!=="literal")map[type]=+value}
+  if(map.hour===24)map.hour=0;
+  return map;
+}
+function zonedToUtc(y,m,d,h,min){
+  let utc=Date.UTC(y,m-1,d,h,min,0);
+  for(let i=0;i<4;i++){
+    const p=tzParts(new Date(utc));
+    utc+=Date.UTC(y,m-1,d,h,min,0)-Date.UTC(p.year,p.month-1,p.day,p.hour,p.minute,p.second||0);
+  }
+  return utc;
+}
+function next6amET(now){
+  const p=tzParts(new Date(now));
+  let y=p.year,m=p.month,d=p.day;
+  if(p.hour>=6){
+    const later=new Date(zonedToUtc(y,m,d,12,0)+24*60*60*1000);
+    const t=tzParts(later);
+    y=t.year;m=t.month;d=t.day;
+  }
+  return zonedToUtc(y,m,d,6,0);
+}
+function readPass(){
+  try{
+    const raw=localStorage.getItem(PASS_KEY);
+    if(!raw)return null;
+    const data=JSON.parse(raw);
+    const exp=+data.exp;
+    if(!exp||Date.now()>=exp){localStorage.removeItem(PASS_KEY);return null}
+    return data;
+  }catch(e){return null}
+}
+function writePass(exp){
+  try{localStorage.setItem(PASS_KEY,JSON.stringify({exp}))}catch(e){}
+}
+function hasPass(){return !!readPass()}
+function grantPass(){writePass(next6amET(Date.now()))}
+function applyPass(){
+  const on=hasPass();
+  document.body.classList.toggle("is-unlocked",on);
+  document.body.classList.toggle("is-locked",!on);
+  document.querySelectorAll(".clips-gate video").forEach(v=>{if(!on)v.pause()});
+}
+function makeUnlock(){
+  const box=document.createElement("div");
+  box.className="unlock";
+  const h=document.createElement("h3");h.className="unlock-title";h.textContent="Unlock tonight for $2";
+  const p=document.createElement("p");p.className="mute";p.textContent="Get every clip, the full events list, and hottest spots, until 6:00 AM Eastern.";
+  const a=document.createElement("a");a.className="btn";a.href=CONFIG.passLink;a.textContent="Unlock tonight for $2";
+  const b=document.createElement("button");b.type="button";b.className="already";b.textContent="Already paid? Tap here";
+  const note=document.createElement("p");note.className="mute already-msg";note.hidden=true;note.textContent="Your Tonight Pass stays on this phone or computer until 6:00 AM Eastern. If you paid on a different device, open this page on the one you paid with.";
+  b.addEventListener("click",()=>{note.hidden=!note.hidden;b.setAttribute("aria-expanded",note.hidden?"false":"true")});
+  box.append(h,p,a,b,note);
+  return box;
+}
+(function claimPassFromUrl(){
+  const params=new URLSearchParams(location.search);
+  if(params.get("pass")==="paid"){
+    grantPass();
+    params.delete("pass");
+    const q=params.toString();
+    history.replaceState(null,"",location.pathname+(q?"?"+q:"")+location.hash);
+  }
+  applyPass();
+})();
 (function(){
   const lv=Math.max(0,Math.min(100,CONFIG.level));
   const s=lv<CONFIG.threshold?"Just getting started":lv<75?"Filling up":"It’s popping";
@@ -172,18 +273,36 @@ document.getElementById("club").textContent=CONFIG.club;
   requestAnimationFrame(()=>requestAnimationFrame(()=>{document.getElementById("fill").style.width=lv+"%"}));
   document.querySelector("#tonight .card").style.setProperty("--beat",(2.2-lv/100*1.4).toFixed(2)+"s");
   document.getElementById("demo").hidden=!CONFIG.demo;
-  const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.play().catch(()=>{})}else{v.pause()}}),{threshold:.4});
+  const io=new IntersectionObserver(es=>es.forEach(e=>{
+    const v=e.target;
+    const locked=v.closest(".clips-gate")&&!hasPass();
+    if(e.isIntersecting&&!locked){v.play().catch(()=>{})}else{v.pause()}
+  }),{threshold:.4});
   const box=document.getElementById("clips");
-  for(let i=0;i<Math.max(CONFIG.clips.length,3);i++){
+  const n=Math.max(CONFIG.clips.length,3);
+  let gate=null,gateBody=null;
+  for(let i=0;i<n;i++){
+    if(i===1&&!gate){
+      gate=document.createElement("div");
+      gate.className="gate clips-gate";
+      gate.setAttribute("data-gate","clips");
+      gateBody=document.createElement("div");
+      gateBody.className="gate-body clips";
+      gate.appendChild(gateBody);
+      gate.appendChild(makeUnlock());
+      box.after(gate);
+    }
     const d=document.createElement("div");d.className="clip";
     const u=CONFIG.clips[i];
     if(typeof u==="string"&&(u.indexOf("https://")===0||u.indexOf("/_blob/")===0||u.indexOf("clips/")===0)){
-      const v=document.createElement("video");v.src=u;v.muted=true;v.loop=true;v.autoplay=true;v.playsInline=true;v.preload="metadata";
+      const v=document.createElement("video");v.src=u;v.muted=true;v.loop=true;v.playsInline=true;v.preload="metadata";
+      if(i===0)v.autoplay=true;
       v.addEventListener("loadedmetadata",()=>{if(v.videoWidth>v.videoHeight)d.classList.add("wide")});
       io.observe(v);d.appendChild(v);
     }else{d.textContent="Clip coming tonight"}
-    box.appendChild(d);
+    (i===0||!gateBody?box:gateBody).appendChild(d);
   }
+  document.querySelectorAll("[data-gate]:not(.clips-gate)").forEach(g=>{if(!g.querySelector(".unlock"))g.appendChild(makeUnlock())});
 })();
 async function send(kind,form,msg){
   const data=Object.fromEntries(new FormData(form));data.kind=kind;data.sentAt=new Date().toISOString();data._subject=kind==="booking"?"NightOut table request":"NightOut list signup";data._captcha="false";data._template="table";
@@ -204,7 +323,7 @@ function go(n){
 }
 document.querySelectorAll("[data-go]").forEach(b=>b.addEventListener("click",()=>go(b.dataset.go)));
 document.getElementById("share").addEventListener("click",async()=>{
-  const d={title:"NightOut",text:"See what tonight looks like in downtown Orlando.",url:location.href},m=document.getElementById("shareMsg");
+  const shareUrl=(()=>{const u=new URL(location.href);u.searchParams.delete("pass");return u.toString()})();const d={title:"NightOut",text:"See what tonight looks like in downtown Orlando.",url:shareUrl},m=document.getElementById("shareMsg");
   try{
     if(navigator.share){await navigator.share(d);return}
     await navigator.clipboard.writeText(d.url);
@@ -337,24 +456,38 @@ document.getElementById("listForm").addEventListener("submit",e=>{e.preventDefau
     const empty=document.getElementById("eventsEmpty");
     const teaserList=document.getElementById("teaserList");
     const teaserEmpty=document.getElementById("teaserEmpty");
-    const filtered=filter==="all"?pack.items:pack.items.filter(ev=>ev.category===filter);
+    const restBox=document.getElementById("eventsRest");
+    const gate=document.getElementById("eventsGate");
+    const paid=hasPass();
+    const freeItems=pack.items.slice(0,3);
+    const restItems=pack.items.slice(3);
+    const match=ev=>filter==="all"||ev.category===filter;
     list.replaceChildren();
+    restBox.replaceChildren();
     teaserList.replaceChildren();
-    if(!ready){empty.hidden=true;teaserEmpty.hidden=true;return;}
+    if(!ready){empty.hidden=true;teaserEmpty.hidden=true;gate.hidden=true;return;}
     if(failed||pack.items.length===0){
       empty.hidden=false;
       teaserEmpty.hidden=false;
+      gate.hidden=true;
       setUpdated(document.getElementById("eventsUpdated"),null);
       setUpdated(document.getElementById("teaserUpdated"),null);
       return;
     }
     setUpdated(document.getElementById("eventsUpdated"),pack.updated);
     setUpdated(document.getElementById("teaserUpdated"),pack.updated);
-    if(filtered.length===0)empty.hidden=false;
-    else{empty.hidden=true;filtered.forEach(ev=>list.appendChild(card(ev)));}
     const top=pack.items.slice(0,3);
     if(top.length===0)teaserEmpty.hidden=false;
     else{teaserEmpty.hidden=true;top.forEach(ev=>teaserList.appendChild(card(ev)));}
+    const visible=paid?pack.items.filter(match):freeItems.filter(match);
+    const locked=paid?[]:restItems.filter(match);
+    if(visible.length===0&&locked.length===0)empty.hidden=false;
+    else{
+      empty.hidden=true;
+      visible.forEach(ev=>list.appendChild(card(ev)));
+    }
+    if(locked.length){gate.hidden=false;locked.forEach(ev=>restBox.appendChild(card(ev)));}
+    else gate.hidden=true;
   }
   async function refresh(){
     const base=feedUrl();
@@ -370,6 +503,7 @@ document.getElementById("listForm").addEventListener("submit",e=>{e.preventDefau
     }
     ready=true;
     render();
+    applyPass();
   }
   document.querySelectorAll("[data-filter]").forEach(b=>{
     b.addEventListener("click",()=>{
