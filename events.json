@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-03T08:18:55-05:00",
+  "updated": "2026-12-03T14:09:06-05:00",
   "events": [
-    {
-      "id": "hispanic-chamber-member-connections-2026-12-03-florida-blue",
-      "title": "Hispanic Chamber Member Connections presented by Wells Fargo",
-      "category": "business",
-      "start": "2026-12-03T08:30:00-05:00",
-      "end": "2026-12-03T10:00:00-05:00",
-      "venue": "Florida Blue Center",
-      "area": "Winter Park",
-      "price": "See link",
-      "url": "https://hispanicchamberofmetroorlando.growthzoneapp.com/events/Details/hispanic-chamber-member-connections-presented-by-wells-fargo-fargo-hosted-by-florida-blue-1902246?sourceTypeId=Website",
-      "source": "Hispanic Chamber of Metro Orlando"
-    },
     {
       "id": "holiday-on-the-drive-2026-12-03-college-park",
       "title": "Holiday on the Drive 2026",
@@ -322,6 +310,18 @@
       "source": "Meetup"
     },
     {
+      "id": "volvamos-a-decir-si-vendor-networking-2026-12-10-santa-rosa-casselberry",
+      "title": "Volvamos a Decir Sí | Orlando Vendor Networking Gathering",
+      "category": "business",
+      "start": "2026-12-10T17:30:00-05:00",
+      "end": "2026-12-10T19:30:00-05:00",
+      "venue": "Santa Rosa Mexican Restaurant and Bar",
+      "area": "Casselberry",
+      "price": "Free",
+      "url": "https://www.eventbrite.com/e/volvamos-a-decir-si-orlando-vendor-networking-gathering-tickets-2005435141493",
+      "source": "Eventbrite"
+    },
+    {
       "id": "cocktails-and-connections-holiday-edition-2026-12-10-ritz-carlton",
       "title": "Cocktails and Connections Holiday Edition",
       "category": "business",
@@ -517,6 +517,41 @@
       "price": "See link",
       "url": "https://www.meetup.com/brunch-networking-florida/events/317395381/",
       "source": "Meetup"
+    },
+    {
+      "id": "safia-and-the-speak-ez-dtolive-2026-12-13-lake-eola-amphitheater",
+      "title": "Safia and the Speak EZ - DTOLive!",
+      "category": "fun",
+      "start": "2026-12-13T18:00:00-05:00",
+      "end": "2026-12-13T19:30:00-05:00",
+      "venue": "Lake Eola Amphitheater",
+      "area": "Downtown Orlando",
+      "price": "Free",
+      "url": "https://www.orlando.gov/Events/Safia-and-the-Speak-EZ-DTOLive-Holiday",
+      "source": "City of Orlando"
+    },
+    {
+      "id": "lovestruck-robot-dtolive-2026-12-13-lake-eola-amphitheater",
+      "title": "Lovestruck Robot - DTOLive!",
+      "category": "fun",
+      "start": "2026-12-13T20:00:00-05:00",
+      "end": "2026-12-13T21:30:00-05:00",
+      "venue": "Lake Eola Amphitheater",
+      "area": "Downtown Orlando",
+      "price": "Free",
+      "url": "https://www.orlando.gov/Events/Lovestruck-Robot-DTOLive-Holiday",
+      "source": "City of Orlando"
+    },
+    {
+      "id": "american-football-2026-12-13-the-plaza-live",
+      "title": "American Football with she's green",
+      "category": "fun",
+      "start": "2026-12-13T20:00:00-05:00",
+      "venue": "The Plaza Live",
+      "area": "Milk District",
+      "price": "See link",
+      "url": "https://www.plazaliveorlando.org/shows/american-football-13-dec",
+      "source": "The Plaza Live"
     },
     {
       "id": "orlando-magic-vs-philadelphia-76ers-2026-12-14-kia-center",
