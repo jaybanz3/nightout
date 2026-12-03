@@ -47,6 +47,21 @@ input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:
 .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .msg{min-height:1.5em;font-size:14px;margin:0}
 footer{padding:44px 20px 110px;color:var(--mute);font-size:13px}
+
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 4px}
+.chips button{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:700 14px "DM Sans",system-ui,sans-serif;cursor:pointer}
+.chips button.on{background:var(--hot);color:var(--hot-ink);border-color:var(--hot)}
+.event-list{display:grid;gap:12px;margin-top:12px}
+.event-card{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.event-card:focus-visible,.chips button:focus-visible{outline:3px solid var(--glow);outline-offset:2px}
+.event-img{width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--line);display:block}
+.event-body{padding:16px 20px 18px;display:grid;gap:4px}
+.event-title{font:700 18px "Bricolage Grotesque","DM Sans",system-ui,sans-serif;letter-spacing:-.02em;line-height:1.15}
+.event-when{font-weight:700;font-size:14px;color:var(--hot)}
+.event-where,.event-price{color:var(--mute);font-size:14px}
+.event-tag{display:inline-flex;align-self:start;margin-bottom:2px;padding:2px 10px;border-radius:999px;border:1px solid var(--line);font-size:12px;font-weight:700;color:var(--mute)}
+#teaser .btn{margin-top:16px}
+@media (max-width:380px){.tabs button{font-size:13px;padding:0 2px}}
 @media (prefers-reduced-motion:reduce){.fill{transition:none}.fill,.clip{animation:none}html{scroll-behavior:auto}}
 .view{display:none}.view.on{display:block}
 .tabs{position:fixed;left:0;right:0;bottom:0;z-index:5;display:flex;gap:4px;background:var(--card);border-top:1px solid var(--line);padding:6px 8px calc(8px + env(safe-area-inset-bottom,0px))}
@@ -75,6 +90,16 @@ footer{padding:44px 20px 110px;color:var(--mute);font-size:13px}
       <div class="clips" id="clips"></div>
       <button class="btn alt" id="share" type="button">Share tonight</button>
       <p class="msg" id="shareMsg" role="status"></p>
+    </div>
+  </section>
+
+  <section id="teaser" aria-labelledby="teaser-h">
+    <div class="card">
+      <h2 id="teaser-h">Happening tonight</h2>
+      <p class="mute" id="teaserUpdated" hidden></p>
+      <div id="teaserList" class="event-list"></div>
+      <p class="mute" id="teaserEmpty" hidden>Events coming soon</p>
+      <button class="btn alt" type="button" data-go="events">See all events</button>
     </div>
   </section>
 
@@ -113,11 +138,24 @@ footer{padding:44px 20px 110px;color:var(--mute);font-size:13px}
       </form>
     </div>
   </section>
+
+  <section class="view" id="v-events" aria-labelledby="e-h">
+    <h2 id="e-h">Events in Orlando</h2>
+    <p class="mute" id="eventsUpdated" hidden></p>
+    <div class="chips" role="group" aria-label="Filter events">
+      <button type="button" data-filter="all" class="on" aria-pressed="true">All</button>
+      <button type="button" data-filter="fun" aria-pressed="false">Fun</button>
+      <button type="button" data-filter="business" aria-pressed="false">Business</button>
+    </div>
+    <div id="eventsList" class="event-list"></div>
+    <p class="mute" id="eventsEmpty" hidden>Events coming soon</p>
+  </section>
 </main>
 <nav class="tabs" aria-label="NightOut">
   <button type="button" data-go="tonight" class="on">Tonight</button>
   <button type="button" data-go="book">Book</button>
   <button type="button" data-go="list">The list</button>
+  <button type="button" data-go="events">Events</button>
 </nav>
 <footer>
   <p>Filming notice: clips come only from rooms with signage at the door and on the floor. Crowd info is anonymous and we never show anyone’s location. Clips play with the sound off.</p>
@@ -138,7 +176,7 @@ document.getElementById("club").textContent=CONFIG.club;
   for(let i=0;i<Math.max(3,CONFIG.clips.length);i++){
     const d=document.createElement("div");d.className="clip";
     const u=CONFIG.clips[i];
-    if(typeof u==="string"&&(u.indexOf("https://")===0||u.indexOf("/_blob/")===0)){
+    if(typeof u==="string"&&(u.indexOf("https://")===0||u.indexOf("/_blob/")===0||u.indexOf("clips/")===0)){
       const v=document.createElement("video");v.src=u;v.muted=true;v.loop=true;v.autoplay=true;v.playsInline=true;v.preload="metadata";io.observe(v);d.appendChild(v);
     }else{d.textContent="Clip coming tonight"}
     box.appendChild(d);
@@ -172,6 +210,179 @@ document.getElementById("share").addEventListener("click",async()=>{
 });
 document.getElementById("bookForm").addEventListener("submit",e=>{e.preventDefault();send("booking",e.target,document.getElementById("bookMsg"))});
 document.getElementById("listForm").addEventListener("submit",e=>{e.preventDefault();send("list",e.target,document.getElementById("listMsg"))});
+
+(function(){
+  const FEED="https://raw.githubusercontent.com/jaybanz3/nightout/main/events.json";
+  const TZ="America/New_York";
+  const THREE_H=3*60*60*1000;
+  let filter="all";
+  let pack={updated:null,items:[]};
+  let ready=false;
+  let failed=false;
+
+  function feedUrl(){
+    const q=new URLSearchParams(location.search).get("events");
+    if(q){
+      try{
+        const u=new URL(q);
+        const h=u.hostname;
+        if((u.protocol==="http:"||u.protocol==="https:")&&(h==="localhost"||h==="127.0.0.1"||h==="[::1]"||h==="::1"))return q;
+      }catch(e){}
+    }
+    return FEED;
+  }
+  function httpUrl(value){
+    if(typeof value!=="string")return "";
+    try{
+      const u=new URL(value);
+      if(u.protocol==="http:"||u.protocol==="https:")return u.href;
+    }catch(e){}
+    return "";
+  }
+  function asDate(value){
+    if(!value)return null;
+    const d=new Date(value);
+    return isNaN(d.getTime())?null:d;
+  }
+  function formatWhen(d){
+    const day=new Intl.DateTimeFormat("en-US",{weekday:"short",timeZone:TZ}).format(d);
+    const time=new Intl.DateTimeFormat("en-US",{hour:"numeric",minute:"2-digit",timeZone:TZ}).format(d);
+    return day+" "+time;
+  }
+  function formatUpdated(value){
+    const d=asDate(value);
+    if(!d)return "";
+    return "Updated "+formatWhen(d)+" ET";
+  }
+  function endsAt(ev,start){
+    const end=asDate(ev.end);
+    if(end)return end;
+    return new Date(start.getTime()+THREE_H);
+  }
+  function venueLine(ev){
+    const a=ev.venue.trim(),b=ev.area.trim();
+    return a&&b?a+" · "+b:a||b;
+  }
+  function normalize(raw){
+    const now=Date.now();
+    const out=[];
+    if(!Array.isArray(raw))return out;
+    for(const ev of raw){
+      if(!ev||typeof ev!=="object")continue;
+      const start=asDate(ev.start);
+      if(!start)continue;
+      if(endsAt(ev,start).getTime()<=now)continue;
+      const url=httpUrl(ev.url);
+      if(!url)continue;
+      const category=ev.category==="business"||ev.category==="fun"?ev.category:"";
+      out.push({
+        title:typeof ev.title==="string"?ev.title:"",
+        category,
+        start,
+        venue:typeof ev.venue==="string"?ev.venue:"",
+        area:typeof ev.area==="string"?ev.area:"",
+        price:typeof ev.price==="string"?ev.price:(ev.price==null||ev.price===""?"":String(ev.price)),
+        url,
+        image:httpUrl(ev.image)
+      });
+    }
+    out.sort((a,b)=>a.start-b.start);
+    return out;
+  }
+  function parseBody(data){
+    if(Array.isArray(data))return {updated:null,items:normalize(data)};
+    if(data&&typeof data==="object"&&Array.isArray(data.events))return {updated:data.updated||null,items:normalize(data.events)};
+    throw new Error("bad shape");
+  }
+  function el(tag,cls,text){
+    const n=document.createElement(tag);
+    if(cls)n.className=cls;
+    if(text!=null&&text!=="")n.textContent=text;
+    return n;
+  }
+  function card(ev){
+    const a=el("a","event-card");
+    a.href=ev.url;
+    a.target="_blank";
+    a.rel="noopener";
+    if(ev.image){
+      const img=el("img","event-img");
+      img.src=ev.image;
+      img.alt="";
+      img.loading="lazy";
+      img.decoding="async";
+      img.addEventListener("error",()=>img.remove());
+      a.appendChild(img);
+    }
+    const body=el("div","event-body");
+    if(ev.category)body.appendChild(el("span","event-tag",ev.category==="fun"?"Fun":"Business"));
+    body.appendChild(el("div","event-title",ev.title||"Untitled"));
+    body.appendChild(el("div","event-when",formatWhen(ev.start)));
+    const where=venueLine(ev);
+    if(where)body.appendChild(el("div","event-where",where));
+    if(ev.price)body.appendChild(el("div","event-price",ev.price));
+    a.appendChild(body);
+    return a;
+  }
+  function setUpdated(node,value){
+    const label=formatUpdated(value);
+    if(label){node.hidden=false;node.textContent=label;}
+    else{node.hidden=true;node.textContent="";}
+  }
+  function render(){
+    const list=document.getElementById("eventsList");
+    const empty=document.getElementById("eventsEmpty");
+    const teaserList=document.getElementById("teaserList");
+    const teaserEmpty=document.getElementById("teaserEmpty");
+    const filtered=filter==="all"?pack.items:pack.items.filter(ev=>ev.category===filter);
+    list.replaceChildren();
+    teaserList.replaceChildren();
+    if(!ready){empty.hidden=true;teaserEmpty.hidden=true;return;}
+    if(failed||pack.items.length===0){
+      empty.hidden=false;
+      teaserEmpty.hidden=false;
+      setUpdated(document.getElementById("eventsUpdated"),null);
+      setUpdated(document.getElementById("teaserUpdated"),null);
+      return;
+    }
+    setUpdated(document.getElementById("eventsUpdated"),pack.updated);
+    setUpdated(document.getElementById("teaserUpdated"),pack.updated);
+    if(filtered.length===0)empty.hidden=false;
+    else{empty.hidden=true;filtered.forEach(ev=>list.appendChild(card(ev)));}
+    const top=pack.items.slice(0,3);
+    if(top.length===0)teaserEmpty.hidden=false;
+    else{teaserEmpty.hidden=true;top.forEach(ev=>teaserList.appendChild(card(ev)));}
+  }
+  async function refresh(){
+    const base=feedUrl();
+    const url=base+(base.indexOf("?")>=0?"&":"?")+"t="+Date.now();
+    try{
+      const r=await fetch(url,{cache:"no-store"});
+      if(!r.ok)throw new Error("bad status");
+      pack=parseBody(await r.json());
+      failed=false;
+    }catch(e){
+      pack={updated:null,items:[]};
+      failed=true;
+    }
+    ready=true;
+    render();
+  }
+  document.querySelectorAll("[data-filter]").forEach(b=>{
+    b.addEventListener("click",()=>{
+      filter=b.dataset.filter;
+      document.querySelectorAll("[data-filter]").forEach(x=>{
+        const on=x===b;
+        x.classList.toggle("on",on);
+        x.setAttribute("aria-pressed",on?"true":"false");
+      });
+      render();
+    });
+  });
+  document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")refresh();});
+  setInterval(refresh,30*60*1000);
+  refresh();
+})();
 </script>
 </body>
 </html>
