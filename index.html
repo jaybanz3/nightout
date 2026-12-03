@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>NightOut: see the night before you go out</title>
+<title>NightOut: watch the night before you go out</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
@@ -24,12 +24,26 @@ body.is-locked .pass-bar{display:flex}
 .pass-bar .btn{flex:0 0 auto;min-height:44px;padding:0 16px;background:#fff;color:#d8206f;border-color:#fff;font-size:15px;white-space:nowrap}
 .pass-bar .btn:focus-visible{outline-color:#fff}
 .pass-chip{display:none;margin:0;padding:6px 12px;border-radius:999px;border:1px solid color-mix(in srgb,var(--hot) 35%,var(--line));background:color-mix(in srgb,var(--hot) 14%,var(--card));color:var(--hot);font:700 12px/1.2 "DM Sans",system-ui,sans-serif;white-space:nowrap}
-body.is-unlocked .pass-chip{display:inline-flex;align-items:center}
+body.is-unlocked .pass-chip{display:inline-flex;align-items:center;font-variant-numeric:tabular-nums;letter-spacing:.01em}
 @media (max-width:360px){.pass-bar{flex-wrap:wrap}.pass-bar .btn{width:100%}}
+body{background:
+  radial-gradient(1200px 480px at 50% -40px,color-mix(in srgb,var(--hot) 16%,transparent),transparent 70%),
+  radial-gradient(800px 360px at 100% 10%,color-mix(in srgb,var(--glow) 14%,transparent),transparent 65%),
+  var(--bg)}
+h1{font-size:clamp(36px,10vw,58px);font-weight:800;margin:28px 0 12px}
+.hero-watch{min-width:min(100%,220px)}
+body.is-unlocked .hero-watch{display:none}
+.clip-lock{display:none;position:absolute;inset:0;z-index:2;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-decoration:none;color:#fff;background:rgba(16,8,24,.28)}
+.clip-lock i{display:flex;width:54px;height:54px;border-radius:50%;background:#fff;color:#d8206f;align-items:center;justify-content:center;font-style:normal;font-size:22px;line-height:1;box-shadow:0 8px 24px rgba(26,16,48,.35)}
+.clip-lock span{font:800 13px/1 "Bricolage Grotesque","DM Sans",system-ui,sans-serif;letter-spacing:.02em;text-shadow:0 1px 8px rgba(0,0,0,.45)}
+body.is-locked .clips-gate .clip-lock{display:flex}
+body.is-locked .clips-gate .clip{pointer-events:auto}
+body.is-locked .clips-gate .clip video{filter:blur(10px) brightness(.62) saturate(.9);pointer-events:none;transform:scale(1.06)}
+.card{box-shadow:0 10px 30px rgba(26,16,48,.06)}
 .logo{font:800 22px "Bricolage Grotesque","DM Sans",system-ui,sans-serif;letter-spacing:-.02em}
 .logo i{font-style:normal;color:var(--hot)}
 h1,h2{font-family:"Bricolage Grotesque","DM Sans",system-ui,sans-serif;letter-spacing:-.03em;line-height:1.05;margin:0}
-h1{font-size:clamp(40px,11vw,64px);font-weight:800;margin:36px 0 14px}
+h1{font-size:clamp(36px,10vw,58px);font-weight:800;margin:28px 0 12px}
 h2{font-size:26px;font-weight:700;margin-bottom:6px}
 .lead{font-size:18px;color:var(--mute);margin:0 0 24px;max-width:34ch}
 .btns{display:flex;gap:10px;flex-wrap:wrap}
@@ -81,7 +95,7 @@ footer{padding:44px 20px 110px;color:var(--mute);font-size:13px}
 @media (max-width:380px){.tabs button{font-size:13px;padding:0 2px}}
 
 body.is-locked .gate-body{filter:blur(12px);pointer-events:none;user-select:none;-webkit-user-select:none;max-height:240px;overflow:hidden}
-body.is-locked .clips-gate .clip{pointer-events:none;user-select:none;-webkit-user-select:none}body.is-locked .clips-gate .clip video{filter:blur(12px)}
+body.is-locked .clips-gate .clip{user-select:none;-webkit-user-select:none}
 .gate{position:relative;margin-top:8px}
 .unlock{display:none;position:absolute;left:10px;right:10px;top:50%;transform:translateY(-50%);background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px;box-shadow:0 10px 30px rgba(26,16,48,.18);z-index:2}
 body.is-locked .unlock{display:grid;gap:8px;justify-items:center;text-align:center}
@@ -104,21 +118,21 @@ body.is-unlocked .gate-body{max-height:none;overflow:visible;filter:none;pointer
 </style>
 </head>
 <body class="is-locked">
-<header><span class="logo">Night<i>Out</i></span><p class="pass-chip" id="passChip">Pass active until 6 AM</p></header>
-<aside class="pass-bar" id="passBar" aria-label="Tonight Pass">
+<header><span class="logo">Night<i>Out</i></span><p class="pass-chip" id="passChip" aria-live="polite">Watching: 5:00 left</p></header>
+<aside class="pass-bar" id="passBar" aria-label="Watch for $2">
   <div class="pass-bar-copy">
-    <strong>Tonight Pass: $2</strong>
-    <p>Unlock every clip, all events and hottest spots tonight</p>
+    <strong id="passBarTitle">5 minutes of the night: $2</strong>
+    <p id="passBarLine">Every clip, the full list, and what’s popping in Orlando.</p>
   </div>
-  <a class="btn" id="passBarBtn" href="https://square.link/u/WXuFJm6o">Unlock for $2</a>
+  <a class="btn" id="passBarBtn" href="https://square.link/u/WXuFJm6o">Watch for $2</a>
 </aside>
 <main>
   <div class="view on" id="v-tonight">
-  <h1>See the night before you leave the house.</h1>
-  <p class="lead">Tonight’s crowd, the vibe, and a table, all in one tap.</p>
+  <h1>Orlando is out. Watch it first.</h1>
+  <p class="lead">Clips from the rooms right now. Two dollars. Five minutes. Then go where the night actually is.</p>
   <div class="btns">
-    <button class="btn" type="button" data-go="book">Request a table</button>
-    <button class="btn alt" type="button" data-go="list">Get tonight’s list</button>
+    <a class="btn hero-watch" id="heroWatch" href="https://square.link/u/WXuFJm6o">Watch 5 minutes — $2</a>
+    <button class="btn alt" type="button" data-go="book">Request a table</button>
   </div>
 
   <section id="tonight" aria-labelledby="t-h">
@@ -263,64 +277,100 @@ function armUnlockTrack(el){
 }
 const passBarBtn=document.getElementById("passBarBtn");
 if(passBarBtn){passBarBtn.href=CONFIG.passLink;armUnlockTrack(passBarBtn)}
-window.NightOutTrack={visit:trackVisit,unlock:trackUnlock,source:trackSource,enabled:trackEnabled,day:trackDay};
-const PASS_KEY="nightout-tonight-pass";
-const PASS_TZ="America/New_York";
-function tzParts(date){
-  const map={};
-  const fmt=new Intl.DateTimeFormat("en-US",{timeZone:PASS_TZ,year:"numeric",month:"numeric",day:"numeric",hour:"numeric",minute:"numeric",second:"numeric",hourCycle:"h23"});
-  for(const {type,value} of fmt.formatToParts(date)){if(type!=="literal")map[type]=+value}
-  if(map.hour===24)map.hour=0;
-  return map;
+const heroWatch=document.getElementById("heroWatch");
+if(heroWatch){heroWatch.href=CONFIG.passLink;armUnlockTrack(heroWatch)}
+function trackRedeem(){
+  if(!trackEnabled())return Promise.resolve(null);
+  const src=trackSource(),day=trackDay();
+  return trackHits(["redeem","redeem-"+day,"rd-"+src,"rd-"+src+"-"+day]);
 }
-function zonedToUtc(y,m,d,h,min){
-  let utc=Date.UTC(y,m-1,d,h,min,0);
-  for(let i=0;i<4;i++){
-    const p=tzParts(new Date(utc));
-    utc+=Date.UTC(y,m-1,d,h,min,0)-Date.UTC(p.year,p.month-1,p.day,p.hour,p.minute,p.second||0);
-  }
-  return utc;
-}
-function next6amET(now){
-  const p=tzParts(new Date(now));
-  let y=p.year,m=p.month,d=p.day;
-  if(p.hour>=6){
-    const later=new Date(zonedToUtc(y,m,d,12,0)+24*60*60*1000);
-    const t=tzParts(later);
-    y=t.year;m=t.month;d=t.day;
-  }
-  return zonedToUtc(y,m,d,6,0);
-}
+window.NightOutTrack={visit:trackVisit,unlock:trackUnlock,redeem:trackRedeem,source:trackSource,enabled:trackEnabled,day:trackDay};
+const PASS_KEY="nightout-watch-pass";
+const PASS_MS=5*60*1000;
+const PASS_EXPIRED_KEY="nightout-watch-expired";
+const PASS_BAR={
+  liveTitle:"5 minutes of the night: $2",
+  liveLine:"Every clip, the full list, and what’s popping in Orlando.",
+  liveBtn:"Watch for $2",
+  endTitle:"Time’s up. Another 5 minutes: $2",
+  endLine:"The night is still going. Watch the clips again.",
+  endBtn:"Watch again for $2"
+};
 function readPass(){
   try{
     const raw=localStorage.getItem(PASS_KEY);
     if(!raw)return null;
     const data=JSON.parse(raw);
     const exp=+data.exp;
-    if(!exp||Date.now()>=exp){localStorage.removeItem(PASS_KEY);return null}
+    if(!exp||Date.now()>=exp){
+      localStorage.removeItem(PASS_KEY);
+      try{sessionStorage.setItem(PASS_EXPIRED_KEY,"1")}catch(e){}
+      return null;
+    }
     return data;
   }catch(e){return null}
 }
 function writePass(exp){
   try{localStorage.setItem(PASS_KEY,JSON.stringify({exp}))}catch(e){}
+  try{sessionStorage.removeItem(PASS_EXPIRED_KEY)}catch(e){}
 }
 function hasPass(){return !!readPass()}
-function grantPass(){writePass(next6amET(Date.now()))}
+function grantPass(){writePass(Date.now()+PASS_MS)}
+function passRemaining(){
+  const data=readPass();
+  return data?Math.max(0,data.exp-Date.now()):0;
+}
+function formatWatch(ms){
+  const s=Math.max(0,Math.ceil(ms/1000));
+  return Math.floor(s/60)+":"+String(s%60).padStart(2,"0");
+}
+function wasExpired(){
+  try{return sessionStorage.getItem(PASS_EXPIRED_KEY)==="1"}catch(e){return false}
+}
+function setPassBarCopy(expired){
+  const title=document.getElementById("passBarTitle");
+  const line=document.getElementById("passBarLine");
+  if(title)title.textContent=expired?PASS_BAR.endTitle:PASS_BAR.liveTitle;
+  if(line)line.textContent=expired?PASS_BAR.endLine:PASS_BAR.liveLine;
+  if(passBarBtn)passBarBtn.textContent=expired?PASS_BAR.endBtn:PASS_BAR.liveBtn;
+}
+let passTick=null;
 function applyPass(){
   const on=hasPass();
   document.body.classList.toggle("is-unlocked",on);
   document.body.classList.toggle("is-locked",!on);
-  document.querySelectorAll(".clips-gate video").forEach(v=>{if(!on)v.pause()});
+  setPassBarCopy(!on&&wasExpired());
+  const chip=document.getElementById("passChip");
+  if(chip){
+    if(on)chip.textContent="Watching: "+formatWatch(passRemaining())+" left";
+  }
+  if(on){
+    if(!passTick)passTick=setInterval(tickPass,250);
+    tickPass();
+  }else if(passTick){
+    clearInterval(passTick);passTick=null;
+  }
+}
+function tickPass(){
+  const ms=passRemaining();
+  const chip=document.getElementById("passChip");
+  if(ms<=0){
+    try{sessionStorage.setItem(PASS_EXPIRED_KEY,"1")}catch(e){}
+    if(passTick){clearInterval(passTick);passTick=null}
+    applyPass();
+    return;
+  }
+  if(chip)chip.textContent="Watching: "+formatWatch(ms)+" left";
 }
 function makeUnlock(){
   const box=document.createElement("div");
   box.className="unlock";
-  const h=document.createElement("h3");h.className="unlock-title";h.textContent="Unlock tonight for $2";
-  const p=document.createElement("p");p.className="mute";p.textContent="Get every clip, the full events list, and hottest spots, until 6:00 AM Eastern.";
-  const a=document.createElement("a");a.className="btn";a.href=CONFIG.passLink;a.textContent="Unlock tonight for $2";
+  const h=document.createElement("h3");h.className="unlock-title";h.textContent="The rest of the night is $2";
+  const p=document.createElement("p");p.className="mute";p.textContent="Five minutes of every clip, the full events list, and hottest spots.";
+  const a=document.createElement("a");a.className="btn";a.href=CONFIG.passLink;a.textContent="Watch for $2";
   armUnlockTrack(a);
   const b=document.createElement("button");b.type="button";b.className="already";b.textContent="Already paid? Tap here";
-  const note=document.createElement("p");note.className="mute already-msg";note.hidden=true;note.textContent="Your Tonight Pass stays on this phone or computer until 6:00 AM Eastern. If you paid on a different device, open this page on the one you paid with.";
+  const note=document.createElement("p");note.className="mute already-msg";note.hidden=true;note.textContent="Your 5 minutes of watch time stay on this phone or computer. If you paid on a different device, open this page on the one you paid with.";
   b.addEventListener("click",()=>{note.hidden=!note.hidden;b.setAttribute("aria-expanded",note.hidden?"false":"true")});
   box.append(h,p,a,b,note);
   return box;
@@ -329,6 +379,7 @@ function makeUnlock(){
   const params=new URLSearchParams(location.search);
   if(params.get("pass")==="paid"){
     grantPass();
+    window.NightOutTrack.lastRedeem=trackRedeem();
     params.delete("pass");
     const q=params.toString();
     history.replaceState(null,"",location.pathname+(q?"?"+q:"")+location.hash);
@@ -346,38 +397,59 @@ function makeUnlock(){
   document.getElementById("demo").hidden=!CONFIG.demo;
   const io=new IntersectionObserver(es=>es.forEach(e=>{
     const v=e.target;
-    const locked=v.closest(".clips-gate")&&!hasPass();
-    if(e.isIntersecting&&!locked){v.play().catch(()=>{})}else{v.pause()}
+    if(e.isIntersecting){v.play().catch(()=>{})}else{v.pause()}
   }),{threshold:.4});
-  const box=document.getElementById("clips");
-  const row=document.getElementById("clipsRow");
-  const n=Math.max(CONFIG.clips.length,3);
-  let gate=null,gateBody=null;
-  for(let i=0;i<n;i++){
-    if(i===1&&!gate){
-      gate=document.createElement("div");
-      gate.className="gate clips-gate";
-      gate.setAttribute("data-gate","clips");
-      gateBody=document.createElement("div");
-      gateBody.className="gate-body clips";
-      gate.appendChild(gateBody);
-      row.appendChild(gate);
+  function renderClipRow(){
+    const box=document.getElementById("clips");
+    const row=document.getElementById("clipsRow");
+    if(!box||!row||row.dataset.ready)return;
+    row.dataset.ready="1";
+    const n=Math.max(CONFIG.clips.length,3);
+    let gate=null,gateBody=null;
+    for(let i=0;i<n;i++){
+      if(i===1&&!gate){
+        gate=document.createElement("div");
+        gate.className="gate clips-gate";
+        gate.setAttribute("data-gate","clips");
+        gateBody=document.createElement("div");
+        gateBody.className="gate-body clips";
+        gate.appendChild(gateBody);
+        row.appendChild(gate);
+      }
+      const d=document.createElement("div");d.className="clip";
+      const u=CONFIG.clips[i];
+      if(typeof u==="string"&&(u.indexOf("https://")===0||u.indexOf("/_blob/")===0||u.indexOf("clips/")===0)){
+        const v=document.createElement("video");v.src=u;v.muted=true;v.loop=true;v.playsInline=true;v.setAttribute("playsinline","");v.preload="metadata";
+        if(i===0)v.autoplay=true;
+        io.observe(v);d.appendChild(v);
+        if(i>0){
+          const lock=document.createElement("a");
+          lock.className="clip-lock";
+          lock.href=CONFIG.passLink;
+          lock.innerHTML="<i aria-hidden='true'>▶</i><span>Watch for $2</span>";
+          armUnlockTrack(lock);
+          d.appendChild(lock);
+        }
+      }else{d.textContent="Clip coming tonight"}
+      (i===0||!gateBody?box:gateBody).appendChild(d);
     }
-    const d=document.createElement("div");d.className="clip";
-    const u=CONFIG.clips[i];
-    if(typeof u==="string"&&(u.indexOf("https://")===0||u.indexOf("/_blob/")===0||u.indexOf("clips/")===0)){
-      const v=document.createElement("video");v.src=u;v.muted=true;v.loop=true;v.playsInline=true;v.setAttribute("playsinline","");v.preload="metadata";
-      if(i===0)v.autoplay=true;
-      io.observe(v);d.appendChild(v);
-    }else{d.textContent="Clip coming tonight"}
-    (i===0||!gateBody?box:gateBody).appendChild(d);
+    if(gate){
+      const u=makeUnlock();
+      u.classList.add("clips-unlock");
+      row.after(u);
+    }
+    document.querySelectorAll("[data-gate]:not(.clips-gate)").forEach(g=>{if(!g.querySelector(".unlock"))g.appendChild(makeUnlock())});
   }
-  if(gate){
-    const u=makeUnlock();
-    u.classList.add("clips-unlock");
-    row.after(u);
-  }
-  document.querySelectorAll("[data-gate]:not(.clips-gate)").forEach(g=>{if(!g.querySelector(".unlock"))g.appendChild(makeUnlock())});
+  (async()=>{
+    try{
+      const r=await fetch("clips.json?t="+Date.now(),{cache:"no-store"});
+      if(r.ok){
+        const d=await r.json();
+        if(d&&Array.isArray(d.clips)&&d.clips.length) CONFIG.clips=d.clips;
+      }
+    }catch(e){}
+    renderClipRow();
+  })();
 })();
 async function send(kind,form,msg){
   const data=Object.fromEntries(new FormData(form));data.kind=kind;data.sentAt=new Date().toISOString();data._subject=kind==="booking"?"NightOut table request":"NightOut list signup";data._captcha="false";data._template="table";

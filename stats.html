@@ -60,6 +60,14 @@ button{display:inline-flex;align-items:center;justify-content:center;min-height:
       <h2>$2 taps all time</h2>
       <div class="num" id="unlockAll">—</div>
     </div>
+    <div class="card">
+      <h2>Passes today</h2>
+      <div class="num" id="redeemToday">—</div>
+    </div>
+    <div class="card">
+      <h2>Passes all time</h2>
+      <div class="num" id="redeemAll">—</div>
+    </div>
   </div>
 
   <section class="section">
@@ -145,8 +153,9 @@ async function refresh(extra){
   const status=document.getElementById("status");
   const d=day();
   status.textContent="Loading…";
-  const [vAll,vToday,uAll,uToday]=await Promise.all([
-    getCount("visits"),getCount("visits-"+d),getCount("unlock"),getCount("unlock-"+d)
+  const [vAll,vToday,uAll,uToday,rAll,rToday]=await Promise.all([
+    getCount("visits"),getCount("visits-"+d),getCount("unlock"),getCount("unlock-"+d),
+    getCount("redeem"),getCount("redeem-"+d)
   ]);
   if(vAll===null&&uAll===null){
     status.textContent="Couldn’t load counts. Check your connection and try again.";
@@ -156,6 +165,8 @@ async function refresh(extra){
   document.getElementById("visitsToday").textContent=fmt(vToday);
   document.getElementById("unlockAll").textContent=fmt(uAll);
   document.getElementById("unlockToday").textContent=fmt(uToday);
+  document.getElementById("redeemAll").textContent=fmt(rAll);
+  document.getElementById("redeemToday").textContent=fmt(rToday);
   const refs=REFS.slice();
   if(extra&&!refs.includes(extra))refs.push(extra);
   await loadRefs(refs, document.getElementById("refRows"));
