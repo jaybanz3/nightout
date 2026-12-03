@@ -35,8 +35,9 @@ section{margin-top:44px}
 .status{font:800 28px "Bricolage Grotesque","DM Sans",system-ui,sans-serif;letter-spacing:-.02em}
 .clips{display:flex;gap:10px;margin-top:8px;padding:12px 4px 24px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
 #share{margin-top:0}
-.clip{aspect-ratio:16/9;flex:0 0 78%;scroll-snap-align:start;border-radius:12px;background:linear-gradient(160deg,var(--glow),var(--hot));opacity:.85;display:flex;align-items:flex-end;padding:8px;font-size:12px;font-weight:700;color:#fff;overflow:hidden;position:relative}
+.clip{aspect-ratio:9/16;flex:0 0 46%;scroll-snap-align:start;border-radius:12px;background:linear-gradient(160deg,var(--glow),var(--hot));opacity:.85;display:flex;align-items:flex-end;padding:8px;font-size:12px;font-weight:700;color:#fff;overflow:hidden;position:relative}
 .clip video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.clip:has(video){opacity:1}
 .clip{animation:beat var(--beat,1.4s) ease-in-out infinite}
 .clip:nth-child(2){animation-delay:.2s}
 .clip:nth-child(3){animation-delay:.4s}
@@ -122,7 +123,7 @@ footer{padding:44px 20px 110px;color:var(--mute);font-size:13px}
   <p>Filming notice: clips come only from rooms with signage at the door and on the floor. Crowd info is anonymous and we never show anyone’s location. Clips play with the sound off.</p>
 </footer>
 <script>
-const CONFIG={club:"downtown Orlando",level:68,threshold:40,demo:true,endpoint:"https://formsubmit.co/ajax/67ac10a857a1b6db10b9fe698495a747",clips:[]};
+const CONFIG={club:"downtown Orlando",level:68,threshold:40,demo:true,endpoint:"https://formsubmit.co/ajax/67ac10a857a1b6db10b9fe698495a747",clips:["clips/tonight-1.mp4","clips/tonight-2.mp4"]};
 document.getElementById("club").textContent=CONFIG.club;
 (function(){
   const lv=Math.max(0,Math.min(100,CONFIG.level));

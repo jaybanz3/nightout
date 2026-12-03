@@ -1,0 +1,37 @@
+name: Decode club clips
+on:
+  push:
+    paths:
+      - "clips/*.mp4.b64"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  decode:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decode base64 clips and commit mp4s
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          files=(clips/*.mp4.b64)
+          if [ ${#files[@]} -eq 0 ]; then
+            echo "No .mp4.b64 files to decode"
+            exit 0
+          fi
+          for f in "${files[@]}"; do
+            out="${f%.b64}"
+            base64 -d "$f" > "$out"
+            rm "$f"
+            echo "Decoded $out ($(wc -c < "$out") bytes)"
+          done
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A clips
+          if git diff --staged --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git commit -m "Add decoded club clips as mp4 files"
+          git push
