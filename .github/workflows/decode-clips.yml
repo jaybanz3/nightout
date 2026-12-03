@@ -3,6 +3,8 @@ on:
   push:
     paths:
       - "clips/*.mp4.b64"
+      - "clips/*.mp4.b64.*"
+      - "clips/*.mp4.b64.count"
   workflow_dispatch:
 permissions:
   contents: write
@@ -15,17 +17,45 @@ jobs:
         run: |
           set -euo pipefail
           shopt -s nullglob
-          files=(clips/*.mp4.b64)
-          if [ ${#files[@]} -eq 0 ]; then
-            echo "No .mp4.b64 files to decode"
+          changed=0
+
+          # Assemble split uploads listed by a .count file, but only once every part is present.
+          for countf in clips/*.mp4.b64.count; do
+            stem="${countf%.count}"
+            n=$(tr -d '[:space:]' < "$countf")
+            missing=0
+            files=()
+            for i in $(seq -f "%02g" 0 $((n-1))); do
+              part="$stem.$i"
+              if [ ! -f "$part" ]; then
+                echo "Waiting for $part"
+                missing=1
+              else
+                files+=("$part")
+              fi
+            done
+            if [ "$missing" -eq 1 ]; then
+              continue
+            fi
+            out="${stem%.b64}"
+            cat "${files[@]}" | base64 -di > "$out"
+            rm -f "$countf" "${files[@]}"
+            echo "Decoded $out ($(wc -c < "$out") bytes) from $n parts"
+            changed=1
+          done
+
+          for f in clips/*.mp4.b64; do
+            out="${f%.b64}"
+            base64 -di "$f" > "$out"
+            rm -f "$f"
+            echo "Decoded $out ($(wc -c < "$out") bytes)"
+            changed=1
+          done
+
+          if [ "$changed" -eq 0 ]; then
+            echo "No complete clips to decode yet"
             exit 0
           fi
-          for f in "${files[@]}"; do
-            out="${f%.b64}"
-            base64 -d "$f" > "$out"
-            rm "$f"
-            echo "Decoded $out ($(wc -c < "$out") bytes)"
-          done
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A clips
