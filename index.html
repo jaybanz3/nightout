@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NightOut: see the night before you go out</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f8f4fc;--card:#fff;--ink:#1a1030;--mute:#5d5278;--line:#e1d8ee;--hot:#d8206f;--hot-ink:#fff;--glow:#6c4dff;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#140e26;--card:#1e1636;--ink:#f4eeff;--mute:#b3a6d1;--line:#33284f;--hot:#ff4f9a;--hot-ink:#1a0a14;--glow:#8f78ff;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#140e26;--card:#1e1636;--ink:#f4eeff;--mute:#b3a6d1;--line:#33284f;--hot:#ff4f9a;--hot-ink:#1a0a14;--glow:#8f78ff;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 "DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+main,header,footer{max-width:640px;margin:0 auto;padding:0 20px}
+header{padding-top:20px;display:flex;justify-content:space-between;align-items:center}
+.logo{font:800 22px "Bricolage Grotesque","DM Sans",system-ui,sans-serif;letter-spacing:-.02em}
+.logo i{font-style:normal;color:var(--hot)}
+h1,h2{font-family:"Bricolage Grotesque","DM Sans",system-ui,sans-serif;letter-spacing:-.03em;line-height:1.05;margin:0}
+h1{font-size:clamp(40px,11vw,64px);font-weight:800;margin:36px 0 14px}
+h2{font-size:26px;font-weight:700;margin-bottom:6px}
+.lead{font-size:18px;color:var(--mute);margin:0 0 24px;max-width:34ch}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;border:2px solid var(--hot);background:var(--hot);color:var(--hot-ink);font:700 16px "DM Sans",system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.btn.alt{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--glow);outline-offset:2px}
+section{margin-top:44px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.mute{color:var(--mute);font-size:14px;margin:6px 0 0}
+.meter{height:22px;border-radius:999px;background:var(--line);overflow:hidden;margin:16px 0 10px}
+.fill{height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,var(--glow),var(--hot));transition:width 1.1s cubic-bezier(.2,.8,.2,1);animation:beat var(--beat,1.4s) ease-in-out infinite}
+@keyframes beat{0%,100%{box-shadow:0 0 0 0 rgba(255,79,154,0);filter:brightness(1)}50%{box-shadow:0 0 18px 4px rgba(255,79,154,.6);filter:brightness(1.3)}}
+.status{font:800 28px "Bricolage Grotesque","DM Sans",system-ui,sans-serif;letter-spacing:-.02em}
+.clips{display:flex;gap:10px;margin-top:8px;padding:12px 4px 24px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+#share{margin-top:0}
+.clip{aspect-ratio:16/9;flex:0 0 78%;scroll-snap-align:start;border-radius:12px;background:linear-gradient(160deg,var(--glow),var(--hot));opacity:.85;display:flex;align-items:flex-end;padding:8px;font-size:12px;font-weight:700;color:#fff;overflow:hidden;position:relative}
+.clip video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.clip{animation:beat var(--beat,1.4s) ease-in-out infinite}
+.clip:nth-child(2){animation-delay:.2s}
+.clip:nth-child(3){animation-delay:.4s}
+form{display:grid;gap:12px;margin-top:16px}
+label{font-weight:500;font-size:14px;display:grid;gap:4px}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px;min-height:48px;width:100%}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.msg{min-height:1.5em;font-size:14px;margin:0}
+footer{padding:44px 20px 110px;color:var(--mute);font-size:13px}
+@media (prefers-reduced-motion:reduce){.fill{transition:none}.fill,.clip{animation:none}html{scroll-behavior:auto}}
+.view{display:none}.view.on{display:block}
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:5;display:flex;gap:4px;background:var(--card);border-top:1px solid var(--line);padding:6px 8px calc(8px + env(safe-area-inset-bottom,0px))}
+.tabs button{flex:1;min-height:48px;border:0;border-radius:12px;background:none;color:var(--mute);font:700 14px "DM Sans",system-ui,sans-serif;cursor:pointer}
+.tabs button.on{color:var(--hot);background:var(--bg)}
+.tabs button:focus-visible{outline:3px solid var(--glow);outline-offset:-3px}
+</style>
+</head>
+<body>
+<header><span class="logo">Night<i>Out</i></span></header>
+<main>
+  <div class="view on" id="v-tonight">
+  <h1>See the night before you leave the house.</h1>
+  <p class="lead">Tonight’s crowd, the vibe, and a table, all in one tap.</p>
+  <div class="btns">
+    <button class="btn" type="button" data-go="book">Request a table</button>
+    <button class="btn alt" type="button" data-go="list">Get tonight’s list</button>
+  </div>
+
+  <section id="tonight" aria-labelledby="t-h">
+    <div class="card">
+      <h2 id="t-h">Tonight in <span id="club"></span></h2>
+      <div class="meter" role="meter" aria-valuemin="0" aria-valuemax="100" aria-label="How busy it is right now"><div class="fill" id="fill"></div></div>
+      <div class="status" id="status"></div>
+      <p class="mute" id="demo" hidden>Demo numbers. Live data starts when the pilot club is connected.</p>
+      <div class="clips" id="clips"></div>
+      <button class="btn alt" id="share" type="button">Share tonight</button>
+      <p class="msg" id="shareMsg" role="status"></p>
+    </div>
+  </section>
+
+  </div>
+
+  <section class="view" id="v-book" aria-labelledby="b-h">
+    <h2 id="b-h">Request a table</h2>
+    <p class="mute">Tables, bottles, guest list, or tickets. We email you back to confirm.</p>
+    <form id="bookForm">
+      <label>Name<input name="name" autocomplete="name" required></label>
+      <label>Email<input name="email" type="email" autocomplete="email" required></label>
+      <label>What do you want?
+        <select name="want" required>
+          <option value="">Choose one</option>
+          <option>Table</option><option>Bottle service</option><option>Guest list</option><option>Tickets</option>
+        </select>
+      </label>
+      <div class="two">
+        <label>Date<input name="date" type="date" required></label>
+        <label>Party size<input name="party" type="number" min="1" max="30" inputmode="numeric" required></label>
+      </div>
+      <label>Anything else?<textarea name="note" rows="2"></textarea></label>
+      <button class="btn" type="submit">Send my request</button>
+      <p class="msg" id="bookMsg" role="status"></p>
+    </form>
+  </section>
+
+  <section class="view" id="v-list" aria-labelledby="l-h">
+    <div class="card">
+      <h2 id="l-h">Where to go tonight</h2>
+      <p class="mute">One email a week with the best rooms, guest list drops, and ticket links. Free.</p>
+      <form id="listForm">
+        <label>Email<input name="email" type="email" autocomplete="email" required></label>
+        <button class="btn" type="submit">Send me the list</button>
+        <p class="msg" id="listMsg" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+<nav class="tabs" aria-label="NightOut">
+  <button type="button" data-go="tonight" class="on">Tonight</button>
+  <button type="button" data-go="book">Book</button>
+  <button type="button" data-go="list">The list</button>
+</nav>
+<footer>
+  <p>Filming notice: clips come only from rooms with signage at the door and on the floor. Crowd info is anonymous and we never show anyone’s location. Clips play with the sound off.</p>
+</footer>
+<script>
+const CONFIG={club:"downtown Orlando",level:68,threshold:40,demo:true,endpoint:"https://formsubmit.co/ajax/jaserblack12@gmail.com",clips:[]};
+document.getElementById("club").textContent=CONFIG.club;
+(function(){
+  const lv=Math.max(0,Math.min(100,CONFIG.level));
+  const s=lv<CONFIG.threshold?"Just getting started":lv<75?"Filling up":"It’s popping";
+  document.getElementById("status").textContent=s;
+  document.querySelector(".meter").setAttribute("aria-valuenow",lv);
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{document.getElementById("fill").style.width=lv+"%"}));
+  document.querySelector("#tonight .card").style.setProperty("--beat",(2.2-lv/100*1.4).toFixed(2)+"s");
+  document.getElementById("demo").hidden=!CONFIG.demo;
+  const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.play().catch(()=>{})}else{v.pause()}}),{threshold:.4});
+  const box=document.getElementById("clips");
+  for(let i=0;i<Math.max(3,CONFIG.clips.length);i++){
+    const d=document.createElement("div");d.className="clip";
+    const u=CONFIG.clips[i];
+    if(typeof u==="string"&&(u.indexOf("https://")===0||u.indexOf("/_blob/")===0)){
+      const v=document.createElement("video");v.src=u;v.muted=true;v.loop=true;v.autoplay=true;v.playsInline=true;v.preload="metadata";io.observe(v);d.appendChild(v);
+    }else{d.textContent="Clip coming tonight"}
+    box.appendChild(d);
+  }
+})();
+async function send(kind,form,msg){
+  const data=Object.fromEntries(new FormData(form));data.kind=kind;data.sentAt=new Date().toISOString();data._subject=kind==="booking"?"NightOut table request":"NightOut list signup";data._captcha="false";data._template="table";
+  if(!CONFIG.endpoint){msg.textContent="Preview only: nothing was saved. Add your form endpoint to start collecting.";return}
+  try{
+    const r=await fetch(CONFIG.endpoint,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(data)});
+    const body=await r.json().catch(()=>null);
+    const ok=r.ok&&body&&(body.success===true||body.success==="true");
+    if(!ok)throw new Error((body&&body.message)||"bad status");
+    form.reset();
+    msg.textContent=kind==="booking"?"Request sent. We’ll email you to confirm.":"You’re on the list.";
+  }catch(e){msg.textContent="That didn’t send. Check your connection and try again."}
+}
+function go(n){
+  document.querySelectorAll(".view").forEach(v=>v.classList.toggle("on",v.id==="v-"+n));
+  document.querySelectorAll(".tabs button").forEach(b=>b.classList.toggle("on",b.dataset.go===n));
+  window.scrollTo(0,0);
+}
+document.querySelectorAll("[data-go]").forEach(b=>b.addEventListener("click",()=>go(b.dataset.go)));
+document.getElementById("share").addEventListener("click",async()=>{
+  const d={title:"NightOut",text:"See what tonight looks like in downtown Orlando.",url:location.href},m=document.getElementById("shareMsg");
+  try{
+    if(navigator.share){await navigator.share(d);return}
+    await navigator.clipboard.writeText(d.url);
+    m.textContent="Link copied. Paste it in your group chat.";
+  }catch(e){if(e&&e.name==="AbortError")return;m.textContent="Copy the link from your browser to share it."}
+});
+document.getElementById("bookForm").addEventListener("submit",e=>{e.preventDefault();send("booking",e.target,document.getElementById("bookMsg"))});
+document.getElementById("listForm").addEventListener("submit",e=>{e.preventDefault();send("list",e.target,document.getElementById("listMsg"))});
+</script>
+</body>
+</html>
