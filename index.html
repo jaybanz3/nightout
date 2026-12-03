@@ -33,15 +33,21 @@ section{margin-top:44px}
 .fill{height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,var(--glow),var(--hot));transition:width 1.1s cubic-bezier(.2,.8,.2,1);animation:beat var(--beat,1.4s) ease-in-out infinite}
 @keyframes beat{0%,100%{box-shadow:0 0 0 0 rgba(255,79,154,0);filter:brightness(1)}50%{box-shadow:0 0 18px 4px rgba(255,79,154,.6);filter:brightness(1.3)}}
 .status{font:800 28px "Bricolage Grotesque","DM Sans",system-ui,sans-serif;letter-spacing:-.02em}
-.clips{display:flex;gap:10px;margin-top:8px;padding:12px 4px 24px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.clips-row{display:flex;gap:12px;margin-top:8px;padding:12px 0 16px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.clips-row .clips,.clips-row .clips-gate,.clips-row .gate-body{display:contents}
 #share{margin-top:0}
-.clip{aspect-ratio:9/16;flex:0 0 46%;scroll-snap-align:start;border-radius:12px;background:linear-gradient(160deg,var(--glow),var(--hot));opacity:.85;display:flex;align-items:flex-end;padding:8px;font-size:12px;font-weight:700;color:#fff;overflow:hidden;position:relative}
-.clip.wide{aspect-ratio:16/9;flex:0 0 78%}
+.clip{aspect-ratio:16/9;flex:0 0 80%;scroll-snap-align:start;border-radius:14px;background:linear-gradient(160deg,var(--glow),var(--hot));opacity:.85;display:flex;align-items:flex-end;padding:8px;font-size:12px;font-weight:700;color:#fff;overflow:hidden;position:relative}
 .clip video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .clip:has(video){opacity:1}
 .clip{animation:beat var(--beat,1.4s) ease-in-out infinite}
-.clip:nth-child(2){animation-delay:.2s}
-.clip:nth-child(3){animation-delay:.4s}
+.clips-row .clip:nth-of-type(2){animation-delay:.2s}
+.clips-row .clip:nth-of-type(3){animation-delay:.4s}
+.clips-row .clip:nth-of-type(4){animation-delay:.6s}
+.unlock.clips-unlock{position:static;left:auto;right:auto;top:auto;transform:none;margin:4px 0 12px}
+@media (min-width:560px){
+  .clips-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;overflow:visible;scroll-snap-type:none;padding:12px 0}
+  .clip{flex:none;width:auto}
+}
 form{display:grid;gap:12px;margin-top:16px}
 label{font-weight:500;font-size:14px;display:grid;gap:4px}
 input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px;min-height:48px;width:100%}
@@ -65,7 +71,7 @@ footer{padding:44px 20px 110px;color:var(--mute);font-size:13px}
 @media (max-width:380px){.tabs button{font-size:13px;padding:0 2px}}
 
 body.is-locked .gate-body{filter:blur(12px);pointer-events:none;user-select:none;-webkit-user-select:none;max-height:240px;overflow:hidden}
-body.is-locked .clips-gate .gate-body{display:flex;gap:10px;max-height:none;padding:0 4px 8px;overflow:hidden}
+body.is-locked .clips-gate .clip{pointer-events:none;user-select:none;-webkit-user-select:none}body.is-locked .clips-gate .clip video{filter:blur(12px)}
 .gate{position:relative;margin-top:8px}
 .unlock{display:none;position:absolute;left:10px;right:10px;top:50%;transform:translateY(-50%);background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px;box-shadow:0 10px 30px rgba(26,16,48,.18);z-index:2}
 body.is-locked .unlock{display:grid;gap:8px;justify-items:center;text-align:center}
@@ -104,7 +110,7 @@ body.is-unlocked .gate-body{max-height:none;overflow:visible;filter:none;pointer
       <div class="meter" role="meter" aria-valuemin="0" aria-valuemax="100" aria-label="How busy it is right now"><div class="fill" id="fill"></div></div>
       <div class="status" id="status"></div>
       <p class="mute" id="demo" hidden>Demo numbers. Live data starts when the pilot club is connected.</p>
-      <div class="clips" id="clips"></div>
+      <div class="clips-row" id="clipsRow"><div class="clips" id="clips"></div></div>
       <button class="btn alt" id="share" type="button">Share tonight</button>
       <p class="msg" id="shareMsg" role="status"></p>
     </div>
@@ -279,6 +285,7 @@ function makeUnlock(){
     if(e.isIntersecting&&!locked){v.play().catch(()=>{})}else{v.pause()}
   }),{threshold:.4});
   const box=document.getElementById("clips");
+  const row=document.getElementById("clipsRow");
   const n=Math.max(CONFIG.clips.length,3);
   let gate=null,gateBody=null;
   for(let i=0;i<n;i++){
@@ -289,18 +296,21 @@ function makeUnlock(){
       gateBody=document.createElement("div");
       gateBody.className="gate-body clips";
       gate.appendChild(gateBody);
-      gate.appendChild(makeUnlock());
-      box.after(gate);
+      row.appendChild(gate);
     }
     const d=document.createElement("div");d.className="clip";
     const u=CONFIG.clips[i];
     if(typeof u==="string"&&(u.indexOf("https://")===0||u.indexOf("/_blob/")===0||u.indexOf("clips/")===0)){
-      const v=document.createElement("video");v.src=u;v.muted=true;v.loop=true;v.playsInline=true;v.preload="metadata";
+      const v=document.createElement("video");v.src=u;v.muted=true;v.loop=true;v.playsInline=true;v.setAttribute("playsinline","");v.preload="metadata";
       if(i===0)v.autoplay=true;
-      v.addEventListener("loadedmetadata",()=>{if(v.videoWidth>v.videoHeight)d.classList.add("wide")});
       io.observe(v);d.appendChild(v);
     }else{d.textContent="Clip coming tonight"}
     (i===0||!gateBody?box:gateBody).appendChild(d);
+  }
+  if(gate){
+    const u=makeUnlock();
+    u.classList.add("clips-unlock");
+    row.after(u);
   }
   document.querySelectorAll("[data-gate]:not(.clips-gate)").forEach(g=>{if(!g.querySelector(".unlock"))g.appendChild(makeUnlock())});
 })();
