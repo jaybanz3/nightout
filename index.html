@@ -11,11 +11,21 @@
 :root{--bg:#f8f4fc;--card:#fff;--ink:#1a1030;--mute:#5d5278;--line:#e1d8ee;--hot:#d8206f;--hot-ink:#fff;--glow:#6c4dff;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#140e26;--card:#1e1636;--ink:#f4eeff;--mute:#b3a6d1;--line:#33284f;--hot:#ff4f9a;--hot-ink:#1a0a14;--glow:#8f78ff;color-scheme:dark}}
 :root[data-theme="dark"]{--bg:#140e26;--card:#1e1636;--ink:#f4eeff;--mute:#b3a6d1;--line:#33284f;--hot:#ff4f9a;--hot-ink:#1a0a14;--glow:#8f78ff;color-scheme:dark}
-html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 104px);scroll-behavior:smooth}
 *,*::before,*::after{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 "DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
 main,header,footer{max-width:640px;margin:0 auto;padding:0 20px}
-header{padding-top:20px;display:flex;justify-content:space-between;align-items:center}
+header{padding-top:20px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.pass-bar{display:none;position:sticky;top:env(safe-area-inset-top,0px);z-index:4;box-sizing:border-box;max-width:640px;width:calc(100% - 40px);margin:12px auto 0;padding:12px 12px 12px 18px;border-radius:22px;background:linear-gradient(90deg,var(--glow),var(--hot));color:#fff;box-shadow:0 8px 24px rgba(26,16,48,.2);align-items:center;gap:10px}
+body.is-locked .pass-bar{display:flex}
+.pass-bar-copy{flex:1;min-width:0}
+.pass-bar-copy strong{display:block;font:800 18px/1.15 "Bricolage Grotesque","DM Sans",system-ui,sans-serif;letter-spacing:-.02em}
+.pass-bar-copy p{margin:3px 0 0;font-size:13px;line-height:1.3;opacity:.95}
+.pass-bar .btn{flex:0 0 auto;min-height:44px;padding:0 16px;background:#fff;color:#d8206f;border-color:#fff;font-size:15px;white-space:nowrap}
+.pass-bar .btn:focus-visible{outline-color:#fff}
+.pass-chip{display:none;margin:0;padding:6px 12px;border-radius:999px;border:1px solid color-mix(in srgb,var(--hot) 35%,var(--line));background:color-mix(in srgb,var(--hot) 14%,var(--card));color:var(--hot);font:700 12px/1.2 "DM Sans",system-ui,sans-serif;white-space:nowrap}
+body.is-unlocked .pass-chip{display:inline-flex;align-items:center}
+@media (max-width:360px){.pass-bar{flex-wrap:wrap}.pass-bar .btn{width:100%}}
 .logo{font:800 22px "Bricolage Grotesque","DM Sans",system-ui,sans-serif;letter-spacing:-.02em}
 .logo i{font-style:normal;color:var(--hot)}
 h1,h2{font-family:"Bricolage Grotesque","DM Sans",system-ui,sans-serif;letter-spacing:-.03em;line-height:1.05;margin:0}
@@ -94,7 +104,14 @@ body.is-unlocked .gate-body{max-height:none;overflow:visible;filter:none;pointer
 </style>
 </head>
 <body class="is-locked">
-<header><span class="logo">Night<i>Out</i></span></header>
+<header><span class="logo">Night<i>Out</i></span><p class="pass-chip" id="passChip">Pass active until 6 AM</p></header>
+<aside class="pass-bar" id="passBar" aria-label="Tonight Pass">
+  <div class="pass-bar-copy">
+    <strong>Tonight Pass: $2</strong>
+    <p>Unlock every clip, all events and hottest spots tonight</p>
+  </div>
+  <a class="btn" id="passBarBtn" href="https://square.link/u/WXuFJm6o">Unlock for $2</a>
+</aside>
 <main>
   <div class="view on" id="v-tonight">
   <h1>See the night before you leave the house.</h1>
@@ -201,6 +218,7 @@ body.is-unlocked .gate-body{max-height:none;overflow:visible;filter:none;pointer
 <script>
 const CONFIG={club:"downtown Orlando",level:68,threshold:40,demo:true,endpoint:"https://formsubmit.co/ajax/67ac10a857a1b6db10b9fe698495a747",passLink:"https://square.link/u/WXuFJm6o",clips:["clips/tonight-1.mp4","clips/tonight-2.mp4","clips/tonight-4.mp4","clips/tonight-3.mp4"]};
 document.getElementById("club").textContent=CONFIG.club;
+const passBarBtn=document.getElementById("passBarBtn");if(passBarBtn)passBarBtn.href=CONFIG.passLink;
 const PASS_KEY="nightout-tonight-pass";
 const PASS_TZ="America/New_York";
 function tzParts(date){
