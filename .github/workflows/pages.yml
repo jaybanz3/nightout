@@ -32,11 +32,24 @@ jobs:
           if [ -f .nojekyll ]; then cp .nojekyll _site/; fi
           if [ -f favicon.svg ]; then cp favicon.svg _site/; fi
           # Binary images are committed as base64 text (the push connector is text-only); decode them here
-          if [ -d assets-b64 ]; then for f in assets-b64/*.b64; do base64 -d "$f" > "_site/$(basename "$f" .b64)"; done; fi
+          # Skip tonight-*.mp4.b64 here; those are overlaid into _site/clips/ below
+          if [ -d assets-b64 ]; then
+            for f in assets-b64/*.b64; do
+              [ -f "$f" ] || continue
+              name=$(basename "$f" .b64)
+              case "$name" in tonight-*.mp4) continue ;; esac
+              base64 -d "$f" > "_site/$name"
+            done
+          fi
           if [ -f README.md ]; then cp README.md _site/; fi
           # Ship encoded clips only; never raw phone footage or base64 upload parts
           # Do not copy events.json — the page fetches Brax's feed from GitHub raw
           find clips -maxdepth 1 -type f -name 'tonight-*.mp4' -exec cp {} _site/clips/ \;
+          # Overlay base64 clip replacements (push connector is text-only; do not ship the .b64)
+          for f in assets-b64/tonight-*.mp4.b64; do
+            [ -f "$f" ] || continue
+            base64 -d "$f" > "_site/clips/$(basename "$f" .b64)"
+          done
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
