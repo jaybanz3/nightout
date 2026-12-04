@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T08:09:48-05:00",
+  "updated": "2026-12-04T14:20:00-05:00",
   "events": [
     {
       "id": "robert-glasper-2026-12-03-judsons-live",
@@ -906,6 +906,19 @@
       "source": "Dr. Phillips Center"
     },
     {
+      "id": "altamonte-small-business-networking-2026-12-18-eastmonte-park",
+      "title": "Altamonte Small Business Networking",
+      "category": "business",
+      "start": "2026-12-18T07:30:00-05:00",
+      "end": "2026-12-18T09:00:00-05:00",
+      "venue": "Eastmonte Park",
+      "area": "Altamonte Springs",
+      "price": "Free (Seminole County Chamber members, RSVP required)",
+      "url": "https://business.seminolebusiness.org/events/details/altamonte-small-business-networking-42208",
+      "image": "https://chambermaster.blob.core.windows.net/images/events/2138/42208/EventPhotoFull_asc_logo_h_2c_rgb.png",
+      "source": "Seminole County Chamber"
+    },
+    {
       "id": "helen-55-doolittle-twin-rova-2026-12-18-the-conduit",
       "title": "Helen 55, Doolittle, and Twin Rova",
       "category": "fun",
@@ -915,6 +928,18 @@
       "price": "See link",
       "url": "https://www.livenation.com/event/rZ7HnEZ1AfuU4V/helen-55-letters-to-part-and-doolittle-in-orlando",
       "source": "Live Nation"
+    },
+    {
+      "id": "networking-karaoke-with-andy-2026-12-18-deltona",
+      "title": "Networking Karaoke with Andy: Jingle, Mingle & Network",
+      "category": "business",
+      "start": "2026-12-18T19:00:00-05:00",
+      "end": "2026-12-18T21:00:00-05:00",
+      "venue": "1049 E Normandy Blvd",
+      "area": "Deltona",
+      "price": "Free",
+      "url": "https://ma.to/event/networking-karaoke-with-andy-18-dec-2026",
+      "source": "MATO"
     },
     {
       "id": "a-tremonti-christmas-tremonti-sings-sinatra-2026-12-18-walt-disney-theater-at-dr-phillips-center",
@@ -961,6 +986,30 @@
       "price": "See link",
       "url": "https://www.tkx.events/events/2000s-rave-2026-12-18",
       "source": "TKX"
+    },
+    {
+      "id": "snow-in-the-basement-2026-12-18-luna-bar",
+      "title": "Basement Party Series Presents \"Snow In The Basement\"",
+      "category": "fun",
+      "start": "2026-12-18T21:00:00-05:00",
+      "end": "2026-12-19T02:00:00-05:00",
+      "venue": "Luna Bar",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/basement-party-series-presents-snow-in-the-basement-tickets-2005408218967",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "ugly-sweater-party-2026-12-18-paddywagon-lake-buena-vista",
+      "title": "Ugly Sweater Party",
+      "category": "fun",
+      "start": "2026-12-18T21:00:00-05:00",
+      "venue": "Paddywagon Irish Pub Lake Buena Vista",
+      "area": "Lake Buena Vista",
+      "price": "See link",
+      "url": "https://paddywagonorlando.com/ugly-sweater-party-lbv-2026/",
+      "image": "https://paddywagonorlando.com/wp-content/uploads/2026/11/ugly-sweater-party-lbv-2026.jpg",
+      "source": "Paddywagon Orlando"
     }
   ]
 }
