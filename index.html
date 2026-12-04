@@ -1,57 +1,99 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>NightOut: watch the night before you go out</title>
+<meta name="description" content="Orlando is out. Watch it first. Clips from the rooms right now, $2 for 5 minutes, plus a free look at what’s on tonight.">
+<meta name="theme-color" content="#140e26">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NightOut">
+<meta property="og:title" content="NightOut: Orlando is out. Watch it first.">
+<meta property="og:description" content="Clips from Orlando’s rooms right now. $2 for 5 minutes. Free: tonight’s picks.">
+<meta property="og:url" content="https://jaybanz3.github.io/nightout/">
+<meta property="og:image" content="https://jaybanz3.github.io/nightout/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="NightOut: Watch live">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="NightOut: Orlando is out. Watch it first.">
+<meta name="twitter:description" content="Clips from Orlando’s rooms right now. $2 for 5 minutes. Free: tonight’s picks.">
+<meta name="twitter:image" content="https://jaybanz3.github.io/nightout/og-image.jpg">
+<script>(function(){var t="dark";try{var v=localStorage.getItem("nightout-theme");if(v==="light"||v==="dark")t=v}catch(e){}document.documentElement.setAttribute("data-theme",t)})();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f8f4fc;--card:#fff;--ink:#1a1030;--mute:#5d5278;--line:#e1d8ee;--hot:#d8206f;--hot-ink:#fff;--glow:#6c4dff;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#140e26;--card:#1e1636;--ink:#f4eeff;--mute:#b3a6d1;--line:#33284f;--hot:#ff4f9a;--hot-ink:#1a0a14;--glow:#8f78ff;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#140e26;--card:#1e1636;--ink:#f4eeff;--mute:#b3a6d1;--line:#33284f;--hot:#ff4f9a;--hot-ink:#1a0a14;--glow:#8f78ff;color-scheme:dark}
+:root{--bg:#f8f4fc;--card:#fff;--ink:#1a1030;--mute:#4d4368;--line:#e1d8ee;--hot:#d8206f;--hot-ink:#fff;--glow:#6c4dff;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#140e26;--card:#1e1636;--ink:#f4eeff;--mute:#c4b8e2;--line:#33284f;--hot:#ff4f9a;--hot-ink:#1a0a14;--glow:#8f78ff;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#140e26;--card:#1e1636;--ink:#f4eeff;--mute:#c4b8e2;--line:#33284f;--hot:#ff4f9a;--hot-ink:#1a0a14;--glow:#8f78ff;color-scheme:dark}
 html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 104px);scroll-behavior:smooth}
 *,*::before,*::after{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 "DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
 main,header,footer{max-width:640px;margin:0 auto;padding:0 20px}
-header{padding-top:20px;display:flex;justify-content:space-between;align-items:center;gap:12px}
-.pass-bar{display:none;position:sticky;top:env(safe-area-inset-top,0px);z-index:4;box-sizing:border-box;max-width:640px;width:calc(100% - 40px);margin:12px auto 0;padding:12px 12px 12px 18px;border-radius:22px;background:linear-gradient(90deg,var(--glow),var(--hot));color:#fff;box-shadow:0 8px 24px rgba(26,16,48,.2);align-items:center;gap:10px}
+header{padding-top:14px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.pass-bar{display:none;position:sticky;top:calc(env(safe-area-inset-top,0px) + 8px);z-index:4;box-sizing:border-box;max-width:640px;width:calc(100% - 40px);margin:10px auto 0;padding:8px 8px 8px 16px;border-radius:20px;background:linear-gradient(90deg,var(--glow),var(--hot));color:#fff;box-shadow:0 8px 26px color-mix(in srgb,var(--hot) 30%,rgba(26,16,48,.25));align-items:center;gap:10px}
 body.is-locked .pass-bar{display:flex}
 .pass-bar-copy{flex:1;min-width:0}
-.pass-bar-copy strong{display:block;font:800 18px/1.15 "Bricolage Grotesque","DM Sans",system-ui,sans-serif;letter-spacing:-.02em}
-.pass-bar-copy p{margin:3px 0 0;font-size:13px;line-height:1.3;opacity:.95}
-.pass-bar .btn{flex:0 0 auto;min-height:44px;padding:0 16px;background:#fff;color:#d8206f;border-color:#fff;font-size:15px;white-space:nowrap}
+.pass-bar-copy strong{display:block;font:800 17px/1.15 "Bricolage Grotesque","DM Sans",system-ui,sans-serif;letter-spacing:-.02em}
+.pass-bar-copy p{margin:2px 0 0;font-size:12.5px;line-height:1.3;opacity:.95}
+.pass-bar .btn{flex:0 0 auto;min-height:46px;padding:0 16px;background:#fff;color:#d8206f;border-color:#fff;font-size:15px;white-space:nowrap;animation:ctaGlow 2.4s ease-in-out infinite}
+@keyframes ctaGlow{0%,100%{box-shadow:0 0 0 0 rgba(255,255,255,.55),0 4px 14px rgba(26,16,48,.25)}50%{box-shadow:0 0 0 6px rgba(255,255,255,0),0 0 24px 4px rgba(255,79,154,.6)}}
 .pass-bar .btn:focus-visible{outline-color:#fff}
 .pass-chip,.member-chip{display:none;margin:0;padding:6px 12px;border-radius:999px;border:1px solid color-mix(in srgb,var(--hot) 35%,var(--line));background:color-mix(in srgb,var(--hot) 14%,var(--card));color:var(--hot);font:700 12px/1.2 "DM Sans",system-ui,sans-serif;white-space:nowrap}
 body.is-unlocked .pass-chip,body.is-member .member-chip{display:inline-flex;align-items:center}
 body.is-unlocked .pass-chip{font-variant-numeric:tabular-nums;letter-spacing:.01em}
 .header-chips{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end}
 .join-bar-cta{display:none;box-sizing:border-box;max-width:640px;width:calc(100% - 40px);margin:10px auto 0;font-size:14px;line-height:1.35;color:var(--mute)}
-body.is-locked:not(.is-member) .join-bar-cta{display:block}
+body.is-locked.is-expired:not(.is-member) .join-bar-cta{display:block}
 .join-bar-cta a{color:var(--hot);font-weight:700;text-decoration:none}
 #join{scroll-margin-top:120px}body.is-member #join-h,body.is-member #joinLead,body.is-member #joinForm{display:none}#joinIn .join-in-h{margin:8px 0 0;font:800 28px/1.1 "Bricolage Grotesque","DM Sans",system-ui,sans-serif;letter-spacing:-.03em}#join .mute.inline,#join label .mute{display:inline;margin:0;font-size:13px}
 @media (max-width:360px){.pass-bar{flex-wrap:wrap}.pass-bar .btn{width:100%}}
+@media (max-width:400px){.pass-bar .btn{font-size:14px;padding:0 13px}}
 body{background:
   radial-gradient(1200px 480px at 50% -40px,color-mix(in srgb,var(--hot) 16%,transparent),transparent 70%),
   radial-gradient(800px 360px at 100% 10%,color-mix(in srgb,var(--glow) 14%,transparent),transparent 65%),
   var(--bg)}
-h1{font-size:clamp(36px,10vw,58px);font-weight:800;margin:28px 0 12px}
+h1{font-size:clamp(31px,8.8vw,56px);font-weight:800;margin:18px 0 6px}
 .hero-watch{min-width:min(100%,220px)}
+.nw{white-space:nowrap}
 body.is-unlocked .hero-watch{display:none}
-.clip-lock{display:none;position:absolute;inset:0;z-index:2;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-decoration:none;color:#fff;background:rgba(16,8,24,.28)}
-.clip-lock i{display:flex;width:54px;height:54px;border-radius:50%;background:#fff;color:#d8206f;align-items:center;justify-content:center;font-style:normal;font-size:22px;line-height:1;box-shadow:0 8px 24px rgba(26,16,48,.35)}
-.clip-lock span{font:800 13px/1 "Bricolage Grotesque","DM Sans",system-ui,sans-serif;letter-spacing:.02em;text-shadow:0 1px 8px rgba(0,0,0,.45)}
-body.is-locked .clips-gate .clip-lock{display:flex}
-body.is-locked .clips-gate .clip{pointer-events:auto}
-body.is-locked .clips-gate .clip video{filter:blur(10px) brightness(.62) saturate(.9);pointer-events:none;transform:scale(1.06)}
+.clip-lock{display:none;position:absolute;inset:0;z-index:2;align-items:center;justify-content:center;text-decoration:none;color:#fff;background:rgba(16,8,24,.22)}
+.clip-lock i{display:flex;width:34px;height:34px;border-radius:50%;align-items:center;justify-content:center;background:rgba(20,14,38,.55);border:1px solid rgba(255,255,255,.35);box-shadow:0 0 18px rgba(255,79,154,.45)}
+body.is-locked .clip-locked .clip-lock{display:flex}
+body.is-locked .clip-locked video{filter:blur(8px) brightness(.6) saturate(1.05);pointer-events:none;transform:scale(1.08)}
+.clip-badge{position:absolute;left:10px;top:10px;z-index:3;display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:999px;background:rgba(20,14,38,.6);border:1px solid rgba(255,255,255,.3);color:#fff;font:700 12px/1.3 "DM Sans",system-ui,sans-serif;pointer-events:none}
+.clip-badge b{width:7px;height:7px;border-radius:50%;background:#ff4f9a;box-shadow:0 0 8px #ff4f9a}
+#preview{margin-top:16px}
+.pv-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:0 0 8px}
+.pv-head h2{font-size:20px;margin:0}
+.pv-head .mute{margin:0;font-size:13px}
+#preview .clips-row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0;padding:0;overflow:visible;scroll-snap-type:none}
+#preview .clip{flex:none;width:auto;border-radius:12px;font-size:11px}
+#preview .clip-hero{grid-column:1/-1;border-radius:16px}
+body.is-unlocked #preview .clips-row{grid-template-columns:1fr}
+@media (min-width:560px){body.is-unlocked #preview .clips-row{grid-template-columns:1fr 1fr}}
+.unlock-note{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin:10px 0 0;font-size:14px;color:var(--mute)}
+body.is-unlocked .unlock-note{display:none}
+.lock-link{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid color-mix(in srgb,var(--hot) 45%,var(--line));background:color-mix(in srgb,var(--hot) 10%,transparent);color:var(--hot);font:700 14px "DM Sans",system-ui,sans-serif;text-decoration:none}
+.lock-link:focus-visible{outline:3px solid var(--glow);outline-offset:2px}
+.unlock-note .already,.unlock .already{background:none;border:0;color:var(--mute);font:700 13px "DM Sans",system-ui,sans-serif;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:6px 4px;min-height:40px}
+.unlock-note .already-msg{flex-basis:100%;margin:0;max-width:40ch}
+.kicker{display:inline-flex;margin:0 0 8px;padding:3px 10px;border-radius:999px;font:700 12px/1.3 "DM Sans",system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--glow);background:color-mix(in srgb,var(--glow) 14%,transparent);border:1px solid color-mix(in srgb,var(--glow) 35%,var(--line))}
+.theme-toggle{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font:400 18px/1 system-ui,sans-serif;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+.theme-toggle:focus-visible{outline:3px solid var(--glow);outline-offset:2px}
+.foot-links a{color:var(--ink);font-weight:700;text-decoration:underline;text-underline-offset:3px}
 .card{box-shadow:0 10px 30px rgba(26,16,48,.06)}
 .logo{font:800 22px "Bricolage Grotesque","DM Sans",system-ui,sans-serif;letter-spacing:-.02em}
 .logo i{font-style:normal;color:var(--hot)}
 h1,h2{font-family:"Bricolage Grotesque","DM Sans",system-ui,sans-serif;letter-spacing:-.03em;line-height:1.05;margin:0}
-h1{font-size:clamp(36px,10vw,58px);font-weight:800;margin:28px 0 12px}
+h1{font-size:clamp(31px,8.8vw,56px);font-weight:800;margin:18px 0 6px}
 h2{font-size:26px;font-weight:700;margin-bottom:6px}
-.lead{font-size:18px;color:var(--mute);margin:0 0 24px;max-width:34ch}
+.lead{font-size:16px;line-height:1.45;color:var(--mute);margin:0;max-width:36ch}
+@media (min-width:560px){.lead{font-size:18px}h1{margin-top:28px}}
 .btns{display:flex;gap:10px;flex-wrap:wrap}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;border:2px solid var(--hot);background:var(--hot);color:var(--hot-ink);font:700 16px "DM Sans",system-ui,sans-serif;text-decoration:none;cursor:pointer}
 .btn.alt{background:transparent;color:var(--ink);border-color:var(--line)}
@@ -65,7 +107,7 @@ section{margin-top:44px}
 .status{font:800 28px "Bricolage Grotesque","DM Sans",system-ui,sans-serif;letter-spacing:-.02em}
 .clips-row{display:flex;gap:12px;margin-top:8px;padding:12px 0 16px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
 .clips-row .clips,.clips-row .clips-gate,.clips-row .gate-body{display:contents}
-#share{margin-top:0}
+#share{margin-top:16px}
 .clip{aspect-ratio:16/9;flex:0 0 80%;scroll-snap-align:start;border-radius:14px;background:linear-gradient(160deg,var(--glow),var(--hot));opacity:.85;display:flex;align-items:flex-end;padding:8px;font-size:12px;font-weight:700;color:#fff;overflow:hidden;position:relative}
 .clip video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .clip:has(video){opacity:1}
@@ -96,7 +138,11 @@ footer{padding:44px 20px 110px;color:var(--mute);font-size:13px}
 .event-title{font:700 18px "Bricolage Grotesque","DM Sans",system-ui,sans-serif;letter-spacing:-.02em;line-height:1.15}
 .event-when{font-weight:700;font-size:14px;color:var(--hot)}
 .event-where,.event-price{color:var(--mute);font-size:14px}
-.event-tag{display:inline-flex;align-self:start;margin-bottom:2px;padding:2px 10px;border-radius:999px;border:1px solid var(--line);font-size:12px;font-weight:700;color:var(--mute)}
+.event-tag{display:inline-flex;justify-self:start;align-self:start;width:auto;margin-bottom:2px;padding:1px 8px;border-radius:999px;border:1px solid var(--line);font-size:11px;line-height:1.5;font-weight:700;letter-spacing:.03em;text-transform:uppercase;color:var(--mute)}
+.event-tag.fun{color:var(--hot);border-color:color-mix(in srgb,var(--hot) 40%,var(--line))}
+.event-tag.business{color:var(--glow);border-color:color-mix(in srgb,var(--glow) 40%,var(--line))}
+.event-img.fallback{aspect-ratio:21/9}
+.event-price.tickets{color:var(--hot);font-weight:700}
 #teaser .btn{margin-top:16px}
 @media (max-width:380px){.tabs button{font-size:13px;padding:0 2px}}
 #featured{scroll-margin-top:120px}#featured .card{display:grid;gap:4px;scroll-margin-top:120px}#featured .event-tag{justify-self:start}
@@ -109,11 +155,9 @@ footer{padding:44px 20px 110px;color:var(--mute);font-size:13px}
 body.is-locked .gate-body{filter:blur(12px);pointer-events:none;user-select:none;-webkit-user-select:none;max-height:240px;overflow:hidden}
 body.is-locked .clips-gate .clip{user-select:none;-webkit-user-select:none}
 .gate{position:relative;margin-top:8px}
-.unlock{display:none;position:absolute;left:10px;right:10px;top:50%;transform:translateY(-50%);background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px;box-shadow:0 10px 30px rgba(26,16,48,.18);z-index:2}
-body.is-locked .unlock{display:grid;gap:8px;justify-items:center;text-align:center}
-.unlock-title{font:800 20px "Bricolage Grotesque","DM Sans",system-ui,sans-serif;letter-spacing:-.02em;margin:0}
-.unlock .btn{width:100%;max-width:280px}
-.unlock .already{background:none;border:0;color:var(--mute);font:700 14px "DM Sans",system-ui,sans-serif;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:8px;min-height:44px}
+.unlock{display:none;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:max-content;max-width:calc(100% - 20px);background:color-mix(in srgb,var(--card) 86%,transparent);border:1px solid var(--line);border-radius:18px;padding:12px 16px;box-shadow:0 10px 30px rgba(26,16,48,.18);z-index:2}
+body.is-locked .unlock{display:grid;gap:4px;justify-items:center;text-align:center}
+.unlock .mute{margin:0}
 .unlock .already:focus-visible{outline:3px solid var(--glow);outline-offset:2px}
 .unlock .already-msg{max-width:36ch}
 .spot-skel{display:grid;gap:10px;margin-top:14px}
@@ -121,7 +165,7 @@ body.is-locked .unlock{display:grid;gap:8px;justify-items:center;text-align:cent
 body.is-unlocked #spotsSkel{display:none}
 body.is-unlocked .gate-body{max-height:none;overflow:visible;filter:none;pointer-events:auto}
 @media (prefers-reduced-motion:reduce){body.is-locked .gate-body{filter:blur(8px)}}
-@media (prefers-reduced-motion:reduce){.fill{transition:none}.fill,.clip{animation:none}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){.fill{transition:none}.fill,.clip,.pass-bar .btn{animation:none}html{scroll-behavior:auto}}
 .view{display:none}.view.on{display:block}
 .tabs{position:fixed;left:0;right:0;bottom:0;z-index:5;display:flex;gap:4px;background:var(--card);border-top:1px solid var(--line);padding:6px 8px calc(8px + env(safe-area-inset-bottom,0px))}
 .tabs button{flex:1;min-height:48px;border:0;border-radius:12px;background:none;color:var(--mute);font:700 14px "DM Sans",system-ui,sans-serif;cursor:pointer}
@@ -130,25 +174,26 @@ body.is-unlocked .gate-body{max-height:none;overflow:visible;filter:none;pointer
 </style>
 </head>
 <body class="is-locked">
-<header><span class="logo">Night<i>Out</i></span><div class="header-chips"><p class="member-chip" id="memberChip">Member</p><p class="pass-chip" id="passChip" aria-live="polite">Watching: 5:00 left</p></div></header>
-<aside class="pass-bar" id="passBar" aria-label="Watch for $2">
+<header><span class="logo">Night<i>Out</i></span><div class="header-chips"><p class="member-chip" id="memberChip">Member</p><p class="pass-chip" id="passChip" aria-live="polite">Watching: 5:00 left</p><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode">☀</button></div></header>
+<aside class="pass-bar" id="passBar" aria-label="$2: live clips">
   <div class="pass-bar-copy">
-    <strong id="passBarTitle">5 minutes of the night: $2</strong>
-    <p id="passBarLine">Every clip, the full list, and what’s popping in Orlando.</p>
+    <strong id="passBarTitle">$2: live clips</strong>
+    <p id="passBarLine">5 minutes of every clip + all events.</p>
   </div>
-  <a class="btn" id="passBarBtn" href="https://square.link/u/WXuFJm6o">Watch for $2</a>
+  <a class="btn" id="passBarBtn" href="https://square.link/u/WXuFJm6o">Watch 5 minutes — $2</a>
 </aside>
-<p class="join-bar-cta" id="joinBarCta"><a href="#join">Join NightOut, it’s free</a> — first look at where the party’s at.</p>
+<p class="join-bar-cta" id="joinBarCta"><a href="#join">Free: tonight’s picks</a> — join and we’ll tell you where it’s going.</p>
 <main>
   <div class="view on" id="v-tonight">
-  <h1>Orlando is out. Watch it first.</h1>
-  <p class="lead">Clips from the rooms right now. Two dollars. Five minutes. Then go where the night actually is.</p>
-  <div class="btns">
-    <a class="btn hero-watch" id="heroWatch" href="https://square.link/u/WXuFJm6o">Watch 5 minutes — $2</a>
-    <button class="btn alt" type="button" data-go="book">Request a table</button>
-  </div>
+  <h1>Orlando is out. <span class="nw">Watch it first.</span></h1>
+  <p class="lead">Clips from the rooms right now. Watch first, then go where the night actually is.</p>
 
-  <section id="featured" aria-labelledby="featured-h"></section>
+  <section id="preview" aria-labelledby="pv-h">
+    <div class="pv-head"><h2 id="pv-h">Tonight’s clips</h2><p class="mute">First one’s free</p></div>
+    <div class="clips-row" id="clipsRow"><div class="clips" id="clips"></div></div>
+  </section>
+
+  <section id="featured" aria-labelledby="featured-h" hidden></section>
 
   <section id="tonight" aria-labelledby="t-h">
     <div class="card">
@@ -156,14 +201,24 @@ body.is-unlocked .gate-body{max-height:none;overflow:visible;filter:none;pointer
       <div class="meter" role="meter" aria-valuemin="0" aria-valuemax="100" aria-label="How busy it is right now"><div class="fill" id="fill"></div></div>
       <div class="status" id="status"></div>
       <p class="mute" id="demo" hidden>Demo numbers. Live data starts when the pilot club is connected.</p>
-      <div class="clips-row" id="clipsRow"><div class="clips" id="clips"></div></div>
       <button class="btn alt" id="share" type="button">Share tonight</button>
       <p class="msg" id="shareMsg" role="status"></p>
     </div>
   </section>
 
+  <section id="teaser" aria-labelledby="teaser-h">
+    <div class="card">
+      <h2 id="teaser-h">Happening tonight</h2>
+      <p class="mute" id="teaserUpdated" hidden></p>
+      <div id="teaserList" class="event-list"></div>
+      <p class="mute" id="teaserEmpty" hidden>Events coming soon</p>
+      <button class="btn alt" type="button" data-go="events">See all events</button>
+    </div>
+  </section>
+
   <section id="join" aria-labelledby="join-h">
     <div class="card">
+      <p class="kicker">Free: tonight’s picks</p>
       <h2 id="join-h">Join NightOut, it’s free.</h2>
       <p class="mute" id="joinLead">The night moves fast. Members get a first look at where the party’s at, picks texted or emailed, and early access when paid member perks drop.</p>
       <form id="joinForm" action="https://formsubmit.co/67ac10a857a1b6db10b9fe698495a747" method="POST">
@@ -189,17 +244,8 @@ body.is-unlocked .gate-body{max-height:none;overflow:visible;filter:none;pointer
     </div>
   </section>
 
-  <section id="teaser" aria-labelledby="teaser-h">
-    <div class="card">
-      <h2 id="teaser-h">Happening tonight</h2>
-      <p class="mute" id="teaserUpdated" hidden></p>
-      <div id="teaserList" class="event-list"></div>
-      <p class="mute" id="teaserEmpty" hidden>Events coming soon</p>
-      <button class="btn alt" type="button" data-go="events">See all events</button>
-    </div>
-  </section>
 
-  <section id="spots" aria-labelledby="spots-h">
+  <section id="spots" aria-labelledby="spots-h" hidden>
     <div class="card">
       <h2 id="spots-h">Hottest spots</h2>
       <div class="gate" data-gate="spots">
@@ -269,6 +315,7 @@ body.is-unlocked .gate-body{max-height:none;overflow:visible;filter:none;pointer
   <button type="button" data-go="events">Events</button>
 </nav>
 <footer>
+  <p class="foot-links"><a id="advertiseLink" href="mailto:jaserblack12@gmail.com?subject=Advertise%20on%20NightOut">Advertise on NightOut</a></p>
   <p>Filming notice: clips come only from rooms with signage at the door and on the floor. Crowd info is anonymous and we never show anyone’s location. Clips play with the sound off.</p>
 </footer>
 <script>
@@ -371,12 +418,12 @@ const PASS_KEY="nightout-watch-pass";
 const PASS_MS=5*60*1000;
 const PASS_EXPIRED_KEY="nightout-watch-expired";
 const PASS_BAR={
-  liveTitle:"5 minutes of the night: $2",
-  liveLine:"Every clip, the full list, and what’s popping in Orlando.",
-  liveBtn:"Watch for $2",
-  endTitle:"Time’s up. Another 5 minutes: $2",
-  endLine:"The night is still going. Watch the clips again.",
-  endBtn:"Watch again for $2"
+  liveTitle:"$2: live clips",
+  liveLine:"5 minutes of every clip + all events.",
+  liveBtn:"Watch 5 minutes — $2",
+  endTitle:"Time’s up. Another 5 minutes?",
+  endLine:"The night’s still going.",
+  endBtn:"Watch again — $2"
 };
 function readPass(){
   try{
@@ -422,6 +469,7 @@ function applyPass(){
   document.body.classList.toggle("is-unlocked",on);
   document.body.classList.toggle("is-locked",!on);
   setPassBarCopy(!on&&wasExpired());
+  document.body.classList.toggle("is-expired",!on&&wasExpired());
   const chip=document.getElementById("passChip");
   if(chip){
     if(on)chip.textContent="Watching: "+formatWatch(passRemaining())+" left";
@@ -445,17 +493,23 @@ function tickPass(){
   }
   if(chip)chip.textContent="Watching: "+formatWatch(ms)+" left";
 }
-function makeUnlock(){
-  const box=document.createElement("div");
-  box.className="unlock";
-  const h=document.createElement("h3");h.className="unlock-title";h.textContent="The rest of the night is $2";
-  const p=document.createElement("p");p.className="mute";p.textContent="Five minutes of every clip, the full events list, and hottest spots.";
-  const a=document.createElement("a");a.className="btn";a.href=CONFIG.passLink;a.textContent="Watch for $2";
-  armUnlockTrack(a);
-  const b=document.createElement("button");b.type="button";b.className="already";b.textContent="Already paid? Tap here";
+const LOCK_SVG='<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M7 10V7a5 5 0 0 1 10 0v3h1a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h1zm2 0h6V7a3 3 0 0 0-6 0v3z"/></svg>';
+function alreadyPaid(host){
+  const b=document.createElement("button");b.type="button";b.className="already";b.textContent="Already paid?";b.setAttribute("aria-expanded","false");
   const note=document.createElement("p");note.className="mute already-msg";note.hidden=true;note.textContent="Your 5 minutes of watch time stay on this phone or computer. If you paid on a different device, open this page on the one you paid with.";
   b.addEventListener("click",()=>{note.hidden=!note.hidden;b.setAttribute("aria-expanded",note.hidden?"false":"true")});
-  box.append(h,p,a,b,note);
+  host.append(b,note);
+}
+function lockLink(){
+  const a=document.createElement("a");a.className="lock-link";a.href=CONFIG.passLink;a.innerHTML=LOCK_SVG+"<span>Unlock with pass</span>";
+  armUnlockTrack(a);
+  return a;
+}
+function makeUnlock(label){
+  const box=document.createElement("div");
+  box.className="unlock";
+  box.appendChild(lockLink());
+  if(label){const p=document.createElement("p");p.className="mute";p.textContent=label;box.appendChild(p);}
   return box;
 }
 const MEMBER_KEY="nightout-member";
@@ -473,9 +527,9 @@ function applyMember(){
   const cta=document.getElementById("joinBarCta");
   if(cta){
     if(!hasPass()&&wasExpired()){
-      cta.innerHTML="<a href=\"#join\">Join free</a> — we’ll tell you where it’s going.";
+      cta.innerHTML="<a href=\"#join\">Free: tonight’s picks</a> — join and we’ll tell you where it’s going.";
     }else{
-      cta.innerHTML="<a href=\"#join\">Join NightOut, it’s free</a> — first look at where the party’s at.";
+      cta.innerHTML="<a href=\"#join\">Free: tonight’s picks</a> — first look at where the party’s at.";
     }
   }
 }
@@ -536,21 +590,12 @@ function joinNextUrl(){
     row.dataset.ready="1";
     const list=CONFIG.clips.map(normalizeClip);
     const n=Math.max(list.length,3);
-    let gate=null,gateBody=null,locked=false;
+    let lockedCount=0;
     for(let i=0;i<n;i++){
       const item=list[i]||{src:"",sponsored:false};
       const isFree=i===0||item.sponsored;
-      if(!isFree&&!gate){
-        gate=document.createElement("div");
-        gate.className="gate clips-gate";
-        gate.setAttribute("data-gate","clips");
-        gateBody=document.createElement("div");
-        gateBody.className="gate-body clips";
-        gate.appendChild(gateBody);
-        row.appendChild(gate);
-        locked=true;
-      }
-      const d=document.createElement("div");d.className="clip";
+      const d=document.createElement("div");
+      d.className="clip"+(i===0?" clip-hero":"")+(isFree?" clip-free":" clip-locked");
       if(clipSrcOk(item.src)){
         const v=document.createElement("video");v.src=item.src;v.muted=true;v.loop=true;v.playsInline=true;v.setAttribute("playsinline","");v.preload="metadata";
         if(isFree)v.autoplay=true;
@@ -561,23 +606,30 @@ function joinNextUrl(){
           tag.textContent=item.venue?("Sponsored · "+item.venue):"Sponsored";
           d.appendChild(tag);
           if(item.sponsorId) armSponsorPlay(v,item.sponsorId);
-        }else if(!isFree){
+        }else if(i===0){
+          const badge=document.createElement("span");badge.className="clip-badge";badge.innerHTML="<b aria-hidden='true'></b>Free preview";
+          d.appendChild(badge);
+        }else{
+          lockedCount++;
           const lock=document.createElement("a");
           lock.className="clip-lock";
           lock.href=CONFIG.passLink;
-          lock.innerHTML="<i aria-hidden='true'>▶</i><span>Watch for $2</span>";
+          lock.setAttribute("aria-label","Unlock with pass");
+          lock.innerHTML="<i>"+LOCK_SVG+"</i>";
           armUnlockTrack(lock);
           d.appendChild(lock);
         }
       }else{d.textContent="Clip coming tonight"}
-      (isFree||!gateBody?box:gateBody).appendChild(d);
+      box.appendChild(d);
     }
-    if(gate){
-      const u=makeUnlock();
-      u.classList.add("clips-unlock");
-      row.after(u);
+    if(lockedCount){
+      const note=document.createElement("div");note.className="unlock-note";
+      note.appendChild(lockLink());
+      const c=document.createElement("span");c.textContent=lockedCount+" more clip"+(lockedCount===1?"":"s")+" tonight";
+      note.appendChild(c);
+      alreadyPaid(note);
+      row.after(note);
     }
-    document.querySelectorAll("[data-gate]:not(.clips-gate)").forEach(g=>{if(!g.querySelector(".unlock"))g.appendChild(makeUnlock())});
   }
   function sponsorActive(s,today){
     if(!s||!s.name)return false;
@@ -598,17 +650,13 @@ function joinNextUrl(){
       const tier=String(s.tier||"featured").toLowerCase();
       return tier==="featured"||tier==="standard"||tier==="";
     });
+    const adLink=document.getElementById("advertiseLink");
+    if(adLink&&advertise&&advertise!=="#advertise")adLink.href=advertise;
     if(!featured.length){
-      const card=document.createElement("div");card.className="card";
-      const h=document.createElement("h2");h.id="featured-h";h.textContent="Your venue here";
-      const p=document.createElement("p");p.className="mute";p.textContent="Advertise on NightOut";
-      const btns=document.createElement("div");btns.className="btns";
-      const a=document.createElement("a");a.className="btn alt";a.href=advertise;a.textContent="Advertise on NightOut";
-      btns.appendChild(a);
-      card.append(h,p,btns);
-      host.appendChild(card);
+      host.hidden=true;
       return;
     }
+    host.hidden=false;
     featured.forEach((s,i)=>{
       const id=trackSlug(s.id||s.name);
       const card=document.createElement("div");card.className="card";
@@ -679,12 +727,45 @@ async function send(kind,form,msg){
     msg.textContent=kind==="booking"?"Request sent. We’ll email you to confirm.":"You’re on the list.";
   }catch(e){msg.textContent="That didn’t send. Check your connection and try again."}
 }
-function go(n){
+const TABS=["tonight","book","list","events"];
+function showTab(n,scroll){
   document.querySelectorAll(".view").forEach(v=>v.classList.toggle("on",v.id==="v-"+n));
-  document.querySelectorAll(".tabs button").forEach(b=>b.classList.toggle("on",b.dataset.go===n));
-  window.scrollTo(0,0);
+  document.querySelectorAll(".tabs button").forEach(b=>{const on=b.dataset.go===n;b.classList.toggle("on",on);if(b.closest(".tabs")){if(on)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current")}});
+  if(scroll!==false)window.scrollTo(0,0);
 }
+function tabFromHash(){const h=location.hash.slice(1);return TABS.indexOf(h)>=0?h:"tonight"}
+function go(n){
+  const target=n==="tonight"?location.pathname+location.search:"#"+n;
+  const here=n==="tonight"?(TABS.indexOf(location.hash.slice(1))<0):location.hash==="#"+n;
+  if(!here)history.pushState(null,"",target);
+  showTab(n);
+}
+window.addEventListener("popstate",()=>{
+  const h=location.hash.slice(1);
+  if(h&&TABS.indexOf(h)<0){
+    showTab("tonight",false);
+    const el=document.getElementById(h);if(el)el.scrollIntoView();
+  }else showTab(tabFromHash());
+});
+if(tabFromHash()!=="tonight")showTab(tabFromHash());
 document.querySelectorAll("[data-go]").forEach(b=>b.addEventListener("click",()=>go(b.dataset.go)));
+(function(){
+  const b=document.getElementById("themeToggle");if(!b)return;
+  const cur=()=>document.documentElement.getAttribute("data-theme")==="light"?"light":"dark";
+  function paint(){
+    const t=cur();
+    b.textContent=t==="dark"?"☀":"☾";
+    b.setAttribute("aria-label",t==="dark"?"Switch to light mode":"Switch to dark mode");
+    const m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",t==="dark"?"#140e26":"#f8f4fc");
+  }
+  b.addEventListener("click",()=>{
+    const n=cur()==="dark"?"light":"dark";
+    document.documentElement.setAttribute("data-theme",n);
+    try{localStorage.setItem("nightout-theme",n)}catch(e){}
+    paint();
+  });
+  paint();
+})();
 document.getElementById("share").addEventListener("click",async()=>{
   const shareUrl=(()=>{const u=new URL(location.href);u.searchParams.delete("pass");return u.toString()})();const d={title:"NightOut",text:"See what tonight looks like in downtown Orlando.",url:shareUrl},m=document.getElementById("shareMsg");
   try{
@@ -747,15 +828,50 @@ document.getElementById("joinForm").addEventListener("submit",e=>{
     const d=new Date(value);
     return isNaN(d.getTime())?null:d;
   }
-  function formatWhen(d){
+  const FALLBACK_IMG="event-fallback.jpg";
+  const DAY_MS=24*60*60*1000;
+  function etKey(d){return new Intl.DateTimeFormat("en-CA",{timeZone:TZ,year:"numeric",month:"2-digit",day:"2-digit"}).format(d)}
+  function etHour(d){return (+new Intl.DateTimeFormat("en-US",{timeZone:TZ,hour:"numeric",hour12:false}).format(d))%24}
+  function etMinutes(d){return etHour(d)*60+(+new Intl.DateTimeFormat("en-US",{timeZone:TZ,minute:"numeric"}).format(d))}
+  /* A "night" runs until 5 AM ET, so 1 AM still counts as tonight. */
+  function nightKey(d){return etKey(etHour(d)<5?new Date(d.getTime()-6*60*60*1000):d)}
+  function timeOf(d){return new Intl.DateTimeFormat("en-US",{hour:"numeric",minute:"2-digit",timeZone:TZ}).format(d)}
+  function dateOf(d){return new Intl.DateTimeFormat("en-US",{weekday:"short",month:"short",day:"numeric",timeZone:TZ}).format(d)}
+  function formatWhenPlain(d){
     const day=new Intl.DateTimeFormat("en-US",{weekday:"short",timeZone:TZ}).format(d);
-    const time=new Intl.DateTimeFormat("en-US",{hour:"numeric",minute:"2-digit",timeZone:TZ}).format(d);
-    return day+" "+time;
+    return day+" "+timeOf(d);
   }
   function formatUpdated(value){
     const d=asDate(value);
     if(!d)return "";
-    return "Updated "+formatWhen(d)+" ET";
+    return "Updated "+formatWhenPlain(d)+" ET";
+  }
+  function isMultiDay(ev){return !!ev.end&&(ev.end-ev.start)>20*60*60*1000&&etKey(ev.end)!==etKey(ev.start)}
+  function isTonight(ev,now){
+    const tk=nightKey(now);
+    if(isMultiDay(ev))return nightKey(ev.start)<=tk&&etKey(ev.end)>=tk;
+    return nightKey(ev.start)===tk;
+  }
+  function nightLabel(d){const h=etHour(d);return (h>=17||h<5)?"Tonight ":"Today "}
+  function formatWhen(ev){
+    const now=new Date();
+    const tk=nightKey(now),tmk=nightKey(new Date(now.getTime()+DAY_MS));
+    if(isMultiDay(ev)){
+      const through=" · through "+dateOf(ev.end);
+      if(isTonight(ev,now))return nightLabel(ev.start)+timeOf(ev.start)+through;
+      return dateOf(ev.start)+" "+timeOf(ev.start)+through;
+    }
+    const k=nightKey(ev.start);
+    if(k===tk)return nightLabel(ev.start)+timeOf(ev.start);
+    if(k===tmk)return "Tomorrow "+timeOf(ev.start);
+    return dateOf(ev.start)+" · "+timeOf(ev.start);
+  }
+  function tonightSort(ev){const m=etMinutes(ev.start);return m<300?m+1440:m}
+  function realPrice(p){
+    const t=String(p||"").trim();
+    if(!t)return "";
+    if(/^(see (the )?link|see website|tbd|tba|n\/a|varies)\.?$/i.test(t))return "";
+    return t;
   }
   function endsAt(ev,start){
     const end=asDate(ev.end);
@@ -782,6 +898,7 @@ document.getElementById("joinForm").addEventListener("submit",e=>{
         title:typeof ev.title==="string"?ev.title:"",
         category,
         start,
+        end:asDate(ev.end),
         venue:typeof ev.venue==="string"?ev.venue:"",
         area:typeof ev.area==="string"?ev.area:"",
         price:typeof ev.price==="string"?ev.price:(ev.price==null||ev.price===""?"":String(ev.price)),
@@ -808,22 +925,25 @@ document.getElementById("joinForm").addEventListener("submit",e=>{
     a.href=ev.url;
     a.target="_blank";
     a.rel="noopener";
-    if(ev.image){
-      const img=el("img","event-img");
-      img.src=ev.image;
-      img.alt="";
-      img.loading="lazy";
-      img.decoding="async";
-      img.addEventListener("error",()=>img.remove());
-      a.appendChild(img);
-    }
+    const img=el("img","event-img"+(ev.image?"":" fallback"));
+    img.src=ev.image||FALLBACK_IMG;
+    img.alt="";
+    img.loading="lazy";
+    img.decoding="async";
+    img.addEventListener("error",()=>{
+      if(img.getAttribute("src")!==FALLBACK_IMG){img.src=FALLBACK_IMG;img.classList.add("fallback");}
+      else img.remove();
+    });
+    a.appendChild(img);
     const body=el("div","event-body");
-    if(ev.category)body.appendChild(el("span","event-tag",ev.category==="fun"?"Fun":"Business"));
+    if(ev.category)body.appendChild(el("span","event-tag "+ev.category,ev.category==="fun"?"Fun":"Business"));
     body.appendChild(el("div","event-title",ev.title||"Untitled"));
-    body.appendChild(el("div","event-when",formatWhen(ev.start)));
+    body.appendChild(el("div","event-when",formatWhen(ev)));
     const where=venueLine(ev);
     if(where)body.appendChild(el("div","event-where",where));
-    if(ev.price)body.appendChild(el("div","event-price",ev.price));
+    const price=realPrice(ev.price);
+    if(price)body.appendChild(el("div","event-price",price));
+    else body.appendChild(el("div","event-price tickets","Tickets ↗"));
     a.appendChild(body);
     return a;
   }
@@ -840,9 +960,9 @@ document.getElementById("joinForm").addEventListener("submit",e=>{
     const restBox=document.getElementById("eventsRest");
     const gate=document.getElementById("eventsGate");
     const paid=hasPass();
-    const freeItems=pack.items.slice(0,3);
-    const restItems=pack.items.slice(3);
     const match=ev=>filter==="all"||ev.category===filter;
+    const filtered=pack.items.filter(match);
+    gate.querySelectorAll(".unlock").forEach(x=>x.remove());
     list.replaceChildren();
     restBox.replaceChildren();
     teaserList.replaceChildren();
@@ -857,17 +977,27 @@ document.getElementById("joinForm").addEventListener("submit",e=>{
     }
     setUpdated(document.getElementById("eventsUpdated"),pack.updated);
     setUpdated(document.getElementById("teaserUpdated"),pack.updated);
-    const top=pack.items.slice(0,3);
+    const now=new Date();
+    const tonight=pack.items.filter(ev=>isTonight(ev,now)).sort((a,b)=>tonightSort(a)-tonightSort(b));
+    const teaserH=document.getElementById("teaser-h");
+    const top=(tonight.length?tonight:pack.items).slice(0,3);
+    if(teaserH)teaserH.textContent=tonight.length?"Happening tonight":"Coming up";
     if(top.length===0)teaserEmpty.hidden=false;
     else{teaserEmpty.hidden=true;top.forEach(ev=>teaserList.appendChild(card(ev)));}
-    const visible=paid?pack.items.filter(match):freeItems.filter(match);
-    const locked=paid?[]:restItems.filter(match);
+    /* Free users always get a real preview of the current filter; only the rest is locked. */
+    const visible=paid?filtered:filtered.slice(0,3);
+    const locked=paid?[]:filtered.slice(3);
     if(visible.length===0&&locked.length===0)empty.hidden=false;
     else{
       empty.hidden=true;
       visible.forEach(ev=>list.appendChild(card(ev)));
     }
-    if(locked.length){gate.hidden=false;locked.forEach(ev=>restBox.appendChild(card(ev)));}
+    if(locked.length){
+      gate.hidden=false;
+      locked.slice(0,4).forEach(ev=>restBox.appendChild(card(ev)));
+      const what=filter==="business"?"business events":filter==="fun"?"fun events":"events";
+      gate.appendChild(makeUnlock(locked.length+" more "+what));
+    }
     else gate.hidden=true;
   }
   async function refresh(){

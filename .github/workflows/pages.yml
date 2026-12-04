@@ -30,6 +30,9 @@ jobs:
           if [ -f clips.json ]; then cp clips.json _site/; fi
           if [ -f sponsors.json ]; then cp sponsors.json _site/; fi
           if [ -f .nojekyll ]; then cp .nojekyll _site/; fi
+          if [ -f favicon.svg ]; then cp favicon.svg _site/; fi
+          # Binary images are committed as base64 text (the push connector is text-only); decode them here
+          if [ -d assets-b64 ]; then for f in assets-b64/*.b64; do base64 -d "$f" > "_site/$(basename "$f" .b64)"; done; fi
           if [ -f README.md ]; then cp README.md _site/; fi
           # Ship encoded clips only; never raw phone footage or base64 upload parts
           # Do not copy events.json — the page fetches Brax's feed from GitHub raw
