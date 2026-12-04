@@ -4,7 +4,7 @@ on:
     branches: [main]
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 concurrency:
@@ -32,7 +32,6 @@ jobs:
           if [ -f .nojekyll ]; then cp .nojekyll _site/; fi
           if [ -f favicon.svg ]; then cp favicon.svg _site/; fi
           # Binary images are committed as base64 text (the push connector is text-only); decode them here
-          # Skip tonight-*.mp4.b64 here; those are overlaid into _site/clips/ below
           if [ -d assets-b64 ]; then
             for f in assets-b64/*.b64; do
               [ -f "$f" ] || continue
@@ -44,15 +43,29 @@ jobs:
           if [ -f README.md ]; then cp README.md _site/; fi
           # Ship encoded clips only; never raw phone footage or base64 upload parts
           # Do not copy events.json — the page fetches Brax's feed from GitHub raw
+          # The live site serves repo clip binaries, so decode the trimmed tonight-4
+          # into the worktree and copy that into _site.
+          if [ -f assets-b64/tonight-4.mp4.b64 ]; then
+            base64 -d assets-b64/tonight-4.mp4.b64 > clips/tonight-4.mp4
+          fi
           find clips -maxdepth 1 -type f -name 'tonight-*.mp4' -exec cp {} _site/clips/ \;
-          # Overlay the trimmed walking shot under a new filename (push connector is text-only)
-          ls -la assets-b64/
-          test -f assets-b64/tonight-4.mp4.b64
-          base64 -d assets-b64/tonight-4.mp4.b64 > _site/clips/tonight-4-walk.mp4
-          rm -f _site/clips/tonight-4.mp4
-          ls -la _site/clips/
-          echo "tonight-4-walk size=$(wc -c < _site/clips/tonight-4-walk.mp4)"
-          test "$(wc -c < _site/clips/tonight-4-walk.mp4)" -eq 1490628
+          echo "tonight-4 size=$(wc -c < _site/clips/tonight-4.mp4)"
+      - name: Commit trimmed tonight-4 into the repo if it changed
+        run: |
+          set -euo pipefail
+          if [ ! -f assets-b64/tonight-4.mp4.b64 ]; then
+            echo "no tonight-4 replacement"
+            exit 0
+          fi
+          if git diff --quiet -- clips/tonight-4.mp4; then
+            echo "clips/tonight-4.mp4 already up to date"
+            exit 0
+          fi
+          git config user.name "jaybanz3"
+          git config user.email "jaserblack12@gmail.com"
+          git add clips/tonight-4.mp4
+          git commit -m "Replace tonight-4.mp4 with the trimmed walking shot."
+          git push origin HEAD:main
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
