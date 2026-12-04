@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T14:09:06-05:00",
+  "updated": "2026-12-03T20:17:49-05:00",
   "events": [
     {
       "id": "holiday-on-the-drive-2026-12-03-college-park",
@@ -25,18 +25,6 @@
       "url": "https://orlandochamberofcommerce.com/event-detail-page.php?id=6902518",
       "image": "https://app.orlandochamberofcommerce.com/storage/events/01m6fs5dxgnyr80rvevks752kw.jpg",
       "source": "Orlando Chamber of Commerce"
-    },
-    {
-      "id": "orlando-entrepreneurs-networking-mixer-2026-12-03-rusteak-ocoee",
-      "title": "Orlando Entrepreneurs Networking Mixer",
-      "category": "business",
-      "start": "2026-12-03T18:00:00-05:00",
-      "end": "2026-12-03T20:00:00-05:00",
-      "venue": "Rusteak Ocoee",
-      "area": "Ocoee",
-      "price": "See link",
-      "url": "https://www.meetup.com/meetup-group-udsnxyci/events/nvvbcvyjcqbfb/",
-      "source": "Meetup"
     },
     {
       "id": "christmas-in-the-park-2026-12-03-central-park-winter-park",
@@ -97,6 +85,18 @@
       "source": "Winter Park Chamber of Commerce"
     },
     {
+      "id": "oh-what-fun-holiday-festival-2026-12-04-lake-nona-town-center-boxi-park",
+      "title": "Oh, What Fun! Holiday Festival",
+      "category": "fun",
+      "start": "2026-12-04T17:00:00-05:00",
+      "end": "2026-12-04T22:00:00-05:00",
+      "venue": "Lake Nona Town Center & Boxi Park",
+      "area": "Lake Nona",
+      "price": "See link",
+      "url": "https://www.orlando.gov/Events/Oh-What-Fun-Holiday-Festival",
+      "source": "City of Orlando"
+    },
+    {
       "id": "tree-lighting-celebration-2026-12-04-lake-eola",
       "title": "2026 Tree Lighting Celebration",
       "category": "fun",
@@ -107,6 +107,19 @@
       "price": "Free",
       "url": "https://www.orlando.gov/Events/2026-Tree-Lighting-Celebration",
       "image": "https://www.orlando.gov/files/sharedassets/public/v/2/event-images/christmas-tree.jpg?w=1200",
+      "source": "City of Orlando"
+    },
+    {
+      "id": "eola-wonderland-christmas-tree-show-2026-12-04-lake-eola-park",
+      "title": "Eola Wonderland Christmas Tree Show",
+      "category": "fun",
+      "start": "2026-12-04T17:45:00-05:00",
+      "end": "2026-12-04T22:00:00-05:00",
+      "venue": "Lake Eola Park",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.orlando.gov/Events/Eola-Wonderland-Christmas-Tree-Show-2026",
+      "image": "https://www.orlando.gov/files/sharedassets/public/v/1/event-images/2024lakeeolachristmastree.png?w=1200",
       "source": "City of Orlando"
     },
     {
@@ -132,6 +145,18 @@
       "price": "See link",
       "url": "https://www.orlandoballet.org/performances-events/the-nutcracker/",
       "source": "Orlando Ballet"
+    },
+    {
+      "id": "orlando-renaissance-festival-2026-2026-12-05-southport-community-park",
+      "title": "Orlando Renaissance Festival 2026",
+      "category": "fun",
+      "start": "2026-12-05T10:00:00-05:00",
+      "end": "2026-12-05T17:30:00-05:00",
+      "venue": "Southport Community Park",
+      "area": "Southeast Orlando",
+      "price": "$25 adults, $18 ages 3-12",
+      "url": "https://www.orlando.gov/Events/Orlando-Renaissance-Festival-2026",
+      "source": "City of Orlando"
     },
     {
       "id": "holiday-movie-grinch-2026-12-05-lake-eola",
@@ -167,6 +192,17 @@
       "url": "https://www.livenation.com/event/1AeFZ_8Gkl7gwMZ/montell-fish-the-nest-tour",
       "image": "https://s1.ticketm.net/dam/a/f86/25c86793-3d44-47aa-b176-c35a14af9f86_TABLET_LANDSCAPE_LARGE_16_9.jpg",
       "source": "Live Nation"
+    },
+    {
+      "id": "broadway-rave-2026-12-05-the-beacham",
+      "title": "Broadway Rave",
+      "category": "fun",
+      "start": "2026-12-05T20:00:00-05:00",
+      "venue": "The Beacham",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.tkx.events/events/broadway-rave-2026-12-06-the-beacham-orlando",
+      "source": "TKX"
     },
     {
       "id": "krampusfest-2026-12-06-plaza-live",
