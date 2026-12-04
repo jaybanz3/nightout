@@ -46,10 +46,11 @@ jobs:
           # Do not copy events.json — the page fetches Brax's feed from GitHub raw
           find clips -maxdepth 1 -type f -name 'tonight-*.mp4' -exec cp {} _site/clips/ \;
           # Overlay base64 clip replacements (push connector is text-only; do not ship the .b64)
-          for f in assets-b64/tonight-*.mp4.b64; do
-            [ -f "$f" ] || continue
-            base64 -d "$f" > "_site/clips/$(basename "$f" .b64)"
-          done
+          ls -la assets-b64/
+          test -f assets-b64/tonight-4.mp4.b64
+          base64 -d assets-b64/tonight-4.mp4.b64 > _site/clips/tonight-4.mp4
+          echo "tonight-4 size=$(wc -c < _site/clips/tonight-4.mp4)"
+          test "$(wc -c < _site/clips/tonight-4.mp4)" -eq 1490628
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
