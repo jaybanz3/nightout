@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#140e26">
+<title>NightOut · Back office</title>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#140e26;--card:#1e1636;--ink:#f4eeff;--mute:#c4b8e2;--line:#33284f;--hot:#ff4f9a;--hot2:#d8206f;--glow:#8f78ff;--glow2:#6c4dff;--ok:#5ee0a0;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 "DM Sans",system-ui,sans-serif}
+body{min-height:100vh;background:radial-gradient(120% 60% at 10% -10%,color-mix(in srgb,var(--glow) 28%,transparent),transparent 60%),radial-gradient(100% 50% at 110% 0%,color-mix(in srgb,var(--hot) 22%,transparent),transparent 60%),var(--bg);background-attachment:fixed}
+.wrap{max-width:720px;margin:0 auto;padding:18px 16px 60px}
+h1,h2{font-family:"Bricolage Grotesque",system-ui,sans-serif;margin:0}
+h1{font-size:26px;font-weight:800}h1 span{color:var(--hot)}
+h2{font-size:18px;font-weight:700;margin:0 0 10px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px}
+.mute{color:var(--mute)}.small{font-size:12.5px}
+.card{background:color-mix(in srgb,var(--card) 92%,transparent);border:1px solid var(--line);border-radius:18px;padding:16px;margin:14px 0;box-shadow:0 0 0 1px color-mix(in srgb,var(--glow) 10%,transparent),0 10px 40px -18px color-mix(in srgb,var(--glow) 60%,transparent)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media (min-width:560px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.stat{background:#170f2c;border:1px solid var(--line);border-radius:14px;padding:12px}
+.stat b{display:block;font:800 28px/1.1 "Bricolage Grotesque",sans-serif;color:var(--ink);text-shadow:0 0 18px color-mix(in srgb,var(--hot) 45%,transparent)}
+.stat .lbl{font-size:12.5px;color:var(--mute)}
+.stat .today{font-size:12.5px;color:var(--ok);margin-top:2px}
+.tag{display:inline-block;font-size:11px;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--glow) 22%,transparent);color:#e3dcff;margin-top:6px}
+.btn{appearance:none;border:0;border-radius:999px;padding:10px 16px;font:700 14px "DM Sans",sans-serif;color:#fff;background:linear-gradient(90deg,var(--glow2),var(--hot));box-shadow:0 0 22px -4px color-mix(in srgb,var(--hot) 70%,transparent);cursor:pointer;text-decoration:none;display:inline-block}
+.btn.alt{background:#2a2048;box-shadow:none;border:1px solid var(--line)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:7px 4px;border-bottom:1px solid var(--line)}
+th{color:var(--mute);font-weight:500;font-size:12.5px}
+td.n{text-align:right;font-variant-numeric:tabular-nums}
+.links{display:grid;gap:8px}
+.links a{display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-radius:14px;background:#170f2c;border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:500}
+.links a::after{content:"↗";color:var(--hot)}
+.gate{max-width:360px;margin:18vh auto 0;text-align:center}
+.gate input{width:100%;margin:14px 0 10px;padding:12px 14px;border-radius:14px;border:1px solid var(--line);background:#170f2c;color:var(--ink);font:500 16px "DM Sans",sans-serif;text-align:center;letter-spacing:.08em}
+.err{color:var(--hot);min-height:1.4em}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.row input{flex:1;min-width:120px;padding:9px 12px;border-radius:999px;border:1px solid var(--line);background:#170f2c;color:var(--ink);font:inherit}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div id="gate" class="wrap gate">
+  <h1>Night<span>Out</span></h1>
+  <p class="mute">Back office</p>
+  <form id="gateForm" autocomplete="off">
+    <input id="code" type="password" inputmode="text" autocapitalize="characters" placeholder="Passcode" aria-label="Passcode">
+    <button class="btn" type="submit" style="width:100%">Unlock</button>
+  </form>
+  <p class="err" id="gateErr"></p>
+</div>
+
+<main id="app" class="wrap" hidden>
+  <div class="top">
+    <h1>Night<span>Out</span> <span class="mute" style="font-size:16px;color:var(--mute)">back office</span></h1>
+    <button class="btn" id="refresh" type="button">Refresh</button>
+  </div>
+  <p class="mute small" id="status">Loading…</p>
+  <p class="mute small">Aggregate counts only, from Abacus (namespace jaybanz3-nightout). "Today" is Eastern time. A dash means that counter has no hits yet. Auto-refreshes every 60s.</p>
+
+  <section class="card">
+    <h2>Funnel</h2>
+    <div class="grid" id="funnel"></div>
+  </section>
+
+  <section class="card">
+    <h2>Conversion</h2>
+    <div class="grid" id="conv"></div>
+    <p class="mute small" style="margin-top:10px">Visits are counted once per browser session. Paid returns are landings on <code>?pass=paid</code> after Square checkout.</p>
+  </section>
+
+  <section class="card">
+    <h2>Traffic</h2>
+    <div class="grid" id="traffic"></div>
+  </section>
+
+  <section class="card">
+    <h2>By referral (?ref=)</h2>
+    <table><thead><tr><th>Ref</th><th class="n">Visits</th><th class="n">Unlock taps</th><th class="n">Paid</th><th class="n">Joins</th></tr></thead><tbody id="refs"></tbody></table>
+    <form class="row" id="refForm" style="margin-top:10px"><input id="refIn" placeholder="Check another ref (e.g. linktree)"><button class="btn alt" type="submit">Add</button></form>
+  </section>
+
+  <section class="card">
+    <h2>Sponsors</h2>
+    <div id="sponsors" class="mute">Loading…</div>
+  </section>
+
+  <section class="card">
+    <h2>Content health</h2>
+    <div id="clips"></div>
+    <div id="events" style="margin-top:14px"></div>
+  </section>
+
+  <section class="card">
+    <h2>Quick links</h2>
+    <div class="links">
+      <a href="https://squareup.com/dashboard" target="_blank" rel="noopener">Square dashboard (revenue)</a>
+      <a href="https://mail.google.com/mail/u/0/#search/from%3Aformsubmit.co+%22New+NightOut+member%22" target="_blank" rel="noopener">Member signups in Gmail</a>
+      <a href="https://drive.google.com/drive/folders/1NH81RqHc32RzRosfSRG5YIrnvhrfm56p" target="_blank" rel="noopener">Drive clips inbox</a>
+      <a href="https://github.com/jaybanz3/nightout" target="_blank" rel="noopener">GitHub repo</a>
+      <a href="https://github.com/jaybanz3/nightout/actions" target="_blank" rel="noopener">GitHub Actions (deploys)</a>
+      <a href="https://jaybanz3.github.io/nightout/" target="_blank" rel="noopener">Live site</a>
+      <a href="../stats.html" target="_blank" rel="noopener">Public stats page</a>
+    </div>
+  </section>
+  <p class="mute small"><button class="btn alt" id="lock" type="button">Lock</button></p>
+</main>
+
+<script>
+const HASH="4afc9926f1e3cc3ee138d29c8f979ce6172be8e661b9edf8a61f4b93ef0cbb5e";
+const NS="jaybanz3-nightout",BASE="https://abacus.jasoncameron.dev";
+const NEW_SINCE="2026-12-04"; // pageview + tab-* counters started this day
+const REFS=["direct","ig","tiktok","flyer","text","linktree"];
+const TABS=["tonight","book","list","events"];
+const SK="nightout-admin-ok";
+async function sha(s){const b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(s));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("")}
+function show(){document.getElementById("gate").hidden=true;document.getElementById("app").hidden=false;start()}
+try{if(sessionStorage.getItem(SK)===HASH)show()}catch(e){}
+document.getElementById("gateForm").addEventListener("submit",async e=>{
+  e.preventDefault();
+  const v=document.getElementById("code").value.trim().toUpperCase();
+  if(await sha("nightout-admin:"+v)===HASH){try{sessionStorage.setItem(SK,HASH)}catch(_){}show()}
+  else document.getElementById("gateErr").textContent="Wrong passcode.";
+});
+document.getElementById("lock").addEventListener("click",()=>{try{sessionStorage.removeItem(SK)}catch(e){}location.reload()});
+
+const today=()=>new Date().toLocaleDateString("en-CA",{timeZone:"America/New_York"});
+const cache={};
+async function get(key){
+  try{const r=await fetch(BASE+"/get/"+NS+"/"+encodeURIComponent(key),{cache:"no-store"});const j=await r.json();return typeof j.value==="number"?j.value:null}catch(e){return null}
+}
+async function getMany(keys){const vals=await Promise.all(keys.map(get));const o={};keys.forEach((k,i)=>o[k]=vals[i]);return o}
+const f=v=>v==null?"—":v.toLocaleString("en-US");
+const pct=(a,b)=>(a==null||!b)?"—":(100*a/b).toFixed(1)+"%";
+function stat(label,all,td,tag){return `<div class="stat"><span class="lbl">${label}</span><b>${f(all)}</b>${td!==undefined?`<div class="today">Today: ${f(td)}</div>`:""}${tag?`<span class="tag">${tag}</span>`:""}</div>`}
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const slug=r=>String(r||"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"").slice(0,24);
+let extraRefs=[];
+try{extraRefs=JSON.parse(localStorage.getItem("nightout-admin-refs")||"[]")}catch(e){}
+
+async function loadStats(){
+  const d=today();
+  const base=["visits","unlock","redeem","member-join","pageview"];
+  const keys=[];base.forEach(k=>keys.push(k,k+"-"+d));TABS.forEach(t=>keys.push("tab-"+t,"tab-"+t+"-"+d));
+  const v=await getMany(keys);
+  const since=`counting since ${NEW_SINCE}`;
+  document.getElementById("funnel").innerHTML=
+    stat("Visits (sessions)",v.visits,v["visits-"+d])+
+    stat("Unlock taps ($2 button)",v.unlock,v["unlock-"+d])+
+    stat("Paid returns (?pass=paid)",v.redeem,v["redeem-"+d])+
+    stat("Member joins (free)",v["member-join"],v["member-join-"+d]);
+  document.getElementById("conv").innerHTML=
+    stat("Visit → unlock tap",null,undefined).replace("<b>—</b>",`<b>${pct(v.unlock,v.visits)}</b>`)+
+    stat("Unlock tap → paid",null,undefined).replace("<b>—</b>",`<b>${pct(v.redeem,v.unlock)}</b>`)+
+    stat("Visit → member join",null,undefined).replace("<b>—</b>",`<b>${pct(v["member-join"],v.visits)}</b>`);
+  document.getElementById("traffic").innerHTML=
+    stat("Page views",v.pageview,v["pageview-"+d],since)+
+    TABS.map(t=>stat("Tab: "+t,v["tab-"+t],v["tab-"+t+"-"+d],since)).join("");
+  const refs=[...new Set(REFS.concat(extraRefs))];
+  const rk=[];refs.forEach(r=>rk.push("r-"+r,"u-"+r,"rd-"+r,"mj-"+r));
+  const rv=await getMany(rk);
+  document.getElementById("refs").innerHTML=refs.map(r=>`<tr><td>${esc(r)}</td><td class="n">${f(rv["r-"+r])}</td><td class="n">${f(rv["u-"+r])}</td><td class="n">${f(rv["rd-"+r])}</td><td class="n">${f(rv["mj-"+r])}</td></tr>`).join("");
+}
+
+async function loadSponsors(){
+  const box=document.getElementById("sponsors");
+  let list=[];
+  try{const r=await fetch("../sponsors.json?t="+Date.now(),{cache:"no-store"});const j=await r.json();list=Array.isArray(j)?j:(j.sponsors||[])}catch(e){}
+  if(!list.length){box.innerHTML="No sponsors in sponsors.json yet. Per-venue views and taps (sp-&lt;id&gt;-imp / -link / -maps / -play) will show here once one is added.";return}
+  const d=today(),acts=["imp","link","maps","play"];
+  const rows=await Promise.all(list.map(async s=>{
+    const id=slug(s.id||s.name);const ks=[];acts.forEach(a=>ks.push(`sp-${id}-${a}`,`sp-${id}-${a}-${d}`));const v=await getMany(ks);
+    return `<tr><td>${esc(s.name||id)}<div class="small mute">${esc(id)}</div></td>${acts.map(a=>`<td class="n">${f(v[`sp-${id}-${a}`])}<div class="small" style="color:var(--ok)">${f(v[`sp-${id}-${a}-${d}`])}</div></td>`).join("")}</tr>`}));
+  box.innerHTML=`<table><thead><tr><th>Venue</th><th class="n">Views</th><th class="n">Link</th><th class="n">Directions</th><th class="n">Clip plays</th></tr></thead><tbody>${rows.join("")}</tbody></table><p class="small mute">Green = today.</p>`;
+}
+
+async function loadContent(){
+  const cb=document.getElementById("clips"),eb=document.getElementById("events");
+  try{
+    const j=await (await fetch("../clips.json?t="+Date.now(),{cache:"no-store"})).json();
+    const c=(j.clips||[]).map(x=>typeof x==="string"?{src:x}:x);
+    cb.innerHTML=`<p><b>${c.length}</b> clips in clips.json (first one is the free preview)</p><table><thead><tr><th>#</th><th>File</th><th>Shown as</th></tr></thead><tbody>${c.map((x,i)=>`<tr><td>${i+1}</td><td><a style="color:var(--ink)" href="../${esc(x.src)}" target="_blank" rel="noopener">${esc(x.src)}</a></td><td>${x.sponsored||x.sponsorId?"Sponsored":(i===0?"Free preview":"Locked")}</td></tr>`).join("")}</tbody></table>`;
+  }catch(e){cb.textContent="Couldn't load clips.json."}
+  try{
+    const j=await (await fetch("https://raw.githubusercontent.com/jaybanz3/nightout/main/events.json?t="+Date.now(),{cache:"no-store"})).json();
+    const ev=Array.isArray(j)?j:(j.events||[]);
+    const now=Date.now(),d=today();
+    const etDay=t=>new Date(t).toLocaleDateString("en-CA",{timeZone:"America/New_York"});
+    let up=0,ton=0,noimg=0,latest=null;
+    for(const e of ev){
+      const s=Date.parse(e.start);if(isNaN(s))continue;
+      const en=Date.parse(e.end)||s+3*3600e3;
+      if(en>now)up++;
+      if(en>now&&etDay(s)<=d&&etDay(en)>=d)ton++;
+      if(!e.image)noimg++;
+      if(latest==null||s>latest)latest=s;
+    }
+    eb.innerHTML=`<p><b>events.json</b> (Brax's feed, read-only)${j.updated?` · updated ${esc(new Date(j.updated).toLocaleString("en-US",{timeZone:"America/New_York",dateStyle:"medium",timeStyle:"short"}))} ET`:""}</p><div class="grid">${stat("Total events",ev.length)}${stat("Tonight (ET)",ton)}${stat("Upcoming (not ended)",up)}${stat("Missing image",noimg)}<div class="stat"><span class="lbl">Latest event date</span><b style="font-size:20px">${latest?esc(etDay(latest)):"—"}</b></div></div>`;
+  }catch(e){eb.textContent="Couldn't load events.json."}
+}
+
+let busy=false;
+async function refresh(){
+  if(busy)return;busy=true;const st=document.getElementById("status");st.textContent="Refreshing…";
+  await Promise.all([loadStats(),loadSponsors(),loadContent()]);
+  st.textContent="Updated "+new Date().toLocaleTimeString("en-US",{timeZone:"America/New_York",hour:"numeric",minute:"2-digit",second:"2-digit"})+" ET";busy=false;
+}
+let started=false;
+function start(){
+  if(started)return;started=true;
+  document.getElementById("refresh").addEventListener("click",refresh);
+  document.getElementById("refForm").addEventListener("submit",e=>{e.preventDefault();const r=slug(document.getElementById("refIn").value);if(r&&!extraRefs.includes(r)){extraRefs.push(r);try{localStorage.setItem("nightout-admin-refs",JSON.stringify(extraRefs))}catch(_){}}document.getElementById("refIn").value="";refresh()});
+  refresh();setInterval(()=>{if(document.visibilityState==="visible")refresh()},60000);
+}
+</script>
+</body>
+</html>

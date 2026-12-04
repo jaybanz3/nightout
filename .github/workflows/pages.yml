@@ -31,6 +31,7 @@ jobs:
           if [ -f sponsors.json ]; then cp sponsors.json _site/; fi
           if [ -f .nojekyll ]; then cp .nojekyll _site/; fi
           if [ -f favicon.svg ]; then cp favicon.svg _site/; fi
+          if [ -d ops-f44bf51b ]; then cp -r ops-f44bf51b _site/; fi
           # Binary images are committed as base64 text (the push connector is text-only); decode them here
           if [ -d assets-b64 ]; then
             for f in assets-b64/*.b64; do

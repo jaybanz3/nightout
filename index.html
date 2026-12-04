@@ -413,6 +413,17 @@ function trackMemberJoin(){
   const day=trackDay();
   return trackHits(["member-join","member-join-"+day,"mj-"+src,"mj-"+src+"-"+day]);
 }
+function trackPageview(){
+  if(!trackEnabled())return;
+  const day=trackDay();
+  setTimeout(()=>{trackHits(["pageview","pageview-"+day])},1500);
+}
+function trackTab(n){
+  if(!trackEnabled()||!n)return;
+  try{const sk="nightout-tab-"+n;if(sessionStorage.getItem(sk))return;sessionStorage.setItem(sk,"1")}catch(e){}
+  const day=trackDay();
+  setTimeout(()=>{trackHits(["tab-"+n,"tab-"+n+"-"+day])},800);
+}
 window.NightOutTrack={visit:trackVisit,unlock:trackUnlock,redeem:trackRedeem,sponsor:trackSponsor,sponsorImp:trackSponsorImp,member:trackMemberJoin,source:trackSource,enabled:trackEnabled,day:trackDay};
 const PASS_KEY="nightout-watch-pass";
 const PASS_MS=5*60*1000;
@@ -560,6 +571,7 @@ function joinNextUrl(){
   applyPass();
   applyMember();
   window.NightOutTrack.ready=trackVisit();
+  trackPageview();
 })();
 (function(){
   const lv=Math.max(0,Math.min(100,CONFIG.level));
@@ -732,6 +744,7 @@ function showTab(n,scroll){
   document.querySelectorAll(".view").forEach(v=>v.classList.toggle("on",v.id==="v-"+n));
   document.querySelectorAll(".tabs button").forEach(b=>{const on=b.dataset.go===n;b.classList.toggle("on",on);if(b.closest(".tabs")){if(on)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current")}});
   if(scroll!==false)window.scrollTo(0,0);
+  trackTab(n);
 }
 function tabFromHash(){const h=location.hash.slice(1);return TABS.indexOf(h)>=0?h:"tonight"}
 function go(n){
