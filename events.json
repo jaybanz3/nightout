@@ -1,54 +1,6 @@
 {
-  "updated": "2026-12-03T20:17:49-05:00",
+  "updated": "2026-12-04T08:09:48-05:00",
   "events": [
-    {
-      "id": "holiday-on-the-drive-2026-12-03-college-park",
-      "title": "Holiday on the Drive 2026",
-      "category": "fun",
-      "start": "2026-12-03T17:00:00-05:00",
-      "end": "2026-12-03T21:00:00-05:00",
-      "venue": "The Drive College Park",
-      "area": "College Park",
-      "price": "See link",
-      "url": "https://www.orlando.gov/Events/Holiday-on-the-Drive-2026",
-      "source": "City of Orlando"
-    },
-    {
-      "id": "orlando-business-social-2026-12-03-brother-jimmys",
-      "title": "Orlando Business Social at Brother Jimmy's",
-      "category": "business",
-      "start": "2026-12-03T18:00:00-05:00",
-      "end": "2026-12-03T21:00:00-05:00",
-      "venue": "Brother Jimmy's BBQ at ICON Park",
-      "area": "International Drive",
-      "price": "Free for members, $25 non-members",
-      "url": "https://orlandochamberofcommerce.com/event-detail-page.php?id=6902518",
-      "image": "https://app.orlandochamberofcommerce.com/storage/events/01m6fs5dxgnyr80rvevks752kw.jpg",
-      "source": "Orlando Chamber of Commerce"
-    },
-    {
-      "id": "christmas-in-the-park-2026-12-03-central-park-winter-park",
-      "title": "48th Annual Christmas in the Park",
-      "category": "fun",
-      "start": "2026-12-03T18:15:00-05:00",
-      "end": "2026-12-03T20:30:00-05:00",
-      "venue": "Central Park",
-      "area": "Winter Park",
-      "price": "Free",
-      "url": "https://morsemuseum.org/programs-events/christmas-in-the-park/",
-      "source": "Morse Museum"
-    },
-    {
-      "id": "candlelight-best-of-hans-zimmer-2026-12-03-the-abbey",
-      "title": "Candlelight: The Best of Hans Zimmer",
-      "category": "fun",
-      "start": "2026-12-03T18:30:00-05:00",
-      "venue": "The Abbey",
-      "area": "Downtown Orlando",
-      "price": "From $37.20",
-      "url": "https://feverup.com/m/275207",
-      "source": "Fever"
-    },
     {
       "id": "robert-glasper-2026-12-03-judsons-live",
       "title": "Robert Glasper",
@@ -60,29 +12,6 @@
       "price": "See link",
       "url": "https://www.drphillipscenter.org/show/robert-glasper-cbc1",
       "source": "Dr. Phillips Center"
-    },
-    {
-      "id": "rawayana-2026-12-03-kia-center",
-      "title": "Rawayana: ¿Dónde Es El After? World Tour",
-      "category": "fun",
-      "start": "2026-12-03T20:00:00-05:00",
-      "venue": "Kia Center",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.kiacenter.com/events/detail/rawayana-2026",
-      "source": "Kia Center"
-    },
-    {
-      "id": "winter-on-the-avenue-2026-12-04-winter-park",
-      "title": "Winter On the Avenue",
-      "category": "fun",
-      "start": "2026-12-04T17:00:00-05:00",
-      "end": "2026-12-04T21:00:00-05:00",
-      "venue": "Central Park and Park Avenue",
-      "area": "Winter Park",
-      "price": "Free",
-      "url": "https://www.winterpark.org/winter-on-the-avenue/",
-      "source": "Winter Park Chamber of Commerce"
     },
     {
       "id": "oh-what-fun-holiday-festival-2026-12-04-lake-nona-town-center-boxi-park",
@@ -97,6 +26,18 @@
       "source": "City of Orlando"
     },
     {
+      "id": "winter-on-the-avenue-2026-12-04-winter-park",
+      "title": "Winter On the Avenue",
+      "category": "fun",
+      "start": "2026-12-04T17:00:00-05:00",
+      "end": "2026-12-04T21:00:00-05:00",
+      "venue": "Central Park and Park Avenue",
+      "area": "Winter Park",
+      "price": "Free",
+      "url": "https://www.winterpark.org/winter-on-the-avenue/",
+      "source": "Winter Park Chamber of Commerce"
+    },
+    {
       "id": "tree-lighting-celebration-2026-12-04-lake-eola",
       "title": "2026 Tree Lighting Celebration",
       "category": "fun",
@@ -107,6 +48,18 @@
       "price": "Free",
       "url": "https://www.orlando.gov/Events/2026-Tree-Lighting-Celebration",
       "image": "https://www.orlando.gov/files/sharedassets/public/v/2/event-images/christmas-tree.jpg?w=1200",
+      "source": "City of Orlando"
+    },
+    {
+      "id": "merry-market-2026-12-04-lake-eola-park",
+      "title": "Merry Market",
+      "category": "fun",
+      "start": "2026-12-04T17:30:00-05:00",
+      "end": "2026-12-04T21:30:00-05:00",
+      "venue": "Lake Eola Park",
+      "area": "Downtown Orlando",
+      "price": "Free",
+      "url": "https://www.orlando.gov/Events/Merry-Market-2026",
       "source": "City of Orlando"
     },
     {
@@ -159,6 +112,18 @@
       "source": "City of Orlando"
     },
     {
+      "id": "winter-wonderland-extravaganza-at-baldwin-park-village-2026-12-05-mayor-glenda-hood-park",
+      "title": "Winter Wonderland Extravaganza at Baldwin Park Village",
+      "category": "fun",
+      "start": "2026-12-05T16:00:00-05:00",
+      "end": "2026-12-05T20:00:00-05:00",
+      "venue": "Mayor Glenda Hood Park",
+      "area": "Baldwin Park",
+      "price": "Free",
+      "url": "https://www.orlando.gov/Events/Winter-Wonderland-Extravaganza-at-Baldwin-Park-Village",
+      "source": "City of Orlando"
+    },
+    {
       "id": "holiday-movie-grinch-2026-12-05-lake-eola",
       "title": "Holiday Movies at Lake Eola Park: How the Grinch Stole Christmas",
       "category": "fun",
@@ -182,6 +147,17 @@
       "source": "Kia Center"
     },
     {
+      "id": "broadway-rave-2026-12-05-the-beacham",
+      "title": "Broadway Rave",
+      "category": "fun",
+      "start": "2026-12-05T20:00:00-05:00",
+      "venue": "The Beacham",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.tkx.events/events/broadway-rave-2026-12-06-the-beacham-orlando",
+      "source": "TKX"
+    },
+    {
       "id": "montell-fish-the-nest-tour-2026-12-05-house-of-blues",
       "title": "Montell Fish: The Nest Tour",
       "category": "fun",
@@ -192,17 +168,6 @@
       "url": "https://www.livenation.com/event/1AeFZ_8Gkl7gwMZ/montell-fish-the-nest-tour",
       "image": "https://s1.ticketm.net/dam/a/f86/25c86793-3d44-47aa-b176-c35a14af9f86_TABLET_LANDSCAPE_LARGE_16_9.jpg",
       "source": "Live Nation"
-    },
-    {
-      "id": "broadway-rave-2026-12-05-the-beacham",
-      "title": "Broadway Rave",
-      "category": "fun",
-      "start": "2026-12-05T20:00:00-05:00",
-      "venue": "The Beacham",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.tkx.events/events/broadway-rave-2026-12-06-the-beacham-orlando",
-      "source": "TKX"
     },
     {
       "id": "krampusfest-2026-12-06-plaza-live",
@@ -248,6 +213,18 @@
       "price": "From $49.75",
       "url": "https://entertainment.hardrock.com/events/trisha-paytas",
       "source": "Hard Rock"
+    },
+    {
+      "id": "offline-003-by-creator-social-irl-2026-12-07-historic-bar-room",
+      "title": "OFFLINE 003 by Creator Social IRL",
+      "category": "business",
+      "start": "2026-12-07T18:30:00-05:00",
+      "end": "2026-12-07T22:30:00-05:00",
+      "venue": "Historic Bar Room",
+      "area": "Longwood",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/offline-003-by-creator-social-irl-tickets-2004695376837",
+      "source": "Eventbrite"
     },
     {
       "id": "gobn-networking-weekly-meeting-2026-12-08-fumc-orlando",
@@ -346,6 +323,29 @@
       "source": "Meetup"
     },
     {
+      "id": "outlander-in-concert-2026-12-09-walt-disney-theater-at-dr-phillips-center",
+      "title": "Outlander in Concert",
+      "category": "fun",
+      "start": "2026-12-09T20:00:00-05:00",
+      "venue": "Walt Disney Theater at Dr. Phillips Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.visitorlando.com/event/outlander-in-concert/34102/",
+      "source": "Visit Orlando"
+    },
+    {
+      "id": "southeast-rug-orlando-december-2026-2026-12-10-embassy-suites-by-hilton-orlando-downtown",
+      "title": "Southeast RUG - Orlando December 2026",
+      "category": "business",
+      "start": "2026-12-10T09:00:00-05:00",
+      "end": "2026-12-10T17:00:00-05:00",
+      "venue": "Embassy Suites by Hilton Orlando Downtown",
+      "area": "Downtown Orlando",
+      "price": "Free to Oracle customers",
+      "url": "https://www.eventbrite.com/e/southeast-rug-orlando-december-2026-tickets-1980093652417",
+      "source": "Eventbrite"
+    },
+    {
       "id": "volvamos-a-decir-si-vendor-networking-2026-12-10-santa-rosa-casselberry",
       "title": "Volvamos a Decir Sí | Orlando Vendor Networking Gathering",
       "category": "business",
@@ -418,6 +418,18 @@
       "source": "Eventbrite"
     },
     {
+      "id": "merry-market-2026-12-11-lake-eola-park",
+      "title": "Merry Market",
+      "category": "fun",
+      "start": "2026-12-11T17:30:00-05:00",
+      "end": "2026-12-11T21:30:00-05:00",
+      "venue": "Lake Eola Park",
+      "area": "Downtown Orlando",
+      "price": "Free",
+      "url": "https://www.orlando.gov/Events/Merry-Market-2026",
+      "source": "City of Orlando"
+    },
+    {
       "id": "naughty-vs-nice-pub-crawl-2026-12-11-curry-ford-west",
       "title": "Naughty vs. Nice Pub Crawl 2026",
       "category": "fun",
@@ -430,6 +442,17 @@
       "source": "City of Orlando"
     },
     {
+      "id": "the-lemon-twigs-2026-12-11-the-social",
+      "title": "The Lemon Twigs",
+      "category": "fun",
+      "start": "2026-12-11T18:00:00-05:00",
+      "venue": "The Social",
+      "area": "Downtown Orlando",
+      "price": "$25 + fees",
+      "url": "https://www.tkx.events/events/the-lemon-twigs-2026-12-11",
+      "source": "TKX"
+    },
+    {
       "id": "sabaton-legends-on-tour-2026-12-11-hard-rock-live",
       "title": "Sabaton: Legends on Tour",
       "category": "fun",
@@ -439,6 +462,17 @@
       "price": "From $54.50",
       "url": "https://www.livenation.com/event/16eFZ_AfZG7DBn1/sabaton-legends-on-tour",
       "source": "Live Nation"
+    },
+    {
+      "id": "reggaeton-y2k-2026-12-11-the-beacham",
+      "title": "Reggaetón Y2K",
+      "category": "fun",
+      "start": "2026-12-11T21:00:00-05:00",
+      "venue": "The Beacham",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.tkx.events/events/reggaetn-y2k-2026-12-11",
+      "source": "TKX"
     },
     {
       "id": "lattes-and-latinas-vision-boards-2026-12-12-1000-legion-place",
@@ -499,15 +533,15 @@
       "source": "City of Orlando"
     },
     {
-      "id": "holiday-movie-elf-2026-12-12-lake-eola",
-      "title": "Holiday Movies at Lake Eola Park: Elf",
+      "id": "secondhand-serenade-2026-12-12-the-social",
+      "title": "Secondhand Serenade",
       "category": "fun",
-      "start": "2026-12-12T19:00:00-05:00",
-      "venue": "East Lawn at Lake Eola Park",
+      "start": "2026-12-12T18:00:00-05:00",
+      "venue": "The Social",
       "area": "Downtown Orlando",
-      "price": "Free",
-      "url": "https://www.orlando.gov/Events/Holiday-Movies-at-Lake-Eola-Park-Elf-2026",
-      "source": "City of Orlando"
+      "price": "See link",
+      "url": "https://www.tkx.events/events/secondhand-serenade-2026-12-12",
+      "source": "TKX"
     },
     {
       "id": "violectric-holiday-show-2026-12-12-lake-eola",
@@ -519,6 +553,17 @@
       "price": "Free",
       "url": "https://www.downtownorlando.com/Fun/Events/Violectric-Holiday-Show-2026",
       "source": "Downtown Orlando"
+    },
+    {
+      "id": "holiday-movie-elf-2026-12-12-lake-eola",
+      "title": "Holiday Movies at Lake Eola Park: Elf",
+      "category": "fun",
+      "start": "2026-12-12T19:00:00-05:00",
+      "venue": "East Lawn at Lake Eola Park",
+      "area": "Downtown Orlando",
+      "price": "Free",
+      "url": "https://www.orlando.gov/Events/Holiday-Movies-at-Lake-Eola-Park-Elf-2026",
+      "source": "City of Orlando"
     },
     {
       "id": "approximately-12-pubs-of-christmas-2026-12-12-mills-50",
@@ -541,6 +586,17 @@
       "price": "See link",
       "url": "https://www.drphillipscenter.org/show/lauren-daigle-hj2z",
       "source": "Dr. Phillips Center"
+    },
+    {
+      "id": "club-slayyy-2026-12-12-the-beacham",
+      "title": "Club Slayyy",
+      "category": "fun",
+      "start": "2026-12-12T21:00:00-05:00",
+      "venue": "The Beacham",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.tkx.events/events/club-slayyy-2026-12-12",
+      "source": "TKX"
     },
     {
       "id": "queens-in-celebration-womens-christmas-brunch-2026-12-13-stk",
@@ -567,6 +623,17 @@
       "source": "City of Orlando"
     },
     {
+      "id": "american-football-2026-12-13-the-plaza-live",
+      "title": "American Football with she's green",
+      "category": "fun",
+      "start": "2026-12-13T20:00:00-05:00",
+      "venue": "The Plaza Live",
+      "area": "Milk District",
+      "price": "See link",
+      "url": "https://www.plazaliveorlando.org/shows/american-football-13-dec",
+      "source": "The Plaza Live"
+    },
+    {
       "id": "lovestruck-robot-dtolive-2026-12-13-lake-eola-amphitheater",
       "title": "Lovestruck Robot - DTOLive!",
       "category": "fun",
@@ -579,15 +646,16 @@
       "source": "City of Orlando"
     },
     {
-      "id": "american-football-2026-12-13-the-plaza-live",
-      "title": "American Football with she's green",
-      "category": "fun",
-      "start": "2026-12-13T20:00:00-05:00",
-      "venue": "The Plaza Live",
-      "area": "Milk District",
-      "price": "See link",
-      "url": "https://www.plazaliveorlando.org/shows/american-football-13-dec",
-      "source": "The Plaza Live"
+      "id": "winter-park-professional-women-luncheon-2026-12-14-winter-park-chamber-of-commerce",
+      "title": "Winter Park Professional Women Luncheon",
+      "category": "business",
+      "start": "2026-12-14T11:30:00-05:00",
+      "end": "2026-12-14T13:00:00-05:00",
+      "venue": "Winter Park Chamber of Commerce",
+      "area": "Winter Park",
+      "price": "$35 members, $50 nonmembers",
+      "url": "https://business.winterpark.org/events/details/winter-park-professional-women-5055194",
+      "source": "Winter Park Chamber of Commerce"
     },
     {
       "id": "orlando-magic-vs-philadelphia-76ers-2026-12-14-kia-center",
@@ -613,6 +681,30 @@
       "source": "Meetup"
     },
     {
+      "id": "crema-at-nona-morning-networking-2026-12-15-nona-blue-modern-tavern",
+      "title": "Crema at Nona Morning Networking",
+      "category": "business",
+      "start": "2026-12-15T08:30:00-05:00",
+      "end": "2026-12-15T09:45:00-05:00",
+      "venue": "Nona Blue Modern Tavern",
+      "area": "Lake Nona",
+      "price": "Free",
+      "url": "https://cremaatnona.com/events/crema-at-nona-2026-12-15",
+      "source": "Crema at Nona"
+    },
+    {
+      "id": "dr-phillips-chamber-monthly-luncheon-2026-12-15-burntwood-tavern",
+      "title": "Dr. Phillips Chamber Monthly Luncheon",
+      "category": "business",
+      "start": "2026-12-15T12:00:00-05:00",
+      "end": "2026-12-15T13:00:00-05:00",
+      "venue": "Burntwood Tavern",
+      "area": "Dr. Phillips",
+      "price": "Free (pay for your meal)",
+      "url": "https://drphillipschamber.org/event/dr-phillips-chamber-monthly-luncheon/2026-12-15/",
+      "source": "Dr. Phillips Chamber of Commerce"
+    },
+    {
       "id": "19th-hole-golf-networking-2026-12-15-dubsdread",
       "title": "19th Hole Golf Networking",
       "category": "business",
@@ -623,6 +715,30 @@
       "price": "$35",
       "url": "https://www.meetup.com/19th-hole-golf-networking/events/312051702/",
       "source": "Meetup"
+    },
+    {
+      "id": "bca-end-of-year-business-celebration-and-christmas-party-2026-12-15-roccos-tacos-and-tequila-bar",
+      "title": "BCA End-of-Year Business Celebration and Christmas Party",
+      "category": "business",
+      "start": "2026-12-15T17:30:00-05:00",
+      "end": "2026-12-15T20:00:00-05:00",
+      "venue": "Rocco's Tacos & Tequila Bar",
+      "area": "Sand Lake Road",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/bca-end-of-year-business-celebration-and-christmas-party-tickets-2005822101902",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "move-monthly-business-networking-2026-12-15-flame-kabob-orlando",
+      "title": "MOVE Monthly Business Networking",
+      "category": "business",
+      "start": "2026-12-15T18:00:00-05:00",
+      "end": "2026-12-15T20:00:00-05:00",
+      "venue": "Flame Kabob Orlando",
+      "area": "Dr. Phillips",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/move-monthly-business-networking-tickets-2005644113534",
+      "source": "Eventbrite"
     },
     {
       "id": "orlando-solar-bears-vs-jacksonville-icemen-2026-12-15-kia-center",
@@ -648,18 +764,6 @@
       "source": "City of Orlando"
     },
     {
-      "id": "multi-vertical-business-networking-2026-12-16-selva-rosa",
-      "title": "Multi-Vertical Business Networking | Elevating Your Potential",
-      "category": "business",
-      "start": "2026-12-16T18:00:00-05:00",
-      "end": "2026-12-16T20:00:00-05:00",
-      "venue": "Selva Rosa Cocina & Bar",
-      "area": "Maitland",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/multi-vertical-business-networking-elevating-your-potential-orlando-tickets-2001005149267",
-      "source": "Eventbrite"
-    },
-    {
       "id": "ococ-christmas-party-2026-12-16-eola-view",
       "title": "2nd Annual Orlando Chamber of Commerce Christmas Party",
       "category": "business",
@@ -673,6 +777,18 @@
       "source": "Orlando Chamber of Commerce"
     },
     {
+      "id": "multi-vertical-business-networking-2026-12-16-selva-rosa",
+      "title": "Multi-Vertical Business Networking | Elevating Your Potential",
+      "category": "business",
+      "start": "2026-12-16T18:00:00-05:00",
+      "end": "2026-12-16T20:00:00-05:00",
+      "venue": "Selva Rosa Cocina & Bar",
+      "area": "Maitland",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/multi-vertical-business-networking-elevating-your-potential-orlando-tickets-2001005149267",
+      "source": "Eventbrite"
+    },
+    {
       "id": "orlando-magic-vs-cleveland-cavaliers-2026-12-16-kia-center",
       "title": "Orlando Magic vs. Cleveland Cavaliers",
       "category": "fun",
@@ -682,6 +798,17 @@
       "price": "See link",
       "url": "https://www.nba.com/game/cle-vs-orl-0022600372",
       "source": "NBA"
+    },
+    {
+      "id": "r-and-b-winedown-2026-12-16-the-social",
+      "title": "R&B Winedown",
+      "category": "fun",
+      "start": "2026-12-16T21:00:00-05:00",
+      "venue": "The Social",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.tkx.events/events/rb-winedown-2026-12-16",
+      "source": "TKX"
     },
     {
       "id": "joint-chamber-speed-networking-2026-12-17-seminole-state-heathrow",
@@ -695,6 +822,18 @@
       "url": "https://business.seminolebusiness.org/events/details/joint-chamber-speed-networking-social-with-seminole-county-chamber-and-the-hispanic-chamber-of-metro-orlando-44720",
       "image": "https://chambermaster.blob.core.windows.net/images/events/2138/44720/EventSNPImage_SpeedNetworkingSocialInvite12-17(Seminole).png",
       "source": "Seminole County Chamber"
+    },
+    {
+      "id": "merry-market-2026-12-17-lake-eola-park",
+      "title": "Merry Market",
+      "category": "fun",
+      "start": "2026-12-17T17:30:00-05:00",
+      "end": "2026-12-17T21:30:00-05:00",
+      "venue": "Lake Eola Park",
+      "area": "Downtown Orlando",
+      "price": "Free",
+      "url": "https://www.orlando.gov/Events/Merry-Market-2026",
+      "source": "City of Orlando"
     },
     {
       "id": "orlando-entrepreneurs-networking-mixer-2026-12-17-rusteak-ocoee",
@@ -778,6 +917,17 @@
       "source": "Live Nation"
     },
     {
+      "id": "a-tremonti-christmas-tremonti-sings-sinatra-2026-12-18-walt-disney-theater-at-dr-phillips-center",
+      "title": "A Tremonti Christmas: Tremonti Sings Sinatra",
+      "category": "fun",
+      "start": "2026-12-18T20:00:00-05:00",
+      "venue": "Walt Disney Theater at Dr. Phillips Center",
+      "area": "Downtown Orlando",
+      "price": "$46.91–$265.21",
+      "url": "https://orlandocitizen.com/tremonti-sings-sinatra-orlando-december-18/",
+      "source": "Orlando Citizen"
+    },
+    {
       "id": "david-bisbal-tour-eternos-2026-12-18-hard-rock-live",
       "title": "David Bisbal - Tour Eternos 2026",
       "category": "fun",
@@ -788,6 +938,29 @@
       "price": "$59.50–$129.50",
       "url": "https://www.livenation.com/event/17FOv0G65l6e4js/david-bisbal-tour-eternos-2026",
       "source": "Live Nation"
+    },
+    {
+      "id": "sass-band-dtolive-2026-12-18-lake-eola-amphitheater",
+      "title": "Sass Band - DTOLive!",
+      "category": "fun",
+      "start": "2026-12-18T20:00:00-05:00",
+      "end": "2026-12-18T21:30:00-05:00",
+      "venue": "Lake Eola Amphitheater",
+      "area": "Downtown Orlando",
+      "price": "Free",
+      "url": "https://www.orlando.gov/Events/Sass-Band-DTOLive-Holiday",
+      "source": "City of Orlando"
+    },
+    {
+      "id": "2000s-rave-2026-12-18-the-beacham",
+      "title": "2000's Rave",
+      "category": "fun",
+      "start": "2026-12-18T21:00:00-05:00",
+      "venue": "The Beacham",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.tkx.events/events/2000s-rave-2026-12-18",
+      "source": "TKX"
     }
   ]
 }
