@@ -1,9 +1,6 @@
 {
   "clips": [
     {"src": "clips/tonight-4.mp4", "audio": true, "previewStart": 4.1},
-    {"src": "clips/tonight-5.mp4", "audio": true, "previewStart": 2.05},
-    "clips/tonight-3.mp4",
-    "clips/tonight-1.mp4",
-    "clips/tonight-2.mp4"
+    {"src": "clips/tonight-5.mp4", "audio": true, "previewStart": 2.05}
   ]
 }

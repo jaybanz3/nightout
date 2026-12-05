@@ -82,7 +82,7 @@ body.is-locked .clip-locked .clip-ctrl{display:none}
 .pv-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:0 0 8px}
 .pv-head h2{font-size:20px;margin:0}
 .pv-head .mute{margin:0;font-size:13px}
-#preview .clips-row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0;padding:0;overflow:visible;scroll-snap-type:none}
+#preview .clips-row{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:0;padding:0;overflow:visible;scroll-snap-type:none}
 #preview .clip{flex:none;width:auto;border-radius:12px;font-size:11px}
 #preview .clip-hero{grid-column:1/-1;border-radius:16px}
 body.is-unlocked #preview .clips-row{grid-template-columns:1fr}
@@ -330,7 +330,7 @@ body.is-unlocked .gate-body{max-height:none;overflow:visible;filter:none;pointer
   <p>Filming notice: clips come only from rooms with signage at the door and on the floor. Crowd info is anonymous and we never show anyone’s location. Clips play with the sound off.</p>
 </footer>
 <script>
-const CONFIG={club:"downtown Orlando",level:68,threshold:40,demo:true,endpoint:"https://formsubmit.co/ajax/67ac10a857a1b6db10b9fe698495a747",passLink:"https://square.link/u/WXuFJm6o",clips:[{src:"clips/tonight-4.mp4",audio:true,previewStart:4.1},{src:"clips/tonight-5.mp4",audio:true,previewStart:2.05},"clips/tonight-3.mp4","clips/tonight-1.mp4","clips/tonight-2.mp4"]};
+const CONFIG={club:"downtown Orlando",level:68,threshold:40,demo:true,endpoint:"https://formsubmit.co/ajax/67ac10a857a1b6db10b9fe698495a747",passLink:"https://square.link/u/WXuFJm6o",clips:[{src:"clips/tonight-4.mp4",audio:true,previewStart:4.1},{src:"clips/tonight-5.mp4",audio:true,previewStart:2.05}]};
 document.getElementById("club").textContent=CONFIG.club;
 const TRACK={ns:"jaybanz3-nightout",base:"https://abacus.jasoncameron.dev"};
 function trackDay(){
@@ -602,25 +602,43 @@ function joinNextUrl(){
     if(e.isIntersecting){
       if(host.dataset.userPaused==="1"||host.classList.contains("is-ended"))return;
       v.play().catch(()=>{});
-    }else{
+    }else if(!host._seeking){
       v.pause();
     }
   }),{threshold:.4});
   function previewStart(host){const t=parseFloat(host.dataset.previewStart||"");return t>0?t:0}
-  function seekPreview(v,host){
-    if(host.classList.contains("is-watching")||host._seeking)return;
-    const t=previewStart(host);
-    if(!(t>0) || v.currentTime+0.05>=t)return;
-    if(v.readyState<2)return;
+  function inWatch(host){return host.classList.contains("is-watching")}
+  function seekTo(v,host,t){
+    if(host._seeking)return;
     host._seeking=true;
     const token=(host._seekToken||0)+1;host._seekToken=token;
     try{v.currentTime=t}catch(e){host._seeking=false}
-    setTimeout(()=>{if(host._seekToken===token)host._seeking=false},800);
+    setTimeout(()=>{if(host._seekToken===token)host._seeking=false},500);
+  }
+  /* Native loop jumps to 0 and flashes/glitches on iOS when the hook starts mid-file.
+     Keep loop off in preview and jump straight back to the hook. */
+  function startPreview(v,host){
+    if(inWatch(host))return;
+    v.loop=false;
+    const t=previewStart(host);
+    if(t>0 && v.readyState>=1 && (v.ended || v.currentTime+0.05<t)) seekTo(v,host,t);
+  }
+  function onPreviewClock(v,host){
+    if(inWatch(host)||host._seeking||v.readyState<2)return;
+    const t=previewStart(host);
+    const dur=v.duration||0;
+    if(dur && !v.paused && v.currentTime>=Math.max(t,dur-0.14)){
+      seekTo(v,host,t);
+      if(host.dataset.userPaused!=="1")v.play().catch(()=>{});
+      return;
+    }
+    if(t>0 && v.currentTime+0.05<t) seekTo(v,host,t);
   }
   function setPausedUI(host,v){
-    const paused=v.paused||v.ended;
+    const ended=inWatch(host)&&v.ended;
+    const paused=(v.paused||ended)&&!host._seeking;
     host.classList.toggle("is-paused",paused);
-    host.classList.toggle("is-ended",v.ended);
+    host.classList.toggle("is-ended",ended);
     const play=host.querySelector(".clip-play");
     if(play)play.setAttribute("aria-label",paused?"Play":"Pause");
   }
@@ -638,9 +656,9 @@ function joinNextUrl(){
       if(!host)return;
       if(!v.muted){v.muted=true;setSoundUI(host,v)}
       if(host.classList.contains("is-watching")){
-        v.loop=true;
         host.classList.remove("is-watching");
         v.pause();
+        startPreview(v,host);
         host.dataset.userPaused="1";
         setPausedUI(host,v);
       }
@@ -650,21 +668,25 @@ function joinNextUrl(){
     host.classList.add("is-watching");
     host.classList.remove("is-ended");
     host.dataset.userPaused="";
+    host._seekToken=(host._seekToken||0)+1;
+    host._seeking=false;
     v.loop=false;
-    v.currentTime=0;
+    const pin=()=>{if(inWatch(host)&&v.currentTime>0.4)v.currentTime=0};
+    try{v.currentTime=0}catch(e){}
     v.play().catch(()=>{});
+    v.addEventListener("seeked",pin,{once:true});
+    setTimeout(pin,80);
   }
   function leaveWatch(v,host){
     host.classList.remove("is-watching");
-    v.loop=true;
     v.muted=true;
-    seekPreview(v,host);
+    startPreview(v,host);
     setSoundUI(host,v);
   }
   function bindClipPlayer(host,v,item){
     const start=Number(item&&item.previewStart)||0;
     if(start>0)host.dataset.previewStart=String(start);
-    v.muted=true;v.loop=true;
+    v.muted=true;v.loop=false;
     const ctrl=document.createElement("div");ctrl.className="clip-ctrl";
     const play=document.createElement("button");play.type="button";play.className="clip-play";play.innerHTML=PLAY_SVG;play.setAttribute("aria-label","Play");
     ctrl.appendChild(play);
@@ -708,18 +730,27 @@ function joinNextUrl(){
     });
     v.addEventListener("play",()=>setPausedUI(host,v));
     v.addEventListener("pause",()=>setPausedUI(host,v));
-    v.addEventListener("seeked",()=>{host._seeking=false;if(!host.classList.contains("is-watching"))seekPreview(v,host)});
-    v.addEventListener("timeupdate",()=>seekPreview(v,host));
-    v.addEventListener("loadedmetadata",()=>seekPreview(v,host));
-    v.addEventListener("loadeddata",()=>seekPreview(v,host));
-    v.addEventListener("canplay",()=>seekPreview(v,host));
-    v.addEventListener("playing",()=>seekPreview(v,host));
+    v.addEventListener("seeked",()=>{
+      host._seeking=false;
+      if(inWatch(host))return;
+      if(host.dataset.userPaused!=="1" && v.paused) v.play().catch(()=>{});
+      onPreviewClock(v,host);
+    });
+    v.addEventListener("timeupdate",()=>onPreviewClock(v,host));
+    v.addEventListener("loadedmetadata",()=>startPreview(v,host));
+    v.addEventListener("loadeddata",()=>startPreview(v,host));
+    v.addEventListener("canplay",()=>startPreview(v,host));
     v.addEventListener("ended",()=>{
-      if(v.loop)return;
-      leaveWatch(v,host);
-      host.dataset.userPaused="1";
-      host.classList.add("is-ended","is-paused");
-      setPausedUI(host,v);
+      if(inWatch(host)){
+        leaveWatch(v,host);
+        host.dataset.userPaused="1";
+        host.classList.add("is-ended","is-paused");
+        setPausedUI(host,v);
+        return;
+      }
+      host.classList.remove("is-ended");
+      startPreview(v,host);
+      if(host.dataset.userPaused!=="1")v.play().catch(()=>{});
     });
     host.classList.add("is-paused");
     setSoundUI(host,v);
@@ -742,7 +773,7 @@ function joinNextUrl(){
     if(!box||!row||row.dataset.ready)return;
     row.dataset.ready="1";
     const list=CONFIG.clips.map(normalizeClip);
-    const n=Math.max(list.length,3);
+    const n=list.length;
     let lockedCount=0;
     for(let i=0;i<n;i++){
       const item=list[i]||{src:"",sponsored:false};
@@ -750,7 +781,7 @@ function joinNextUrl(){
       const d=document.createElement("div");
       d.className="clip"+(i===0?" clip-hero":"")+(isFree?" clip-free":" clip-locked");
       if(clipSrcOk(item.src)){
-        const v=document.createElement("video");v.muted=true;v.loop=true;v.playsInline=true;v.setAttribute("playsinline","");v.preload=isFree?"auto":"metadata";
+        const v=document.createElement("video");v.muted=true;v.loop=false;v.playsInline=true;v.setAttribute("playsinline","");v.preload=isFree?"auto":"metadata";
         bindClipPlayer(d,v,item);
         const start=Number(item.previewStart)||0;
         v.src=item.src+(start>0?("#t="+start):"");

@@ -44,45 +44,47 @@ jobs:
           if [ -f README.md ]; then cp README.md _site/; fi
           # Ship encoded clips only; never raw phone footage.
           # Do not copy events.json — the page fetches Brax's feed from GitHub raw
-          # The live site serves repo clip binaries. Decode tonight-*.mp4.b64, or
-          # split parts (tonight-*.mp4.b64.p00, .p01, ...) when a file is too large
-          # for a single text push, into the worktree, then copy clips into _site.
+          # Decode tonight clips from assets-b64. Prefer .wb64 split parts (new
+          # web encodes) so leftover older .b64 parts cannot be concatenated in.
+          # Then copy only clips listed in clips.json into _site.
           shopt -s nullglob
+          decode_parts() {
+            local suffix="$1"
+            for first in assets-b64/tonight-*.mp4.${suffix}.p00; do
+              [ -f "$first" ] || continue
+              stem="${first%.p00}"
+              name=$(basename "$stem" .${suffix})
+              cat "$stem".p?? | base64 -d > "clips/$name"
+            done
+          }
           for f in assets-b64/tonight-*.mp4.b64; do
             [ -f "$f" ] || continue
             base64 -d "$f" > "clips/$(basename "$f" .b64)"
           done
-          for first in assets-b64/tonight-*.mp4.b64.p00; do
-            [ -f "$first" ] || continue
-            stem="${first%.p00}"
-            name=$(basename "$stem" .b64)
-            cat "$stem".p?? | base64 -d > "clips/$name"
-          done
-          find clips -maxdepth 1 -type f -name 'tonight-*.mp4' -exec cp {} _site/clips/ \;
+          decode_parts b64
+          decode_parts wb64
+          python3 tools/stage-clips.py
           ls -la _site/clips/
       - name: Commit encoded tonight clips into the repo if they changed
         run: |
           set -euo pipefail
           shopt -s nullglob
+          git config user.name "jaybanz3"
+          git config user.email "jaserblack12@gmail.com"
           added=0
-          for f in assets-b64/tonight-*.mp4.b64; do
-            [ -f "$f" ] || continue
-            git add "clips/$(basename "$f" .b64)"
-            added=1
-          done
-          for first in assets-b64/tonight-*.mp4.b64.p00; do
-            [ -f "$first" ] || continue
-            stem="${first%.p00}"
-            git add "clips/$(basename "$stem" .b64)"
-            added=1
-          done
+          if [ -f clips.json ]; then
+            while IFS= read -r f; do
+              [ -f "$f" ] || continue
+              git add "$f"
+              added=1
+            done < <(python3 tools/stage-clips.py --paths)
+          fi
           if [ "$added" -eq 0 ] || git diff --cached --quiet; then
             echo "encoded clips already up to date"
             exit 0
           fi
-          git config user.name "jaybanz3"
-          git config user.email "jaserblack12@gmail.com"
           git commit -m "Sync encoded tonight clips into the repo."
+          git pull --rebase origin main
           git push origin HEAD:main
       - uses: actions/upload-pages-artifact@v3
         with:
