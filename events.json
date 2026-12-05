@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T14:20:00-05:00",
+  "updated": "2026-12-04T20:11:00-05:00",
   "events": [
     {
       "id": "robert-glasper-2026-12-03-judsons-live",
@@ -919,6 +919,42 @@
       "source": "Seminole County Chamber"
     },
     {
+      "id": "networking-to-grow-your-business-2026-12-18-1155-louisiana-ave-ste-109",
+      "title": "Networking to grow YOUR business!",
+      "category": "business",
+      "start": "2026-12-18T08:00:00-05:00",
+      "end": "2026-12-18T09:00:00-05:00",
+      "venue": "1155 Louisiana Ave. Ste. 109",
+      "area": "Winter Park",
+      "price": "See link",
+      "url": "https://www.meetup.com/business-power-partners-winter-park-fl/events/rvjhvtyjcqbxb/",
+      "source": "Meetup"
+    },
+    {
+      "id": "crea-tu-marca-personal-by-maryelin-caldera-2026-12-18-alliance-culture-center",
+      "title": "Crea tu Marca Personal By Maryelin Caldera",
+      "category": "business",
+      "start": "2026-12-18T10:00:00-05:00",
+      "end": "2026-12-18T12:00:00-05:00",
+      "venue": "Alliance Culture Center",
+      "area": "Orlando",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/crea-tu-marca-personal-by-maryelin-caldera-tickets-2005487265397",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "ladies-entrepreneurs-of-dr-phillips-luncheon-2026-12-18-dezerland-park-orlando",
+      "title": "Ladies Entrepreneurs of Dr. Phillips Luncheon",
+      "category": "business",
+      "start": "2026-12-18T12:00:00-05:00",
+      "end": "2026-12-18T13:00:00-05:00",
+      "venue": "Dezerland Park Orlando",
+      "area": "International Drive",
+      "price": "Free to register (food purchased separately)",
+      "url": "https://drphillipschamber.org/series/ladies-entrepreneurs-of-dr-phillips/",
+      "source": "Dr. Phillips Chamber of Commerce"
+    },
+    {
       "id": "helen-55-doolittle-twin-rova-2026-12-18-the-conduit",
       "title": "Helen 55, Doolittle, and Twin Rova",
       "category": "fun",
@@ -1010,6 +1046,88 @@
       "url": "https://paddywagonorlando.com/ugly-sweater-party-lbv-2026/",
       "image": "https://paddywagonorlando.com/wp-content/uploads/2026/11/ugly-sweater-party-lbv-2026.jpg",
       "source": "Paddywagon Orlando"
+    },
+    {
+      "id": "trans-siberian-orchestra-the-ghosts-of-christmas-eve-2026-12-19-kia-center",
+      "title": "Trans-Siberian Orchestra: The Ghosts of Christmas Eve",
+      "category": "fun",
+      "start": "2026-12-19T14:30:00-05:00",
+      "venue": "Kia Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.kiacenter.com/events/detail/trans-siberian-orchestra-2026",
+      "image": "https://www.kiacenter.com/assets/img/TSO_2026_EventImage_840x500-668943d79b.png",
+      "source": "Kia Center"
+    },
+    {
+      "id": "bloom-the-red-day-party-2026-12-19-the-beacham",
+      "title": "BLOOM The Red Day Party",
+      "category": "fun",
+      "start": "2026-12-19T17:00:00-05:00",
+      "end": "2026-12-19T22:00:00-05:00",
+      "venue": "The Beacham",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/bloom-the-red-day-party-tickets-2004098001070",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "josh-johnson-s-comedy-band-camp-2026-12-19-walt-disney-theater-at-dr-phillips-center",
+      "title": "Josh Johnson's Comedy Band Camp",
+      "category": "fun",
+      "start": "2026-12-19T17:00:00-05:00",
+      "venue": "Walt Disney Theater at Dr. Phillips Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.downtownorlando.com/Fun/Events/Josh-Johnsons-Comedy-Band-Camp",
+      "source": "Downtown Orlando"
+    },
+    {
+      "id": "baldwin-park-community-market-merry-movie-night-2026-12-19-mayor-glenda-hood-park",
+      "title": "Baldwin Park Community Market: Merry Movie Night",
+      "category": "fun",
+      "start": "2026-12-19T17:30:00-05:00",
+      "end": "2026-12-19T21:30:00-05:00",
+      "venue": "Mayor Glenda Hood Park",
+      "area": "Baldwin Park",
+      "price": "Free",
+      "url": "https://www.orlando.gov/Events/Baldwin-Park-Community-Market-Merry-Movie-Night",
+      "source": "City of Orlando"
+    },
+    {
+      "id": "stefano-2026-12-19-judson-s-live-at-dr-phillips-center",
+      "title": "Stefano",
+      "category": "fun",
+      "start": "2026-12-19T19:00:00-05:00",
+      "venue": "Judson's Live at Dr. Phillips Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://artsinorlando.com/events/stefano/",
+      "source": "Arts in Orlando"
+    },
+    {
+      "id": "holiday-movies-at-lake-eola-park-a-christmas-story-2026-12-19-east-lawn-at-lake-eola-park",
+      "title": "Holiday Movies at Lake Eola Park: A Christmas Story",
+      "category": "fun",
+      "start": "2026-12-19T19:00:00-05:00",
+      "end": "2026-12-19T21:00:00-05:00",
+      "venue": "East Lawn at Lake Eola Park",
+      "area": "Downtown Orlando",
+      "price": "Free",
+      "url": "https://www.orlando.gov/Events/Holiday-Movies-at-Lake-Eola-Park-A-Christmas-Story-2026",
+      "source": "City of Orlando"
+    },
+    {
+      "id": "marvin-s-room-the-ultimate-r-b-experience-2026-12-19-the-beacham",
+      "title": "Marvin's Room (The Ultimate R&B Experience)",
+      "category": "fun",
+      "start": "2026-12-19T21:30:00-05:00",
+      "end": "2026-12-20T02:15:00-05:00",
+      "venue": "The Beacham",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/marvins-room-the-ultimate-rb-experience-tickets-1998134037695",
+      "source": "Eventbrite"
     }
   ]
 }
