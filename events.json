@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T08:15:00-05:00",
+  "updated": "2026-12-05T14:18:08-05:00",
   "events": [
     {
       "id": "robert-glasper-2026-12-03-judsons-live",
@@ -1091,6 +1091,28 @@
       "price": "See link",
       "url": "https://www.eventbrite.com/e/relishsaturday-night-ages-25-39-orlandos-elevated-dating-experience-tickets-2005209912828",
       "source": "Eventbrite"
+    },
+    {
+      "id": "lyfe-jennings-2026-12-19-house-of-blues-orlando",
+      "title": "Lyfe Jennings",
+      "category": "fun",
+      "start": "2026-12-19T19:00:00-05:00",
+      "venue": "House of Blues Orlando",
+      "area": "Disney Springs",
+      "price": "See link",
+      "url": "https://www.livenation.com/event/17FOv0G659FkJQx/lyfe-jennings",
+      "source": "Live Nation"
+    },
+    {
+      "id": "gillian-carter-2026-12-19-wills-pub",
+      "title": "Gillian Carter",
+      "category": "fun",
+      "start": "2026-12-19T19:00:00-05:00",
+      "venue": "Will's Pub",
+      "area": "Mills 50",
+      "price": "See link",
+      "url": "https://concerts.consequence.net/events/gillian-carter-at-wills-pub-on-2026-12-19-19-00",
+      "source": "Consequence Live"
     },
     {
       "id": "marvin-s-room-the-ultimate-r-b-experience-2026-12-19-the-beacham",
