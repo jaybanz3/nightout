@@ -16,17 +16,23 @@ Optional:
 What it does:
   - Picks the newest video files in the inbox (mp4, mov, m4v, webm, mkv, avi, 3gp)
   - Auto-detects vertical vs horizontal (including phone rotation tags)
-  - Center-crops to 16:9, scales to 960x540, H.264, no audio, faststart
-  - Trims each clip to at most 15 seconds
+  - Center-crops to 16:9. Encodes at 1920x1080 when the source is large enough,
+    otherwise 960x540. H.264 + AAC audio (128k) when the source has sound,
+    faststart. Audio is kept by default so clips can play with sound on the page.
+  - Keeps the full original length unless you pass --seconds
   - Writes clips/tonight-1.mp4 as the newest, shifts older clips down, keeps 4
   - Updates clips.json so the page picks them up without editing HTML
 
 clips.json may list a clip as a path string, or as an object:
-  { "src": "clips/tonight-2.mp4", "sponsored": true, "venue": "Venue name", "sponsorId": "venue-id" }
+  { "src": "clips/tonight-2.mp4", "audio": true, "previewStart": 4.1,
+    "sponsored": true, "venue": "Venue name", "sponsorId": "venue-id" }
+audio: true shows the sound toggle. previewStart (seconds) is where the muted
+autoplay preview begins; a tap with sound plays the full clip from the start.
 Sponsored clips stay unlocked on the page and show a "Sponsored · venue" tag.
-This script keeps those flags when a clip is shifted down the row. To mark a
-clip as sponsored, edit clips.json after running this (or add the fields
-before you run it). Featured tonight cards live in sponsors.json, not here.
+This script keeps those flags when a clip is shifted down the row, and sets
+audio: true on newly encoded clips that have sound. To mark a clip as
+sponsored or set previewStart, edit clips.json after running this.
+Featured tonight cards live in sponsors.json, not here.
 
 It prints the files that changed so they can be pushed with the GitHub
 connector. It does not push, and it does not touch events.json, sponsors.json,
@@ -43,7 +49,13 @@ import tempfile
 from pathlib import Path
 
 VIDEO_EXT = {".mp4", ".mov", ".m4v", ".webm", ".mkv", ".avi", ".3gp", ".m4v"}
-FF_VF = "scale=960:540:force_original_aspect_ratio=increase:flags=lanczos,crop=960:540,format=yuv420p"
+def vf_for(w: int, h: int) -> tuple[str, str]:
+    """Pick 1080p when the 16:9 crop can be sharp; otherwise 960x540."""
+    # After rotation, a 16:9 center crop is limited by the shorter cover side.
+    if min(w, h) >= 1080 and max(w, h) >= 1920:
+        return "1920x1080", "scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080,format=yuv420p"
+    return "960x540", "scale=960:540:force_original_aspect_ratio=increase:flags=lanczos,crop=960:540,format=yuv420p"
+
 
 
 def die(msg: str, code: int = 1) -> None:
@@ -103,36 +115,52 @@ def duration(info: dict) -> float:
         return 0.0
 
 
+def source_has_audio(info: dict) -> bool:
+    return any(s.get("codec_type") == "audio" for s in (info.get("streams") or []))
+
+
 def encode(src: Path, dest: Path, max_seconds: float) -> dict:
     info = ffprobe(src)
     w, h, kind = display_size(info)
     dur = duration(info)
-    trim = min(dur, max_seconds) if dur else max_seconds
+    size_label, vf = vf_for(w, h)
+    keep_audio = source_has_audio(info)
     dest.parent.mkdir(parents=True, exist_ok=True)
     cmd = [
         "ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
-        "-i", str(src), "-t", f"{trim:.3f}",
-        "-an", "-vf", FF_VF,
-        "-c:v", "libx264", "-preset", "slow", "-crf", "23",
-        "-movflags", "+faststart",
-        str(dest),
+        "-i", str(src),
     ]
+    if max_seconds and max_seconds > 0:
+        trim = min(dur, max_seconds) if dur else max_seconds
+        cmd += ["-t", f"{trim:.3f}"]
+    cmd += ["-map", "0:v:0", "-vf", vf, "-c:v", "libx264", "-pix_fmt", "yuv420p",
+            "-profile:v", "high", "-preset", "slow", "-crf", "21"]
+    if keep_audio:
+        cmd += ["-map", "0:a:0?", "-c:a", "aac", "-b:a", "128k", "-ac", "2"]
+    else:
+        cmd += ["-an"]
+    cmd += ["-dn", "-movflags", "+faststart", str(dest)]
     run(cmd)
     out = ffprobe(dest)
     ow, oh, _ = display_size(out)
     od = duration(out)
     audio = [s for s in out.get("streams") or [] if s.get("codec_type") == "audio"]
-    if (ow, oh) != (960, 540):
-        die(f"encode produced {ow}x{oh}, expected 960x540")
-    if audio:
+    expect_w, expect_h = (int(x) for x in size_label.split("x"))
+    if (ow, oh) != (expect_w, expect_h):
+        die(f"encode produced {ow}x{oh}, expected {size_label}")
+    if keep_audio and not audio:
+        die(f"encode dropped audio: {dest}")
+    if not keep_audio and audio:
         die(f"encode still has audio: {dest}")
     return {
         "src": src,
         "dest": dest,
         "kind": kind,
         "src_size": f"{w}x{h}",
+        "out_size": size_label,
         "duration": od,
         "bytes": dest.stat().st_size,
+        "audio": bool(audio),
     }
 
 
@@ -190,7 +218,7 @@ def main() -> int:
     ap.add_argument("inbox", type=Path, help="Local folder of videos downloaded from the NightOut clips Drive folder")
     ap.add_argument("--site", type=Path, default=root, help="Site root that contains clips/ and clips.json")
     ap.add_argument("--keep", type=int, default=4, help="How many clips to keep (default 4)")
-    ap.add_argument("--seconds", type=float, default=15, help="Max clip length in seconds (default 15)")
+    ap.add_argument("--seconds", type=float, default=0, help="Max clip length in seconds (default 0 = full original length)")
     args = ap.parse_args()
 
     inbox = args.inbox.expanduser().resolve()
@@ -222,7 +250,8 @@ def main() -> int:
             print(f"encoding {src.name} …")
             meta = encode(src, dest, args.seconds)
             print(
-                f"  {meta['kind']} {meta['src_size']} → 960x540, "
+                f"  {meta['kind']} {meta['src_size']} → {meta['out_size']}"
+                f"{' + audio' if meta.get('audio') else ', no audio'}, "
                 f"{meta['duration']:.2f}s, {meta['bytes']} bytes"
             )
             staged_new.append(meta)
@@ -237,7 +266,8 @@ def main() -> int:
         # Each entry is (src_path, note, extra clips.json fields to preserve).
         final_sources: list[tuple[Path, str, dict]] = []
         for meta in staged_new:
-            final_sources.append((meta["dest"], f"new from {meta['src'].name} ({meta['kind']} {meta['src_size']})", {}))
+            extra_new = {"audio": True} if meta.get("audio") else {}
+            final_sources.append((meta["dest"], f"new from {meta['src'].name} ({meta['kind']} {meta['src_size']})", extra_new))
         for old, extra in existing:
             rel = old.relative_to(site) if site in old.parents else old
             final_sources.append((old, f"shifted from {rel}", extra))
