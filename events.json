@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T20:11:00-05:00",
+  "updated": "2026-12-05T08:15:00-05:00",
   "events": [
     {
       "id": "robert-glasper-2026-12-03-judsons-live",
@@ -12,80 +12,6 @@
       "price": "See link",
       "url": "https://www.drphillipscenter.org/show/robert-glasper-cbc1",
       "source": "Dr. Phillips Center"
-    },
-    {
-      "id": "oh-what-fun-holiday-festival-2026-12-04-lake-nona-town-center-boxi-park",
-      "title": "Oh, What Fun! Holiday Festival",
-      "category": "fun",
-      "start": "2026-12-04T17:00:00-05:00",
-      "end": "2026-12-04T22:00:00-05:00",
-      "venue": "Lake Nona Town Center & Boxi Park",
-      "area": "Lake Nona",
-      "price": "See link",
-      "url": "https://www.orlando.gov/Events/Oh-What-Fun-Holiday-Festival",
-      "source": "City of Orlando"
-    },
-    {
-      "id": "winter-on-the-avenue-2026-12-04-winter-park",
-      "title": "Winter On the Avenue",
-      "category": "fun",
-      "start": "2026-12-04T17:00:00-05:00",
-      "end": "2026-12-04T21:00:00-05:00",
-      "venue": "Central Park and Park Avenue",
-      "area": "Winter Park",
-      "price": "Free",
-      "url": "https://www.winterpark.org/winter-on-the-avenue/",
-      "source": "Winter Park Chamber of Commerce"
-    },
-    {
-      "id": "tree-lighting-celebration-2026-12-04-lake-eola",
-      "title": "2026 Tree Lighting Celebration",
-      "category": "fun",
-      "start": "2026-12-04T17:30:00-05:00",
-      "end": "2026-12-04T21:30:00-05:00",
-      "venue": "Lake Eola Park",
-      "area": "Downtown Orlando",
-      "price": "Free",
-      "url": "https://www.orlando.gov/Events/2026-Tree-Lighting-Celebration",
-      "image": "https://www.orlando.gov/files/sharedassets/public/v/2/event-images/christmas-tree.jpg?w=1200",
-      "source": "City of Orlando"
-    },
-    {
-      "id": "merry-market-2026-12-04-lake-eola-park",
-      "title": "Merry Market",
-      "category": "fun",
-      "start": "2026-12-04T17:30:00-05:00",
-      "end": "2026-12-04T21:30:00-05:00",
-      "venue": "Lake Eola Park",
-      "area": "Downtown Orlando",
-      "price": "Free",
-      "url": "https://www.orlando.gov/Events/Merry-Market-2026",
-      "source": "City of Orlando"
-    },
-    {
-      "id": "eola-wonderland-christmas-tree-show-2026-12-04-lake-eola-park",
-      "title": "Eola Wonderland Christmas Tree Show",
-      "category": "fun",
-      "start": "2026-12-04T17:45:00-05:00",
-      "end": "2026-12-04T22:00:00-05:00",
-      "venue": "Lake Eola Park",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.orlando.gov/Events/Eola-Wonderland-Christmas-Tree-Show-2026",
-      "image": "https://www.orlando.gov/files/sharedassets/public/v/1/event-images/2024lakeeolachristmastree.png?w=1200",
-      "source": "City of Orlando"
-    },
-    {
-      "id": "holiday-pops-2026-12-04-della-phillips-pavilion",
-      "title": "Holiday Pops at Della Phillips Pavilion",
-      "category": "fun",
-      "start": "2026-12-04T19:00:00-05:00",
-      "venue": "Della Phillips Pavilion at The Grove",
-      "area": "Packing District",
-      "price": "Free",
-      "url": "https://orlandophil.org/event/holiday-pops-at-della-phillips-pavilion-2026/",
-      "image": "https://orlandophil.org/wp-content/uploads/2024/09/Della-Phillips-Pavilion-1.jpg",
-      "source": "Orlando Philharmonic"
     },
     {
       "id": "orlando-ballet-the-nutcracker-2026-12-04-steinmetz-hall",
@@ -1083,6 +1009,31 @@
       "source": "Downtown Orlando"
     },
     {
+      "id": "a-very-peppermint-christmas-2026-12-19-lake-nona-town-center",
+      "title": "A Very Peppermint Christmas",
+      "category": "fun",
+      "start": "2026-12-19T17:00:00-05:00",
+      "end": "2026-12-19T22:00:00-05:00",
+      "venue": "Lake Nona Town Center",
+      "area": "Lake Nona",
+      "price": "See link",
+      "url": "https://www.ohwhatfunlakenona.com/calendar/a-very-peppermint-christmas-dec19",
+      "source": "Oh, What Fun! Lake Nona"
+    },
+    {
+      "id": "holidays-in-heritage-square-2026-12-19-orange-county-regional-history-center",
+      "title": "Holidays in Heritage Square",
+      "category": "fun",
+      "start": "2026-12-19T17:00:00-05:00",
+      "end": "2026-12-19T20:00:00-05:00",
+      "venue": "Orange County Regional History Center",
+      "area": "Downtown Orlando",
+      "price": "Free",
+      "url": "https://www.thehistorycenter.org/event/holidays-in-heritage-square-8/",
+      "image": "https://www.thehistorycenter.org/wp-content/uploads/2026/11/HHS-Website-Event.jpg",
+      "source": "Orange County Regional History Center"
+    },
+    {
       "id": "baldwin-park-community-market-merry-movie-night-2026-12-19-mayor-glenda-hood-park",
       "title": "Baldwin Park Community Market: Merry Movie Night",
       "category": "fun",
@@ -1093,6 +1044,18 @@
       "price": "Free",
       "url": "https://www.orlando.gov/Events/Baldwin-Park-Community-Market-Merry-Movie-Night",
       "source": "City of Orlando"
+    },
+    {
+      "id": "dazzling-nights-2026-12-19-harry-p-leu-gardens",
+      "title": "Dazzling Nights",
+      "category": "fun",
+      "start": "2026-12-19T17:30:00-05:00",
+      "end": "2026-12-19T21:30:00-05:00",
+      "venue": "Harry P. Leu Gardens",
+      "area": "Orlando",
+      "price": "See link",
+      "url": "https://mycentralfloridafamily.com/event/dazzling-nights/2026-12-19/",
+      "source": "MyCentralFloridaFamily.com"
     },
     {
       "id": "stefano-2026-12-19-judson-s-live-at-dr-phillips-center",
@@ -1118,6 +1081,18 @@
       "source": "City of Orlando"
     },
     {
+      "id": "relish-saturday-night-ages-25-39-orlando-s-elevated-dating-experience-2026-12-19-wxyz-bar-at-aloft-hotel-orlando",
+      "title": "Relish Saturday Night Ages 25-39: Orlando's Elevated Dating Experience",
+      "category": "fun",
+      "start": "2026-12-19T19:00:00-05:00",
+      "end": "2026-12-19T21:00:00-05:00",
+      "venue": "WXYZ Bar at Aloft Hotel Orlando",
+      "area": "Orlando",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/relishsaturday-night-ages-25-39-orlandos-elevated-dating-experience-tickets-2005209912828",
+      "source": "Eventbrite"
+    },
+    {
       "id": "marvin-s-room-the-ultimate-r-b-experience-2026-12-19-the-beacham",
       "title": "Marvin's Room (The Ultimate R&B Experience)",
       "category": "fun",
@@ -1128,6 +1103,55 @@
       "price": "See link",
       "url": "https://www.eventbrite.com/e/marvins-room-the-ultimate-rb-experience-tickets-1998134037695",
       "source": "Eventbrite"
+    },
+    {
+      "id": "tcg-takeover-2026-12-20-kia-center",
+      "title": "TCG Takeover",
+      "category": "fun",
+      "start": "2026-12-20T10:00:00-05:00",
+      "end": "2026-12-20T18:00:00-05:00",
+      "venue": "Kia Center",
+      "area": "Downtown Orlando",
+      "price": "$25 general admission; $100 VIP",
+      "url": "https://tcgexpos.com/event/tcg-takeover-kia-center/",
+      "image": "https://tcgexpos.com/wp-content/uploads/2026/11/tcg-takeover-kia-center-flyer.webp",
+      "source": "TCG Expos"
+    },
+    {
+      "id": "holiday-milk-mart-2026-12-20-the-milk-district",
+      "title": "Holiday Milk Mart",
+      "category": "fun",
+      "start": "2026-12-20T12:00:00-05:00",
+      "end": "2026-12-20T18:00:00-05:00",
+      "venue": "The Milk District",
+      "area": "Milk District",
+      "price": "See link",
+      "url": "https://www.orlando.gov/Events/Holiday-Milk-Mart",
+      "source": "City of Orlando"
+    },
+    {
+      "id": "una-navidad-sin-ti-a-bad-bunny-christmas-market-2026-12-20-la-bodega-2178-packing-district-way",
+      "title": "Una Navidad Sin Ti: A Bad Bunny Christmas Market",
+      "category": "fun",
+      "start": "2026-12-20T12:00:00-05:00",
+      "end": "2026-12-20T16:00:00-05:00",
+      "venue": "La Bodega, 2178 Packing District Way",
+      "area": "Packing District",
+      "price": "Free",
+      "url": "https://www.bodegamarketorlando.com/events/una-navidad-sin-ti-a-bad-bunny-christmas-market",
+      "source": "La Bodega"
+    },
+    {
+      "id": "storm-large-holiday-ordeal-2026-12-20-judson-s-live-at-dr-phillips-center",
+      "title": "Storm Large: Holiday Ordeal",
+      "category": "fun",
+      "start": "2026-12-20T18:00:00-05:00",
+      "end": "2026-12-20T19:30:00-05:00",
+      "venue": "Judson's Live at Dr. Phillips Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.downtownorlando.com/Fun/Events/Storm-Large-Holiday-Ordeal",
+      "source": "Downtown Orlando"
     }
   ]
 }
