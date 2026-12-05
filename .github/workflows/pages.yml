@@ -44,28 +44,30 @@ jobs:
           if [ -f README.md ]; then cp README.md _site/; fi
           # Ship encoded clips only; never raw phone footage or base64 upload parts
           # Do not copy events.json — the page fetches Brax's feed from GitHub raw
-          # The live site serves repo clip binaries, so decode the trimmed tonight-4
-          # into the worktree and copy that into _site.
-          if [ -f assets-b64/tonight-4.mp4.b64 ]; then
-            base64 -d assets-b64/tonight-4.mp4.b64 > clips/tonight-4.mp4
-          fi
+          # The live site serves repo clip binaries. Decode any tonight-*.mp4.b64
+          # into the worktree, then copy clips into _site.
+          for f in assets-b64/tonight-*.mp4.b64; do
+            [ -f "$f" ] || continue
+            base64 -d "$f" > "clips/$(basename "$f" .b64)"
+          done
           find clips -maxdepth 1 -type f -name 'tonight-*.mp4' -exec cp {} _site/clips/ \;
-          echo "tonight-4 size=$(wc -c < _site/clips/tonight-4.mp4)"
-      - name: Commit trimmed tonight-4 into the repo if it changed
+          ls -la _site/clips/
+      - name: Commit encoded tonight clips into the repo if they changed
         run: |
           set -euo pipefail
-          if [ ! -f assets-b64/tonight-4.mp4.b64 ]; then
-            echo "no tonight-4 replacement"
-            exit 0
-          fi
-          if git diff --quiet -- clips/tonight-4.mp4; then
-            echo "clips/tonight-4.mp4 already up to date"
+          added=0
+          for f in assets-b64/tonight-*.mp4.b64; do
+            [ -f "$f" ] || continue
+            git add "clips/$(basename "$f" .b64)"
+            added=1
+          done
+          if [ "$added" -eq 0 ] || git diff --cached --quiet; then
+            echo "encoded clips already up to date"
             exit 0
           fi
           git config user.name "jaybanz3"
           git config user.email "jaserblack12@gmail.com"
-          git add clips/tonight-4.mp4
-          git commit -m "Replace tonight-4.mp4 with the trimmed walking shot."
+          git commit -m "Sync encoded tonight clips into the repo."
           git push origin HEAD:main
       - uses: actions/upload-pages-artifact@v3
         with:
