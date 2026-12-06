@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T20:15:07-05:00",
+  "updated": "2026-12-06T08:13:00-05:00",
   "events": [
     {
       "id": "robert-glasper-2026-12-03-judsons-live",
@@ -24,18 +24,6 @@
       "price": "See link",
       "url": "https://www.orlandoballet.org/performances-events/the-nutcracker/",
       "source": "Orlando Ballet"
-    },
-    {
-      "id": "holiday-movie-grinch-2026-12-05-lake-eola",
-      "title": "Holiday Movies at Lake Eola Park: How the Grinch Stole Christmas",
-      "category": "fun",
-      "start": "2026-12-05T19:00:00-05:00",
-      "end": "2026-12-05T21:00:00-05:00",
-      "venue": "East Lawn at Lake Eola Park",
-      "area": "Downtown Orlando",
-      "price": "Free",
-      "url": "https://www.orlando.gov/Events/Holiday-Movies-at-Lake-Eola-Park-Grinch-2026",
-      "source": "City of Orlando"
     },
     {
       "id": "orlando-renaissance-festival-2026-2026-12-06-southport-community-park",
@@ -319,6 +307,19 @@
       "source": "Eventbrite"
     },
     {
+      "id": "odevs-ignite-the-holidays-2026-12-10-zymarium-meadery",
+      "title": "ODevs - Ignite the Holidays 2026",
+      "category": "business",
+      "start": "2026-12-10T19:00:00-05:00",
+      "end": "2026-12-10T21:00:00-05:00",
+      "venue": "Zymarium Meadery",
+      "area": "Mills 50",
+      "price": "See link",
+      "url": "https://www.meetup.com/orlandodevs/events/317619981/",
+      "image": "https://secure.meetupstatic.com/photos/event/c/1/3/e/600_531589470.jpeg",
+      "source": "Meetup"
+    },
+    {
       "id": "orlando-magic-vs-chicago-bulls-2026-12-10-kia-center",
       "title": "Orlando Magic vs. Chicago Bulls",
       "category": "fun",
@@ -339,6 +340,18 @@
       "area": "Lake Nona",
       "price": "See link",
       "url": "https://www.eventbrite.com/e/village-business-connector-12112026-tickets-2005090103475",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "the-commingle-2026-12-11-corona-cigar-company",
+      "title": "The Commingle",
+      "category": "business",
+      "start": "2026-12-11T12:00:00-05:00",
+      "end": "2026-12-11T14:00:00-05:00",
+      "venue": "Corona Cigar Company & Diamond Crown Lounge",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/the-commingle-tickets-2005039644551",
       "source": "Eventbrite"
     },
     {
@@ -968,6 +981,18 @@
       "source": "Dr. Phillips Chamber of Commerce"
     },
     {
+      "id": "leo-aether-band-dtolive-2026-12-18-lake-eola-amphitheater",
+      "title": "The Leo Aether Band - DTOLive!",
+      "category": "fun",
+      "start": "2026-12-18T18:00:00-05:00",
+      "end": "2026-12-18T19:30:00-05:00",
+      "venue": "Lake Eola Amphitheater",
+      "area": "Downtown Orlando",
+      "price": "Free",
+      "url": "https://www.orlando.gov/Events/The-Leo-Aether-Band-DTOLive-Holiday",
+      "source": "City of Orlando"
+    },
+    {
       "id": "helen-55-doolittle-twin-rova-2026-12-18-the-conduit",
       "title": "Helen 55, Doolittle, and Twin Rova",
       "category": "fun",
@@ -1286,6 +1311,30 @@
       "source": "Bandsintown"
     },
     {
+      "id": "oh-what-fun-sunday-family-fun-days-2026-12-20-lake-nona-town-center",
+      "title": "Sunday Family Fun Days at Oh, What Fun!",
+      "category": "fun",
+      "start": "2026-12-20T17:00:00-05:00",
+      "end": "2026-12-20T22:00:00-05:00",
+      "venue": "Lake Nona Town Center",
+      "area": "Lake Nona",
+      "price": "See link",
+      "url": "https://www.ohwhatfunlakenona.com/calendar/sunday-family-fun-days-dec-20",
+      "source": "Oh, What Fun! Lake Nona"
+    },
+    {
+      "id": "aleksandra-vargas-aletier-band-dtolive-2026-12-20-lake-eola-amphitheater",
+      "title": "Aleksandra Vargas and the Aletier Band - DTOLive!",
+      "category": "fun",
+      "start": "2026-12-20T18:00:00-05:00",
+      "end": "2026-12-20T19:30:00-05:00",
+      "venue": "Lake Eola Amphitheater",
+      "area": "Downtown Orlando",
+      "price": "Free",
+      "url": "https://www.orlando.gov/Events/Aleksandra-Vargas-and-the-Aletier-Band-DTOLive-Holiday",
+      "source": "City of Orlando"
+    },
+    {
       "id": "storm-large-holiday-ordeal-2026-12-20-judson-s-live-at-dr-phillips-center",
       "title": "Storm Large: Holiday Ordeal",
       "category": "fun",
@@ -1307,6 +1356,18 @@
       "price": "See link",
       "url": "https://concerts.consequence.net/events/rory-with-dklimb-unwanted-superheroes-and-the-4js-at-wills-pub-on-2026-12-20-19-00",
       "source": "Consequence Live"
+    },
+    {
+      "id": "hannah-stokes-band-dtolive-2026-12-20-lake-eola-amphitheater",
+      "title": "The Hannah Stokes Band - DTOLive!",
+      "category": "fun",
+      "start": "2026-12-20T20:00:00-05:00",
+      "end": "2026-12-20T21:30:00-05:00",
+      "venue": "Lake Eola Amphitheater",
+      "area": "Downtown Orlando",
+      "price": "Free",
+      "url": "https://www.orlando.gov/Events/The-Hannah-Stokes-Band-DTOLive-Holiday",
+      "source": "City of Orlando"
     },
     {
       "id": "tommy-phillips-cam-stockman-2026-12-20-elixir-orlando",
