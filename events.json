@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T08:13:00-05:00",
+  "updated": "2026-12-06T14:10:04-05:00",
   "events": [
     {
       "id": "robert-glasper-2026-12-03-judsons-live",
@@ -38,24 +38,16 @@
       "source": "City of Orlando"
     },
     {
-      "id": "the-center-orlando-s-holiday-market-2026-12-06-central-florida-fairgrounds-orlando-pavilio",
-      "title": "The Center Orlando's Holiday Market",
+      "id": "center-holiday-market-2026-12-06-central-florida-fairgrounds",
+      "title": "Center Holiday Market",
       "category": "fun",
       "start": "2026-12-06T12:00:00-05:00",
-      "venue": "Central Florida Fairgrounds, Orlando Pavilion",
-      "area": "West Orlando",
+      "end": "2026-12-06T18:00:00-05:00",
+      "venue": "Central Florida Fairgrounds Pavilion",
+      "area": "West Colonial",
       "price": "Free",
-      "url": "https://www.orlandoweekly.com/arts/things-to-do/orlando-holiday-events-guide-2026/",
-      "source": "Orlando Weekly"
-    },
-    {
-      "id": "3rd-annual-community-hanukkah-fest-2026-2026-12-06-rosen-jcc",
-      "title": "3rd Annual Community Hanukkah Fest 2026",
-      "category": "fun",
-      "start": "2026-12-06T13:00:00-05:00",
-      "venue": "Rosen JCC",
-      "price": "Free",
-      "url": "https://www.orlandoweekly.com/arts/things-to-do/orlando-holiday-events-guide-2026/",
+      "url": "https://www.orlandoweekly.com/arts/the-center-orlando-throws-a-holiday-market-at-the-fairgrounds/",
+      "image": "https://www.orlandoweekly.com/wp-content/uploads/2026/12/IMG_3979.jpg",
       "source": "Orlando Weekly"
     },
     {
@@ -812,6 +804,18 @@
       "area": "Maitland",
       "price": "See link",
       "url": "https://www.eventbrite.com/e/multi-vertical-business-networking-elevating-your-potential-orlando-tickets-2001005149267",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "general-business-networking-elevating-your-potential-2026-12-16-selva-rosa-maitland",
+      "title": "General Business Networking | Elevating Your Potential - Orlando",
+      "category": "business",
+      "start": "2026-12-16T18:00:00-05:00",
+      "end": "2026-12-16T20:00:00-05:00",
+      "venue": "Selva Rosa Cocina & Bar",
+      "area": "Maitland",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/general-business-networking-elevating-your-potential-orlando-tickets-2001006005829",
       "source": "Eventbrite"
     },
     {
