@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T14:18:08-05:00",
+  "updated": "2026-12-05T20:15:07-05:00",
   "events": [
     {
       "id": "robert-glasper-2026-12-03-judsons-live",
@@ -26,30 +26,6 @@
       "source": "Orlando Ballet"
     },
     {
-      "id": "orlando-renaissance-festival-2026-2026-12-05-southport-community-park",
-      "title": "Orlando Renaissance Festival 2026",
-      "category": "fun",
-      "start": "2026-12-05T10:00:00-05:00",
-      "end": "2026-12-05T17:30:00-05:00",
-      "venue": "Southport Community Park",
-      "area": "Southeast Orlando",
-      "price": "$25 adults, $18 ages 3-12",
-      "url": "https://www.orlando.gov/Events/Orlando-Renaissance-Festival-2026",
-      "source": "City of Orlando"
-    },
-    {
-      "id": "winter-wonderland-extravaganza-at-baldwin-park-village-2026-12-05-mayor-glenda-hood-park",
-      "title": "Winter Wonderland Extravaganza at Baldwin Park Village",
-      "category": "fun",
-      "start": "2026-12-05T16:00:00-05:00",
-      "end": "2026-12-05T20:00:00-05:00",
-      "venue": "Mayor Glenda Hood Park",
-      "area": "Baldwin Park",
-      "price": "Free",
-      "url": "https://www.orlando.gov/Events/Winter-Wonderland-Extravaganza-at-Baldwin-Park-Village",
-      "source": "City of Orlando"
-    },
-    {
       "id": "holiday-movie-grinch-2026-12-05-lake-eola",
       "title": "Holiday Movies at Lake Eola Park: How the Grinch Stole Christmas",
       "category": "fun",
@@ -62,38 +38,37 @@
       "source": "City of Orlando"
     },
     {
-      "id": "solar-bears-vs-atlanta-gladiators-2026-12-05-kia-center",
-      "title": "Orlando Solar Bears vs. Atlanta Gladiators",
+      "id": "orlando-renaissance-festival-2026-2026-12-06-southport-community-park",
+      "title": "Orlando Renaissance Festival 2026",
       "category": "fun",
-      "start": "2026-12-05T19:00:00-05:00",
-      "venue": "Kia Center",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.kiacenter.com/events/detail/orlando-solar-bears-vs-atlanta-gladiators-20",
-      "source": "Kia Center"
+      "start": "2026-12-06T10:00:00-05:00",
+      "end": "2026-12-06T17:30:00-05:00",
+      "venue": "Southport Community Park",
+      "area": "Southeast Orlando",
+      "price": "$25 adults, $18 ages 3-12",
+      "url": "https://www.orlando.gov/Events/Orlando-Renaissance-Festival-2026",
+      "source": "City of Orlando"
     },
     {
-      "id": "broadway-rave-2026-12-05-the-beacham",
-      "title": "Broadway Rave",
+      "id": "the-center-orlando-s-holiday-market-2026-12-06-central-florida-fairgrounds-orlando-pavilio",
+      "title": "The Center Orlando's Holiday Market",
       "category": "fun",
-      "start": "2026-12-05T20:00:00-05:00",
-      "venue": "The Beacham",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.tkx.events/events/broadway-rave-2026-12-06-the-beacham-orlando",
-      "source": "TKX"
+      "start": "2026-12-06T12:00:00-05:00",
+      "venue": "Central Florida Fairgrounds, Orlando Pavilion",
+      "area": "West Orlando",
+      "price": "Free",
+      "url": "https://www.orlandoweekly.com/arts/things-to-do/orlando-holiday-events-guide-2026/",
+      "source": "Orlando Weekly"
     },
     {
-      "id": "montell-fish-the-nest-tour-2026-12-05-house-of-blues",
-      "title": "Montell Fish: The Nest Tour",
+      "id": "3rd-annual-community-hanukkah-fest-2026-2026-12-06-rosen-jcc",
+      "title": "3rd Annual Community Hanukkah Fest 2026",
       "category": "fun",
-      "start": "2026-12-05T20:00:00-05:00",
-      "venue": "House of Blues Orlando",
-      "area": "Disney Springs",
-      "price": "See link",
-      "url": "https://www.livenation.com/event/1AeFZ_8Gkl7gwMZ/montell-fish-the-nest-tour",
-      "image": "https://s1.ticketm.net/dam/a/f86/25c86793-3d44-47aa-b176-c35a14af9f86_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-      "source": "Live Nation"
+      "start": "2026-12-06T13:00:00-05:00",
+      "venue": "Rosen JCC",
+      "price": "Free",
+      "url": "https://www.orlandoweekly.com/arts/things-to-do/orlando-holiday-events-guide-2026/",
+      "source": "Orlando Weekly"
     },
     {
       "id": "krampusfest-2026-12-06-plaza-live",
@@ -117,6 +92,17 @@
       "price": "See link",
       "url": "https://orlandosolarbearshockey.com/games/2026/12/06/cincinnati-cyclones",
       "source": "Orlando Solar Bears"
+    },
+    {
+      "id": "hanukkah-celebration-of-lights-2026-12-06-lake-nona-town-center",
+      "title": "Hanukkah Celebration of Lights",
+      "category": "fun",
+      "start": "2026-12-06T18:00:00-05:00",
+      "venue": "Lake Nona Town Center",
+      "area": "Lake Nona",
+      "price": "Free",
+      "url": "https://www.orlandoweekly.com/arts/things-to-do/orlando-holiday-events-guide-2026/",
+      "source": "Orlando Weekly"
     },
     {
       "id": "state-champs-2026-12-06-house-of-blues",
@@ -321,6 +307,18 @@
       "source": "Meetup"
     },
     {
+      "id": "the-business-circle-year-end-gathering-and-food-drive-2026-12-10-8529-southpark-cir-suite",
+      "title": "The Business Circle Year-End Gathering & Food Drive",
+      "category": "business",
+      "start": "2026-12-10T18:00:00-05:00",
+      "end": "2026-12-10T20:00:00-05:00",
+      "venue": "8529 Southpark Cir, Suite 430",
+      "area": "Southwest Orlando",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/the-business-circle-year-end-gathering-food-drive-tickets-2004437243754",
+      "source": "Eventbrite"
+    },
+    {
       "id": "orlando-magic-vs-chicago-bulls-2026-12-10-kia-center",
       "title": "Orlando Magic vs. Chicago Bulls",
       "category": "fun",
@@ -390,6 +388,17 @@
       "source": "Live Nation"
     },
     {
+      "id": "velvet-unplugged-christmas-with-tiffany-2026-12-11-hard-rock-hotel-orlando-velvet-bar",
+      "title": "Velvet Unplugged: Christmas With Tiffany",
+      "category": "fun",
+      "start": "2026-12-11T19:00:00-05:00",
+      "venue": "Hard Rock Hotel Orlando Velvet Bar",
+      "area": "Universal area",
+      "price": "$30",
+      "url": "https://www.orlandoweekly.com/arts/things-to-do/orlando-holiday-events-guide-2026/",
+      "source": "Orlando Weekly"
+    },
+    {
       "id": "reggaeton-y2k-2026-12-11-the-beacham",
       "title": "Reggaetón Y2K",
       "category": "fun",
@@ -399,6 +408,17 @@
       "price": "See link",
       "url": "https://www.tkx.events/events/reggaetn-y2k-2026-12-11",
       "source": "TKX"
+    },
+    {
+      "id": "orlando-jingle-bell-run-2026-12-12-baldwin-park",
+      "title": "Orlando Jingle Bell Run",
+      "category": "fun",
+      "start": "2026-12-12T08:00:00-05:00",
+      "venue": "Baldwin Park",
+      "area": "Baldwin Park",
+      "price": "See link",
+      "url": "https://www.orlandoweekly.com/arts/things-to-do/orlando-holiday-events-guide-2026/",
+      "source": "Orlando Weekly"
     },
     {
       "id": "lattes-and-latinas-vision-boards-2026-12-12-1000-legion-place",
@@ -423,6 +443,18 @@
       "price": "See link",
       "url": "https://www.eventbrite.com/e/marketing-and-sales-masterclass-tickets-2003940180023",
       "source": "Eventbrite"
+    },
+    {
+      "id": "orlando-renaissance-festival-2026-2026-12-12-southport-community-park",
+      "title": "Orlando Renaissance Festival 2026",
+      "category": "fun",
+      "start": "2026-12-12T10:00:00-05:00",
+      "end": "2026-12-12T17:30:00-05:00",
+      "venue": "Southport Community Park",
+      "area": "Southeast Orlando",
+      "price": "$25 adults, $18 ages 3-12",
+      "url": "https://www.orlando.gov/Events/Orlando-Renaissance-Festival-2026",
+      "source": "City of Orlando"
     },
     {
       "id": "berlin-techno-night-festival-2026-12-12-orlando-amphitheater",
@@ -514,6 +546,39 @@
       "source": "Dr. Phillips Center"
     },
     {
+      "id": "adam-hawley-s-christmas-tour-2026-12-12-blue-bamboo-center-for-the-arts",
+      "title": "Adam Hawley's Christmas Tour",
+      "category": "fun",
+      "start": "2026-12-12T20:00:00-05:00",
+      "venue": "Blue Bamboo Center for the Arts",
+      "area": "Winter Park",
+      "price": "$35-$45",
+      "url": "https://www.orlandoweekly.com/arts/things-to-do/orlando-holiday-events-guide-2026/",
+      "source": "Orlando Weekly"
+    },
+    {
+      "id": "black-cake-and-sorrel-2026-2026-12-12-legency-event-hall",
+      "title": "Black Cake & Sorrel 2026",
+      "category": "fun",
+      "start": "2026-12-12T20:00:00-05:00",
+      "venue": "Legency Event Hall",
+      "area": "South Orlando",
+      "price": "$24.69",
+      "url": "https://www.orlandoweekly.com/arts/things-to-do/orlando-holiday-events-guide-2026/",
+      "source": "Orlando Weekly"
+    },
+    {
+      "id": "anthem-xmas-jingle-ball-2026-12-12-anthem-orlando",
+      "title": "Anthem Xmas Jingle Ball",
+      "category": "fun",
+      "start": "2026-12-12T21:00:00-05:00",
+      "venue": "Anthem Orlando",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.orlandoweekly.com/arts/things-to-do/orlando-holiday-events-guide-2026/",
+      "source": "Orlando Weekly"
+    },
+    {
       "id": "club-slayyy-2026-12-12-the-beacham",
       "title": "Club Slayyy",
       "category": "fun",
@@ -535,6 +600,17 @@
       "price": "See link",
       "url": "https://www.meetup.com/brunch-networking-florida/events/317395381/",
       "source": "Meetup"
+    },
+    {
+      "id": "sanford-food-truck-fiesta-jingle-jam-edition-2026-12-13-west-end-trading-co",
+      "title": "Sanford Food Truck Fiesta: Jingle Jam Edition",
+      "category": "fun",
+      "start": "2026-12-13T11:00:00-05:00",
+      "venue": "West End Trading Co.",
+      "area": "Sanford",
+      "price": "See link",
+      "url": "https://www.orlandoweekly.com/arts/things-to-do/orlando-holiday-events-guide-2026/",
+      "source": "Orlando Weekly"
     },
     {
       "id": "safia-and-the-speak-ez-dtolive-2026-12-13-lake-eola-amphitheater",
@@ -676,6 +752,17 @@
       "price": "See link",
       "url": "https://www.kiacenter.com/events/detail/orlando-solar-bears-vs-jacksonville-icemen-31",
       "source": "Kia Center"
+    },
+    {
+      "id": "vienna-light-orchestra-christmas-tour-2026-2026-12-15-dr-phillips-center-for-the-performin",
+      "title": "Vienna Light Orchestra: Christmas Tour 2026",
+      "category": "fun",
+      "start": "2026-12-15T19:00:00-05:00",
+      "venue": "Dr. Phillips Center for the Performing Arts",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.orlandoweekly.com/arts/things-to-do/orlando-holiday-events-guide-2026/",
+      "source": "Orlando Weekly"
     },
     {
       "id": "kaleidoscope-polar-express-2026-12-16-luminary-green",
@@ -974,6 +1061,18 @@
       "source": "Paddywagon Orlando"
     },
     {
+      "id": "orlando-renaissance-festival-2026-2026-12-19-southport-community-park",
+      "title": "Orlando Renaissance Festival 2026",
+      "category": "fun",
+      "start": "2026-12-19T10:00:00-05:00",
+      "end": "2026-12-19T17:30:00-05:00",
+      "venue": "Southport Community Park",
+      "area": "Southeast Orlando",
+      "price": "$25 adults, $18 ages 3-12",
+      "url": "https://www.orlando.gov/Events/Orlando-Renaissance-Festival-2026",
+      "source": "City of Orlando"
+    },
+    {
       "id": "trans-siberian-orchestra-the-ghosts-of-christmas-eve-2026-12-19-kia-center",
       "title": "Trans-Siberian Orchestra: The Ghosts of Christmas Eve",
       "category": "fun",
@@ -984,29 +1083,6 @@
       "url": "https://www.kiacenter.com/events/detail/trans-siberian-orchestra-2026",
       "image": "https://www.kiacenter.com/assets/img/TSO_2026_EventImage_840x500-668943d79b.png",
       "source": "Kia Center"
-    },
-    {
-      "id": "bloom-the-red-day-party-2026-12-19-the-beacham",
-      "title": "BLOOM The Red Day Party",
-      "category": "fun",
-      "start": "2026-12-19T17:00:00-05:00",
-      "end": "2026-12-19T22:00:00-05:00",
-      "venue": "The Beacham",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/bloom-the-red-day-party-tickets-2004098001070",
-      "source": "Eventbrite"
-    },
-    {
-      "id": "josh-johnson-s-comedy-band-camp-2026-12-19-walt-disney-theater-at-dr-phillips-center",
-      "title": "Josh Johnson's Comedy Band Camp",
-      "category": "fun",
-      "start": "2026-12-19T17:00:00-05:00",
-      "venue": "Walt Disney Theater at Dr. Phillips Center",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.downtownorlando.com/Fun/Events/Josh-Johnsons-Comedy-Band-Camp",
-      "source": "Downtown Orlando"
     },
     {
       "id": "a-very-peppermint-christmas-2026-12-19-lake-nona-town-center",
@@ -1021,6 +1097,18 @@
       "source": "Oh, What Fun! Lake Nona"
     },
     {
+      "id": "bloom-the-red-day-party-2026-12-19-the-beacham",
+      "title": "BLOOM The Red Day Party",
+      "category": "fun",
+      "start": "2026-12-19T17:00:00-05:00",
+      "end": "2026-12-19T22:00:00-05:00",
+      "venue": "The Beacham",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/bloom-the-red-day-party-tickets-2004098001070",
+      "source": "Eventbrite"
+    },
+    {
       "id": "holidays-in-heritage-square-2026-12-19-orange-county-regional-history-center",
       "title": "Holidays in Heritage Square",
       "category": "fun",
@@ -1032,6 +1120,17 @@
       "url": "https://www.thehistorycenter.org/event/holidays-in-heritage-square-8/",
       "image": "https://www.thehistorycenter.org/wp-content/uploads/2026/11/HHS-Website-Event.jpg",
       "source": "Orange County Regional History Center"
+    },
+    {
+      "id": "josh-johnson-s-comedy-band-camp-2026-12-19-walt-disney-theater-at-dr-phillips-center",
+      "title": "Josh Johnson's Comedy Band Camp",
+      "category": "fun",
+      "start": "2026-12-19T17:00:00-05:00",
+      "venue": "Walt Disney Theater at Dr. Phillips Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.downtownorlando.com/Fun/Events/Josh-Johnsons-Comedy-Band-Camp",
+      "source": "Downtown Orlando"
     },
     {
       "id": "baldwin-park-community-market-merry-movie-night-2026-12-19-mayor-glenda-hood-park",
@@ -1058,15 +1157,15 @@
       "source": "MyCentralFloridaFamily.com"
     },
     {
-      "id": "stefano-2026-12-19-judson-s-live-at-dr-phillips-center",
-      "title": "Stefano",
+      "id": "gillian-carter-2026-12-19-wills-pub",
+      "title": "Gillian Carter",
       "category": "fun",
       "start": "2026-12-19T19:00:00-05:00",
-      "venue": "Judson's Live at Dr. Phillips Center",
-      "area": "Downtown Orlando",
+      "venue": "Will's Pub",
+      "area": "Mills 50",
       "price": "See link",
-      "url": "https://artsinorlando.com/events/stefano/",
-      "source": "Arts in Orlando"
+      "url": "https://concerts.consequence.net/events/gillian-carter-at-wills-pub-on-2026-12-19-19-00",
+      "source": "Consequence Live"
     },
     {
       "id": "holiday-movies-at-lake-eola-park-a-christmas-story-2026-12-19-east-lawn-at-lake-eola-park",
@@ -1081,6 +1180,17 @@
       "source": "City of Orlando"
     },
     {
+      "id": "lyfe-jennings-2026-12-19-house-of-blues-orlando",
+      "title": "Lyfe Jennings",
+      "category": "fun",
+      "start": "2026-12-19T19:00:00-05:00",
+      "venue": "House of Blues Orlando",
+      "area": "Disney Springs",
+      "price": "See link",
+      "url": "https://www.livenation.com/event/17FOv0G659FkJQx/lyfe-jennings",
+      "source": "Live Nation"
+    },
+    {
       "id": "relish-saturday-night-ages-25-39-orlando-s-elevated-dating-experience-2026-12-19-wxyz-bar-at-aloft-hotel-orlando",
       "title": "Relish Saturday Night Ages 25-39: Orlando's Elevated Dating Experience",
       "category": "fun",
@@ -1093,26 +1203,26 @@
       "source": "Eventbrite"
     },
     {
-      "id": "lyfe-jennings-2026-12-19-house-of-blues-orlando",
-      "title": "Lyfe Jennings",
+      "id": "stefano-2026-12-19-judson-s-live-at-dr-phillips-center",
+      "title": "Stefano",
       "category": "fun",
       "start": "2026-12-19T19:00:00-05:00",
-      "venue": "House of Blues Orlando",
-      "area": "Disney Springs",
+      "venue": "Judson's Live at Dr. Phillips Center",
+      "area": "Downtown Orlando",
       "price": "See link",
-      "url": "https://www.livenation.com/event/17FOv0G659FkJQx/lyfe-jennings",
-      "source": "Live Nation"
+      "url": "https://artsinorlando.com/events/stefano/",
+      "source": "Arts in Orlando"
     },
     {
-      "id": "gillian-carter-2026-12-19-wills-pub",
-      "title": "Gillian Carter",
+      "id": "duke-s-nutcracker-2026-12-19-timucua-white-house",
+      "title": "Duke's Nutcracker",
       "category": "fun",
-      "start": "2026-12-19T19:00:00-05:00",
-      "venue": "Will's Pub",
-      "area": "Mills 50",
+      "start": "2026-12-19T19:30:00-05:00",
+      "venue": "Timucua White House",
+      "area": "South Orlando",
       "price": "See link",
-      "url": "https://concerts.consequence.net/events/gillian-carter-at-wills-pub-on-2026-12-19-19-00",
-      "source": "Consequence Live"
+      "url": "https://www.orlandoweekly.com/arts/things-to-do/orlando-holiday-events-guide-2026/",
+      "source": "Orlando Weekly"
     },
     {
       "id": "marvin-s-room-the-ultimate-r-b-experience-2026-12-19-the-beacham",
@@ -1164,6 +1274,18 @@
       "source": "La Bodega"
     },
     {
+      "id": "ella-and-the-bossa-beat-a-bossa-nova-christmas-2026-12-20-dr-phillips-center-for-the-perfo",
+      "title": "Ella & The Bossa Beat: A Bossa Nova Christmas",
+      "category": "fun",
+      "start": "2026-12-20T14:00:00-05:00",
+      "venue": "Dr. Phillips Center for the Performing Arts",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.bandsintown.com/e/108992202-ella-and-the-bossa-beat-at-dr.-phillips-center-for-the-performing-arts",
+      "image": "https://photos.bandsintown.com/thumb/26364040.jpeg",
+      "source": "Bandsintown"
+    },
+    {
       "id": "storm-large-holiday-ordeal-2026-12-20-judson-s-live-at-dr-phillips-center",
       "title": "Storm Large: Holiday Ordeal",
       "category": "fun",
@@ -1174,6 +1296,28 @@
       "price": "See link",
       "url": "https://www.downtownorlando.com/Fun/Events/Storm-Large-Holiday-Ordeal",
       "source": "Downtown Orlando"
+    },
+    {
+      "id": "rory-with-dklimb-unwanted-superheroes-and-the-4js-2026-12-20-will-s-pub",
+      "title": "Rory with DKLIMB, Unwanted Superheroes, and The 4Js",
+      "category": "fun",
+      "start": "2026-12-20T19:00:00-05:00",
+      "venue": "Will's Pub",
+      "area": "Mills 50",
+      "price": "See link",
+      "url": "https://concerts.consequence.net/events/rory-with-dklimb-unwanted-superheroes-and-the-4js-at-wills-pub-on-2026-12-20-19-00",
+      "source": "Consequence Live"
+    },
+    {
+      "id": "tommy-phillips-cam-stockman-2026-12-20-elixir-orlando",
+      "title": "Tommy Phillips + Cam Stockman",
+      "category": "fun",
+      "start": "2026-12-20T21:00:00-05:00",
+      "venue": "Elixir Orlando",
+      "area": "Downtown Orlando",
+      "price": "From $24.58",
+      "url": "https://dice.fm/event/l8m9vr-tommy-phillips-cam-stockman-orlando-20th-dec-elixir-orlando-orlando-tickets",
+      "source": "DICE"
     }
   ]
 }
