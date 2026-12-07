@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-06T20:18:13-05:00",
+  "updated": "2026-12-07T08:16:00-05:00",
   "events": [
     {
-      "id": "robert-glasper-2026-12-03-judsons-live",
-      "title": "Robert Glasper",
+      "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
+      "title": "Frontyard Holiday Festival",
       "category": "fun",
-      "start": "2026-12-03T18:30:00-05:00",
-      "end": "2026-12-06T21:30:00-05:00",
-      "venue": "Judson's Live at Dr. Phillips Center",
+      "start": "2026-11-27T17:00:00-05:00",
+      "end": "2026-12-31T21:00:00-05:00",
+      "venue": "Frontyard at Dr. Phillips Center",
       "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.drphillipscenter.org/show/robert-glasper-cbc1",
-      "source": "Dr. Phillips Center"
+      "price": "Free",
+      "url": "https://thingstodoorl.com/events/frontyard-holiday-festival-2026",
+      "source": "Things To Do ORL"
     },
     {
       "id": "orlando-ballet-the-nutcracker-2026-12-04-steinmetz-hall",
@@ -24,18 +24,6 @@
       "price": "See link",
       "url": "https://www.orlandoballet.org/performances-events/the-nutcracker/",
       "source": "Orlando Ballet"
-    },
-    {
-      "id": "krampusfest-2026-12-06-plaza-live",
-      "title": "Krampusfest 2026",
-      "category": "fun",
-      "start": "2026-12-06T13:00:00-05:00",
-      "end": "2026-12-06T21:00:00-05:00",
-      "venue": "The Plaza Live",
-      "area": "Milk District",
-      "price": "$10",
-      "url": "https://www.orlando.gov/Events/Krampusfest-2026",
-      "source": "City of Orlando"
     },
     {
       "id": "offline-003-by-creator-social-irl-2026-12-07-historic-bar-room",
@@ -1325,6 +1313,63 @@
       "price": "From $24.58",
       "url": "https://dice.fm/event/l8m9vr-tommy-phillips-cam-stockman-orlando-20th-dec-elixir-orlando-orlando-tickets",
       "source": "DICE"
+    },
+    {
+      "id": "orlandopreneur-monthly-startup-happy-hour-2026-12-21-debonair",
+      "title": "OrlandoPreneur Monthly Startup Happy Hour",
+      "category": "business",
+      "start": "2026-12-21T17:30:00-05:00",
+      "end": "2026-12-21T20:00:00-05:00",
+      "venue": "Debonair Supper Club",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.meetup.com/orlandopreneur/events/wrwdbvyjcqbcc/",
+      "source": "Meetup"
+    },
+    {
+      "id": "adam-biner-a-jewish-boys-love-letter-to-christmas-2026-12-21-judsons-live",
+      "title": "Adam Biner: A Jewish Boy's Love Letter to Christmas",
+      "category": "fun",
+      "start": "2026-12-21T19:00:00-05:00",
+      "venue": "Judson's Live at Dr. Phillips Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.visitorlando.com/event/adam-biner%3a-a-jewish-boys-love-letter-to-christmas/35436/",
+      "source": "Visit Orlando"
+    },
+    {
+      "id": "orlando-magic-vs-sacramento-kings-2026-12-21-kia-center",
+      "title": "Orlando Magic vs. Sacramento Kings",
+      "category": "fun",
+      "start": "2026-12-21T19:00:00-05:00",
+      "venue": "Kia Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.kiacenter.com/events/detail/orlando-magic-vs-sacramento-kings-122126",
+      "source": "Kia Center"
+    },
+    {
+      "id": "duane-forrest-tenderly-a-nat-king-cole-christmas-2026-12-21-pugh-theater",
+      "title": "Duane Forrest, Tenderly: A Nat King Cole Christmas",
+      "category": "fun",
+      "start": "2026-12-21T19:30:00-05:00",
+      "venue": "Alexis & Jim Pugh Theater at Dr. Phillips Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://artsinorlando.com/events/duane-forrest-tenderly-a-nat-king-cole-christmas/",
+      "source": "Arts in Orlando"
+    },
+    {
+      "id": "a-solaria-solstice-2026-12-21-orlando-museum-of-art",
+      "title": "Orlando Sings: A Solaria Solstice",
+      "category": "fun",
+      "start": "2026-12-21T20:00:00-05:00",
+      "venue": "Orlando Museum of Art",
+      "area": "Loch Haven Park",
+      "price": "See link",
+      "url": "https://orlandosings.org/26-27-season-program-3-a-solaria-solstice/",
+      "source": "Orlando Sings",
+      "image": "https://orlandosings.org/wp-content/uploads/2026/10/A-Solaria-Solstice-1920x1080-1.png"
     },
     {
       "id": "staffdna-cure-bowl-2026-12-22-acrisure-bounce-house",
