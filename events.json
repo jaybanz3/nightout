@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T08:16:00-05:00",
+  "updated": "2026-12-07T14:25:00-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -36,6 +36,17 @@
       "price": "See link",
       "url": "https://www.eventbrite.com/e/offline-003-by-creator-social-irl-tickets-2004695376837",
       "source": "Eventbrite"
+    },
+    {
+      "id": "the-moss-park-strings-2026-12-07-lil-indies",
+      "title": "The Moss Park Strings",
+      "category": "fun",
+      "start": "2026-12-07T19:00:00-05:00",
+      "venue": "Lil' Indies",
+      "area": "Mills 50",
+      "price": "Free (21+)",
+      "url": "https://willspub.org/tm-venue/lil-indies/",
+      "source": "Will's Pub"
     },
     {
       "id": "gobn-networking-weekly-meeting-2026-12-08-fumc-orlando",
@@ -1349,6 +1360,17 @@
       "source": "Kia Center"
     },
     {
+      "id": "the-moss-park-strings-2026-12-21-lil-indies",
+      "title": "The Moss Park Strings",
+      "category": "fun",
+      "start": "2026-12-21T19:00:00-05:00",
+      "venue": "Lil' Indies",
+      "area": "Mills 50",
+      "price": "Free (21+)",
+      "url": "https://concerts.consequence.net/events/the-moss-park-strings-at-lil-indies-on-2026-12-21-19-00",
+      "source": "Consequence Live"
+    },
+    {
       "id": "duane-forrest-tenderly-a-nat-king-cole-christmas-2026-12-21-pugh-theater",
       "title": "Duane Forrest, Tenderly: A Nat King Cole Christmas",
       "category": "fun",
@@ -1370,6 +1392,18 @@
       "url": "https://orlandosings.org/26-27-season-program-3-a-solaria-solstice/",
       "source": "Orlando Sings",
       "image": "https://orlandosings.org/wp-content/uploads/2026/10/A-Solaria-Solstice-1920x1080-1.png"
+    },
+    {
+      "id": "orlandopreneur-cigar-mastermind-2026-12-21-wall-street-cantina",
+      "title": "OrlandoPreneur Cigar Mastermind!",
+      "category": "business",
+      "start": "2026-12-21T20:30:00-05:00",
+      "end": "2026-12-21T22:30:00-05:00",
+      "venue": "Wall Street Cantina",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.meetup.com/orlandopreneur/events/pffhbvyjcqbcc/",
+      "source": "Meetup"
     },
     {
       "id": "staffdna-cure-bowl-2026-12-22-acrisure-bounce-house",
