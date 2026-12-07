@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T14:10:04-05:00",
+  "updated": "2026-12-06T20:18:13-05:00",
   "events": [
     {
       "id": "robert-glasper-2026-12-03-judsons-live",
@@ -26,31 +26,6 @@
       "source": "Orlando Ballet"
     },
     {
-      "id": "orlando-renaissance-festival-2026-2026-12-06-southport-community-park",
-      "title": "Orlando Renaissance Festival 2026",
-      "category": "fun",
-      "start": "2026-12-06T10:00:00-05:00",
-      "end": "2026-12-06T17:30:00-05:00",
-      "venue": "Southport Community Park",
-      "area": "Southeast Orlando",
-      "price": "$25 adults, $18 ages 3-12",
-      "url": "https://www.orlando.gov/Events/Orlando-Renaissance-Festival-2026",
-      "source": "City of Orlando"
-    },
-    {
-      "id": "center-holiday-market-2026-12-06-central-florida-fairgrounds",
-      "title": "Center Holiday Market",
-      "category": "fun",
-      "start": "2026-12-06T12:00:00-05:00",
-      "end": "2026-12-06T18:00:00-05:00",
-      "venue": "Central Florida Fairgrounds Pavilion",
-      "area": "West Colonial",
-      "price": "Free",
-      "url": "https://www.orlandoweekly.com/arts/the-center-orlando-throws-a-holiday-market-at-the-fairgrounds/",
-      "image": "https://www.orlandoweekly.com/wp-content/uploads/2026/12/IMG_3979.jpg",
-      "source": "Orlando Weekly"
-    },
-    {
       "id": "krampusfest-2026-12-06-plaza-live",
       "title": "Krampusfest 2026",
       "category": "fun",
@@ -61,50 +36,6 @@
       "price": "$10",
       "url": "https://www.orlando.gov/Events/Krampusfest-2026",
       "source": "City of Orlando"
-    },
-    {
-      "id": "orlando-solar-bears-vs-cincinnati-cyclones-2026-12-06-kia-center",
-      "title": "Orlando Solar Bears vs. Cincinnati Cyclones",
-      "category": "fun",
-      "start": "2026-12-06T15:00:00-05:00",
-      "venue": "Kia Center",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://orlandosolarbearshockey.com/games/2026/12/06/cincinnati-cyclones",
-      "source": "Orlando Solar Bears"
-    },
-    {
-      "id": "hanukkah-celebration-of-lights-2026-12-06-lake-nona-town-center",
-      "title": "Hanukkah Celebration of Lights",
-      "category": "fun",
-      "start": "2026-12-06T18:00:00-05:00",
-      "venue": "Lake Nona Town Center",
-      "area": "Lake Nona",
-      "price": "Free",
-      "url": "https://www.orlandoweekly.com/arts/things-to-do/orlando-holiday-events-guide-2026/",
-      "source": "Orlando Weekly"
-    },
-    {
-      "id": "state-champs-2026-12-06-house-of-blues",
-      "title": "State Champs: 10 Years of Around the World and Back",
-      "category": "fun",
-      "start": "2026-12-06T18:00:00-05:00",
-      "venue": "House of Blues Orlando",
-      "area": "Disney Springs",
-      "price": "See link",
-      "url": "https://www.livenation.com/event/17FOv0G6GEKubL4/state-champs-10-years-of-around-the-world-and-back",
-      "source": "Live Nation"
-    },
-    {
-      "id": "trisha-paytas-trishmas-live-2026-12-06-hard-rock-live",
-      "title": "Trisha Paytas: Trishmas LIVE!",
-      "category": "fun",
-      "start": "2026-12-06T19:30:00-05:00",
-      "venue": "Hard Rock Live Orlando",
-      "area": "Universal Orlando",
-      "price": "From $49.75",
-      "url": "https://entertainment.hardrock.com/events/trisha-paytas",
-      "source": "Hard Rock"
     },
     {
       "id": "offline-003-by-creator-social-irl-2026-12-07-historic-bar-room",
@@ -1279,6 +1210,17 @@
       "source": "TCG Expos"
     },
     {
+      "id": "calling-crystal-2026-12-20-the-kitchen-hard-rock-hotel",
+      "title": "Calling Crystal",
+      "category": "fun",
+      "start": "2026-12-20T10:30:00-05:00",
+      "venue": "The Kitchen at Hard Rock Hotel",
+      "area": "Universal / International Drive",
+      "price": "See link",
+      "url": "https://www.bandsintown.com/e/109242986-calling-crystal-at-the-kitchen",
+      "source": "Bandsintown"
+    },
+    {
       "id": "holiday-milk-mart-2026-12-20-the-milk-district",
       "title": "Holiday Milk Mart",
       "category": "fun",
@@ -1383,6 +1325,17 @@
       "price": "From $24.58",
       "url": "https://dice.fm/event/l8m9vr-tommy-phillips-cam-stockman-orlando-20th-dec-elixir-orlando-orlando-tickets",
       "source": "DICE"
+    },
+    {
+      "id": "staffdna-cure-bowl-2026-12-22-acrisure-bounce-house",
+      "title": "StaffDNA Cure Bowl: Toledo vs. Georgia Southern",
+      "category": "fun",
+      "start": "2026-12-22T17:00:00-05:00",
+      "venue": "Acrisure Bounce House",
+      "area": "East Orlando (UCF)",
+      "price": "See link",
+      "url": "https://www.curebowl.com/toledo-and-georgia-southern-set-to-take-part-in-2026-staffdna-cure-bowl/",
+      "source": "StaffDNA Cure Bowl"
     }
   ]
 }
