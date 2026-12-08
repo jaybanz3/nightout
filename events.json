@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T08:15:00-05:00",
+  "updated": "2026-12-08T14:16:53-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -38,54 +38,6 @@
       "source": "Orlando Ballet"
     },
     {
-      "id": "gobn-networking-weekly-meeting-2026-12-08-fumc-orlando",
-      "title": "GOBN Networking Weekly Meeting",
-      "category": "business",
-      "start": "2026-12-08T07:15:00-05:00",
-      "end": "2026-12-08T08:15:00-05:00",
-      "venue": "First United Methodist Church of Orlando",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.meetup.com/greater-orlando-business-network/events/whkxztyjcqblb/",
-      "source": "Meetup"
-    },
-    {
-      "id": "abc-always-be-connecting-2026-12-08-first-watch",
-      "title": "ABC Always Be Connecting Orlando Networking",
-      "category": "business",
-      "start": "2026-12-08T08:00:00-05:00",
-      "end": "2026-12-08T09:30:00-05:00",
-      "venue": "First Watch",
-      "area": "Mills 50",
-      "price": "See link",
-      "url": "https://www.meetup.com/orlando-professional-networking-meetup-group/events/317654399/",
-      "source": "Meetup"
-    },
-    {
-      "id": "wlii-christmas-brunch-2026-12-08-lake-nona-wave-hotel",
-      "title": "WLII Christmas Brunch 2026: Join the Table of Impact",
-      "category": "business",
-      "start": "2026-12-08T09:30:00-05:00",
-      "end": "2026-12-08T13:00:00-05:00",
-      "venue": "Lake Nona Wave Hotel",
-      "area": "Lake Nona",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/wlii-christmas-brunch-2026-join-the-table-of-impact-tickets-2003367313564",
-      "source": "Eventbrite"
-    },
-    {
-      "id": "cocktails-and-connections-lunch-2026-12-08-citrus-club",
-      "title": "Cocktails and Connections - Lunch Edition",
-      "category": "business",
-      "start": "2026-12-08T12:00:00-05:00",
-      "end": "2026-12-08T13:30:00-05:00",
-      "venue": "Citrus Club",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.meetup.com/cocktails-connections-orlando/events/317652975/",
-      "source": "Meetup"
-    },
-    {
       "id": "bni-conquistadores-christmas-fiesta-2026-12-08-rock-and-brews",
       "title": "BNI Conquistadores Christmas Fiesta",
       "category": "business",
@@ -107,6 +59,18 @@
       "price": "$47.41-$58.79",
       "url": "https://www.orlandoweekly.com/orlando-guides/holiday-guide/a-rundown-of-orlandos-best-holiday-theatrical-offerings-for-2026/",
       "source": "Orlando Weekly"
+    },
+    {
+      "id": "put-your-crm-to-work-free-workshop-2026-12-09-jabal-coffee-house",
+      "title": "Put Your CRM to Work: Free Workshop for Orlando Business Owners",
+      "category": "business",
+      "start": "2026-12-09T08:30:00-05:00",
+      "end": "2026-12-09T09:30:00-05:00",
+      "venue": "Jabal Coffee House",
+      "area": "Orlando (South John Young Pkwy)",
+      "price": "Free",
+      "url": "https://www.eventbrite.com/e/put-your-crm-to-work-free-workshop-for-orlando-business-owners-tickets-2004435659014",
+      "source": "Eventbrite"
     },
     {
       "id": "smart-connections-holiday-mixer-2026-12-09-avalon-park",
@@ -414,6 +378,19 @@
       "source": "Kia Center"
     },
     {
+      "id": "men-of-equity-rooftop-meet-and-build-2026-12-12-aspire-rooftop-clubhouse",
+      "title": "Men of Equity: Brotherhood, Business, Wealth - Rooftop Meet & Build",
+      "category": "business",
+      "start": "2026-12-12T12:00:00-05:00",
+      "end": "2026-12-12T14:00:00-05:00",
+      "venue": "Aspire Rooftop Clubhouse",
+      "area": "Downtown Orlando",
+      "price": "Free",
+      "url": "https://www.meetup.com/menofequity/events/bzlvztyjcqbqb/",
+      "image": "https://secure.meetupstatic.com/photos/event/1/0/f/4/600_535444340.jpeg",
+      "source": "Meetup"
+    },
+    {
       "id": "thornton-park-district-santacon-2026-12-12",
       "title": "Thornton Park District SantaCon",
       "category": "fun",
@@ -580,6 +557,18 @@
       "area": "Downtown Orlando",
       "price": "Free",
       "url": "https://www.orlando.gov/Events/Lovestruck-Robot-DTOLive-Holiday",
+      "source": "City of Orlando"
+    },
+    {
+      "id": "small-business-enterprise-certification-workshop-2026-12-14-national-entrepreneur-center",
+      "title": "Small Business Enterprise Certification Workshop",
+      "category": "business",
+      "start": "2026-12-14T10:00:00-05:00",
+      "end": "2026-12-14T12:00:00-05:00",
+      "venue": "National Entrepreneur Center",
+      "area": "Orlando (Parramore)",
+      "price": "Free",
+      "url": "https://www.orlando.gov/Events/Small-Business-Enterprise-Certification-Workshop",
       "source": "City of Orlando"
     },
     {
@@ -1406,6 +1395,18 @@
       "source": "Meetup"
     },
     {
+      "id": "hospitality-holiday-lunch-2026-12-22-olive-garden-international-dr",
+      "title": "Hospitality Holiday Lunch",
+      "category": "business",
+      "start": "2026-12-22T11:30:00-05:00",
+      "end": "2026-12-22T13:00:00-05:00",
+      "venue": "Olive Garden, International Dr",
+      "area": "International Drive",
+      "price": "See link",
+      "url": "https://www.tickettailor.com/events/buenavista/2541407",
+      "source": "Ticket Tailor"
+    },
+    {
       "id": "best-orlando-networking-2026-12-22-location-shared-with-meetup-members",
       "title": "Best Orlando Networking",
       "category": "business",
@@ -1474,6 +1475,17 @@
       "price": "$10/$15",
       "url": "https://willspub.org/tm-attraction/long-for-rest/",
       "source": "Will's Pub"
+    },
+    {
+      "id": "blue-man-group-2026-12-22-icon-park",
+      "title": "Blue Man Group",
+      "category": "fun",
+      "start": "2026-12-22T19:00:00-05:00",
+      "venue": "ICON Park",
+      "area": "International Drive",
+      "price": "See link",
+      "url": "https://concerts.consequence.net/events/blue-man-group-at-icon-park-on-2026-12-22-19-00",
+      "source": "Consequence Live"
     },
     {
       "id": "christmas-with-soul-2026-12-22-wayne-densch-performing-arts-center",
