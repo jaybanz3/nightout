@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T14:25:00-05:00",
+  "updated": "2026-12-07T20:09:48-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -12,6 +12,18 @@
       "price": "Free",
       "url": "https://thingstodoorl.com/events/frontyard-holiday-festival-2026",
       "source": "Things To Do ORL"
+    },
+    {
+      "id": "the-office-party-holiday-musical-extravaganza-show-2026-12-04-renaissance-theatre-co",
+      "title": "The Office Party Holiday Musical Extravaganza Show",
+      "category": "fun",
+      "start": "2026-12-04T00:00:00-05:00",
+      "end": "2026-12-21T23:59:00-05:00",
+      "venue": "Renaissance Theatre Co.",
+      "area": "Orlando (Ivanhoe Village)",
+      "price": "$23-$55",
+      "url": "https://www.orlandoweekly.com/orlando-guides/holiday-guide/a-rundown-of-orlandos-best-holiday-theatrical-offerings-for-2026/",
+      "source": "Orlando Weekly"
     },
     {
       "id": "orlando-ballet-the-nutcracker-2026-12-04-steinmetz-hall",
@@ -107,6 +119,17 @@
       "price": "See link",
       "url": "https://www.eventbrite.com/e/bni-conquistadores-christmas-fiesta-tickets-2005168138881",
       "source": "Eventbrite"
+    },
+    {
+      "id": "the-golden-gals-live-a-christmas-musical-2026-12-08-the-abbey",
+      "title": "The Golden Gals Live! A Christmas Musical!",
+      "category": "fun",
+      "start": "2026-12-08T20:00:00-05:00",
+      "venue": "The Abbey",
+      "area": "Downtown Orlando",
+      "price": "$47.41-$58.79",
+      "url": "https://www.orlandoweekly.com/orlando-guides/holiday-guide/a-rundown-of-orlandos-best-holiday-theatrical-offerings-for-2026/",
+      "source": "Orlando Weekly"
     },
     {
       "id": "smart-connections-holiday-mixer-2026-12-09-avalon-park",
