@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T20:09:48-05:00",
+  "updated": "2026-12-08T08:15:00-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -36,29 +36,6 @@
       "price": "See link",
       "url": "https://www.orlandoballet.org/performances-events/the-nutcracker/",
       "source": "Orlando Ballet"
-    },
-    {
-      "id": "offline-003-by-creator-social-irl-2026-12-07-historic-bar-room",
-      "title": "OFFLINE 003 by Creator Social IRL",
-      "category": "business",
-      "start": "2026-12-07T18:30:00-05:00",
-      "end": "2026-12-07T22:30:00-05:00",
-      "venue": "Historic Bar Room",
-      "area": "Longwood",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/offline-003-by-creator-social-irl-tickets-2004695376837",
-      "source": "Eventbrite"
-    },
-    {
-      "id": "the-moss-park-strings-2026-12-07-lil-indies",
-      "title": "The Moss Park Strings",
-      "category": "fun",
-      "start": "2026-12-07T19:00:00-05:00",
-      "venue": "Lil' Indies",
-      "area": "Mills 50",
-      "price": "Free (21+)",
-      "url": "https://willspub.org/tm-venue/lil-indies/",
-      "source": "Will's Pub"
     },
     {
       "id": "gobn-networking-weekly-meeting-2026-12-08-fumc-orlando",
@@ -1413,8 +1390,8 @@
       "area": "Loch Haven Park",
       "price": "See link",
       "url": "https://orlandosings.org/26-27-season-program-3-a-solaria-solstice/",
-      "source": "Orlando Sings",
-      "image": "https://orlandosings.org/wp-content/uploads/2026/10/A-Solaria-Solstice-1920x1080-1.png"
+      "image": "https://orlandosings.org/wp-content/uploads/2026/10/A-Solaria-Solstice-1920x1080-1.png",
+      "source": "Orlando Sings"
     },
     {
       "id": "orlandopreneur-cigar-mastermind-2026-12-21-wall-street-cantina",
@@ -1429,6 +1406,18 @@
       "source": "Meetup"
     },
     {
+      "id": "best-orlando-networking-2026-12-22-location-shared-with-meetup-members",
+      "title": "Best Orlando Networking",
+      "category": "business",
+      "start": "2026-12-22T12:00:00-05:00",
+      "end": "2026-12-22T13:00:00-05:00",
+      "venue": "Location shared with Meetup members",
+      "area": "Orlando",
+      "price": "See link",
+      "url": "https://www.meetup.com/bestorlandonetworking/events/tcpmrtyjcqbdc/",
+      "source": "Meetup"
+    },
+    {
       "id": "staffdna-cure-bowl-2026-12-22-acrisure-bounce-house",
       "title": "StaffDNA Cure Bowl: Toledo vs. Georgia Southern",
       "category": "fun",
@@ -1438,6 +1427,64 @@
       "price": "See link",
       "url": "https://www.curebowl.com/toledo-and-georgia-southern-set-to-take-part-in-2026-staffdna-cure-bowl/",
       "source": "StaffDNA Cure Bowl"
+    },
+    {
+      "id": "build-a-wine-workshop-at-cityarts-2026-12-22-cityarts",
+      "title": "Build-A-Wine Workshop at CityArts",
+      "category": "fun",
+      "start": "2026-12-22T18:00:00-05:00",
+      "end": "2026-12-22T20:15:00-05:00",
+      "venue": "CityArts",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/build-a-wine-workshop-at-cityarts-december-22-tickets-2004496243223",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "lucy-spotts-2026-12-22-ole-red-orlando",
+      "title": "Lucy Spotts",
+      "category": "fun",
+      "start": "2026-12-22T18:00:00-05:00",
+      "end": "2026-12-22T21:00:00-05:00",
+      "venue": "Ole Red Orlando",
+      "area": "International Drive",
+      "price": "Free",
+      "url": "https://olered.com/orlando/events/booking_01m52ya0v1dq4wrsq3c19mfw2v/",
+      "source": "Ole Red Orlando"
+    },
+    {
+      "id": "holiday-market-2026-12-22-kaleidoscope-thornton-park",
+      "title": "Holiday Market",
+      "category": "fun",
+      "start": "2026-12-22T18:00:00-05:00",
+      "end": "2026-12-22T21:00:00-05:00",
+      "venue": "Kaleidoscope Thornton Park",
+      "area": "Thornton Park, Orlando",
+      "price": "See link",
+      "url": "https://www.kaleidoscopethorntonpark.com/calendar/holiday-market-1-wpnw8",
+      "source": "Kaleidoscope Thornton Park"
+    },
+    {
+      "id": "long-for-rest-with-katana-torn-from-silence-breach-of-peace-and-playing-with-knives-2026-12-22-wills-pub",
+      "title": "Long For Rest with Katana, Torn From Silence, Breach of Peace, and Playing With Knives",
+      "category": "fun",
+      "start": "2026-12-22T19:00:00-05:00",
+      "venue": "Will's Pub",
+      "area": "Mills 50, Orlando",
+      "price": "$10/$15",
+      "url": "https://willspub.org/tm-attraction/long-for-rest/",
+      "source": "Will's Pub"
+    },
+    {
+      "id": "christmas-with-soul-2026-12-22-wayne-densch-performing-arts-center",
+      "title": "Christmas with Soul",
+      "category": "fun",
+      "start": "2026-12-22T19:30:00-05:00",
+      "venue": "Wayne Densch Performing Arts Center",
+      "area": "Sanford",
+      "price": "$85.10 - $152.95",
+      "url": "https://eventguide.com/orlando/d/515618.htm",
+      "source": "EventGuide Orlando"
     }
   ]
 }
