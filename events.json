@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T08:10:53-05:00",
+  "updated": "2026-12-09T14:16:49-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -36,18 +36,6 @@
       "price": "See link",
       "url": "https://www.orlandoballet.org/performances-events/the-nutcracker/",
       "source": "Orlando Ballet"
-    },
-    {
-      "id": "put-your-crm-to-work-free-workshop-2026-12-09-jabal-coffee-house",
-      "title": "Put Your CRM to Work: Free Workshop for Orlando Business Owners",
-      "category": "business",
-      "start": "2026-12-09T08:30:00-05:00",
-      "end": "2026-12-09T09:30:00-05:00",
-      "venue": "Jabal Coffee House",
-      "area": "Orlando (South John Young Pkwy)",
-      "price": "Free",
-      "url": "https://www.eventbrite.com/e/put-your-crm-to-work-free-workshop-for-orlando-business-owners-tickets-2004435659014",
-      "source": "Eventbrite"
     },
     {
       "id": "smart-connections-holiday-mixer-2026-12-09-avalon-park",
@@ -1512,6 +1500,17 @@
       "source": "Downtown Orlando"
     },
     {
+      "id": "tanner-johnson-quartet-2026-12-23-judsons-live",
+      "title": "Tanner Johnson Quartet",
+      "category": "fun",
+      "start": "2026-12-23T19:00:00-05:00",
+      "venue": "Judson's Live at Dr. Phillips Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://concerts.consequence.net/events/tanner-johnson-quartet-at-judsons-live-at-dr-phillips-center-for-the-performing-arts-complex-on-2026-12-23-18-00",
+      "source": "Consequence Live"
+    },
+    {
       "id": "a-very-broadway-christmas-2026-12-23-walt-disney-theater",
       "title": "A Very Broadway Christmas",
       "category": "fun",
@@ -1521,6 +1520,18 @@
       "price": "See link",
       "url": "https://www.axs.com/events/1552822/a-very-broadway-christmas-tickets",
       "source": "AXS"
+    },
+    {
+      "id": "yoga-on-the-rooftop-2026-12-23-celine-orlando",
+      "title": "YOGA on the Rooftop",
+      "category": "fun",
+      "start": "2026-12-23T19:30:00-05:00",
+      "end": "2026-12-23T21:30:00-05:00",
+      "venue": "Celine Orlando",
+      "area": "Downtown Orlando",
+      "price": "Free (donations welcome)",
+      "url": "https://www.eventbrite.com/e/yoga-on-the-rooftop-wednesday-1223-tickets-2005636735466",
+      "source": "Eventbrite"
     }
   ]
 }
