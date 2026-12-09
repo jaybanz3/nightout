@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T14:16:53-05:00",
+  "updated": "2026-12-08T20:10:22-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -36,18 +36,6 @@
       "price": "See link",
       "url": "https://www.orlandoballet.org/performances-events/the-nutcracker/",
       "source": "Orlando Ballet"
-    },
-    {
-      "id": "bni-conquistadores-christmas-fiesta-2026-12-08-rock-and-brews",
-      "title": "BNI Conquistadores Christmas Fiesta",
-      "category": "business",
-      "start": "2026-12-08T17:30:00-05:00",
-      "end": "2026-12-08T20:00:00-05:00",
-      "venue": "Rock & Brews",
-      "area": "South Orlando",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/bni-conquistadores-christmas-fiesta-tickets-2005168138881",
-      "source": "Eventbrite"
     },
     {
       "id": "the-golden-gals-live-a-christmas-musical-2026-12-08-the-abbey",
@@ -1428,6 +1416,18 @@
       "price": "See link",
       "url": "https://www.curebowl.com/toledo-and-georgia-southern-set-to-take-part-in-2026-staffdna-cure-bowl/",
       "source": "StaffDNA Cure Bowl"
+    },
+    {
+      "id": "merry-market-2026-12-22-lake-eola-park",
+      "title": "Merry Market",
+      "category": "fun",
+      "start": "2026-12-22T17:30:00-05:00",
+      "end": "2026-12-22T21:30:00-05:00",
+      "venue": "Lake Eola Park",
+      "area": "Downtown Orlando",
+      "price": "Free",
+      "url": "https://www.orlando.gov/Events/Merry-Market-2026",
+      "source": "City of Orlando"
     },
     {
       "id": "build-a-wine-workshop-at-cityarts-2026-12-22-cityarts",
