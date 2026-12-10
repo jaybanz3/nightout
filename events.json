@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T08:25:00-05:00",
+  "updated": "2026-12-10T14:13:38-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -50,6 +50,18 @@
       "source": "Eventbrite"
     },
     {
+      "id": "a-virada-de-chaves-empreender-com-proposito-2026-12-10-royal-business-center",
+      "title": "A Virada de Chaves - Empreender com Propósito",
+      "category": "business",
+      "start": "2026-12-10T10:00:00-05:00",
+      "end": "2026-12-10T15:00:00-05:00",
+      "venue": "Royal Business Center",
+      "area": "Orlando (32835)",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/a-virada-de-chaves-empreender-com-proposito-tickets-2003120244574",
+      "source": "Eventbrite"
+    },
+    {
       "id": "volvamos-a-decir-si-vendor-networking-2026-12-10-santa-rosa-casselberry",
       "title": "Volvamos a Decir Sí | Orlando Vendor Networking Gathering",
       "category": "business",
@@ -59,6 +71,30 @@
       "area": "Casselberry",
       "price": "Free",
       "url": "https://www.eventbrite.com/e/volvamos-a-decir-si-orlando-vendor-networking-gathering-tickets-2005435141493",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "end-of-year-celebration-2026-alpfa-orlando-2026-12-10-the-wellborn",
+      "title": "End of Year Celebration 2026 (ALPFA Orlando)",
+      "category": "business",
+      "start": "2026-12-10T17:30:00-05:00",
+      "end": "2026-12-10T20:30:00-05:00",
+      "venue": "The Wellborn",
+      "area": "Downtown Orlando",
+      "price": "$20",
+      "url": "https://www.eventbrite.com/e/end-of-year-celebration-2026-tickets-2004973721373",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "disrupthr-orlando-260-red-carpet-holiday-event-2026-12-10-the-lair-venue",
+      "title": "DisruptHR Orlando 26.0: Red Carpet Holiday Event",
+      "category": "business",
+      "start": "2026-12-10T17:30:00-05:00",
+      "end": "2026-12-10T20:30:00-05:00",
+      "venue": "The Lair Venue",
+      "area": "Orlando",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/disrupthr-orlando-260-red-carpet-holiday-event-tickets-2000638554773",
       "source": "Eventbrite"
     },
     {
@@ -109,6 +145,19 @@
       "price": "See link",
       "url": "https://www.eventbrite.com/e/the-business-circle-year-end-gathering-food-drive-tickets-2004437243754",
       "source": "Eventbrite"
+    },
+    {
+      "id": "wealth-well-being-workshop-2026-12-10-grand-avenue-neighborhood-center",
+      "title": "Wealth & Well-Being Workshop",
+      "category": "business",
+      "start": "2026-12-10T18:00:00-05:00",
+      "end": "2026-12-10T19:30:00-05:00",
+      "venue": "Grand Avenue Neighborhood Center",
+      "area": "Orlando",
+      "price": "Free",
+      "url": "https://ma.to/event/wealth-well-being-workshop-2026-12-10-grand-avenue",
+      "image": "https://mato.s3.us-east-1.amazonaws.com/instagram/post-image/5a135539ced17f1f80bd439d058a492343c5c9371c08ab19f52441c8c1295460-original.webp",
+      "source": "MATO"
     },
     {
       "id": "odevs-ignite-the-holidays-2026-12-10-zymarium-meadery",
@@ -408,6 +457,19 @@
       "price": "$24.69",
       "url": "https://www.orlandoweekly.com/arts/things-to-do/orlando-holiday-events-guide-2026/",
       "source": "Orlando Weekly"
+    },
+    {
+      "id": "the-12-bars-of-christmas-pub-crawl-2026-12-12-stagger-inn",
+      "title": "The 12 Bars of Christmas Pub Crawl",
+      "category": "fun",
+      "start": "2026-12-12T20:00:00-05:00",
+      "end": "2026-12-13T01:00:00-05:00",
+      "venue": "Stagger Inn",
+      "area": "Downtown Orlando",
+      "price": "$14.28+",
+      "url": "https://www.unation.com/event/the-12-bars-of-christmas-pub-crawl-71878829/",
+      "image": "https://images2.unation.com/event-images/event-1793036110-71878829-efe6b0633f8453af6599.jpg",
+      "source": "UNATION"
     },
     {
       "id": "anthem-xmas-jingle-ball-2026-12-12-anthem-orlando",
@@ -1530,6 +1592,18 @@
       "area": "Downtown Orlando",
       "price": "Free (donations welcome)",
       "url": "https://www.eventbrite.com/e/yoga-on-the-rooftop-wednesday-1223-tickets-2005636735466",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "christmas-at-nona-church-moss-park-campus-2026-12-24-nona-church-moss-park-campus-11221-john-wycliffe-blvd",
+      "title": "Christmas at Nona Church Moss Park Campus",
+      "category": "fun",
+      "start": "2026-12-24T15:30:00-05:00",
+      "end": "2026-12-24T19:30:00-05:00",
+      "venue": "Nona Church Moss Park Campus, 11221 John Wycliffe Blvd",
+      "area": "Lake Nona",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/christmas-at-nona-church-moss-park-campus-tickets-2004953873006",
       "source": "Eventbrite"
     },
     {
