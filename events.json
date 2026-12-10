@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T20:15:46-05:00",
+  "updated": "2026-12-10T08:25:00-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -36,29 +36,6 @@
       "price": "See link",
       "url": "https://www.orlandoballet.org/performances-events/the-nutcracker/",
       "source": "Orlando Ballet"
-    },
-    {
-      "id": "sim-cfl-annual-holiday-party-2026-12-09-dubsdread",
-      "title": "SIM CFL 2026 Annual Holiday Party",
-      "category": "business",
-      "start": "2026-12-09T18:00:00-05:00",
-      "end": "2026-12-09T22:00:00-05:00",
-      "venue": "Dubsdread Historic Events",
-      "area": "College Park",
-      "price": "$25",
-      "url": "https://simcfl.org/event-6536591",
-      "source": "SIM Central Florida"
-    },
-    {
-      "id": "outlander-in-concert-2026-12-09-walt-disney-theater-at-dr-phillips-center",
-      "title": "Outlander in Concert",
-      "category": "fun",
-      "start": "2026-12-09T20:00:00-05:00",
-      "venue": "Walt Disney Theater at Dr. Phillips Center",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.visitorlando.com/event/outlander-in-concert/34102/",
-      "source": "Visit Orlando"
     },
     {
       "id": "southeast-rug-orlando-december-2026-2026-12-10-embassy-suites-by-hilton-orlando-downtown",
@@ -156,6 +133,18 @@
       "price": "See link",
       "url": "https://www.kiacenter.com/events/detail/orlando-magic-vs-chicago-bulls-121026",
       "source": "Kia Center"
+    },
+    {
+      "id": "sounds-of-the-season-2026-12-10-st-luke-s-sanctuary",
+      "title": "Sounds of the Season",
+      "category": "fun",
+      "start": "2026-12-10T19:00:00-05:00",
+      "end": "2026-12-13T14:30:00-05:00",
+      "venue": "St. Luke's Sanctuary",
+      "area": "Dr. Phillips",
+      "price": "See link",
+      "url": "https://www.st.lukes.org/christmasconcert/",
+      "source": "St. Luke's Orlando"
     },
     {
       "id": "village-business-connector-2026-12-11-hearthstone-nona-lakes",
@@ -655,18 +644,6 @@
       "source": "Orlando Chamber of Commerce"
     },
     {
-      "id": "multi-vertical-business-networking-2026-12-16-selva-rosa",
-      "title": "Multi-Vertical Business Networking | Elevating Your Potential",
-      "category": "business",
-      "start": "2026-12-16T18:00:00-05:00",
-      "end": "2026-12-16T20:00:00-05:00",
-      "venue": "Selva Rosa Cocina & Bar",
-      "area": "Maitland",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/multi-vertical-business-networking-elevating-your-potential-orlando-tickets-2001005149267",
-      "source": "Eventbrite"
-    },
-    {
       "id": "general-business-networking-elevating-your-potential-2026-12-16-selva-rosa-maitland",
       "title": "General Business Networking | Elevating Your Potential - Orlando",
       "category": "business",
@@ -676,6 +653,18 @@
       "area": "Maitland",
       "price": "See link",
       "url": "https://www.eventbrite.com/e/general-business-networking-elevating-your-potential-orlando-tickets-2001006005829",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "multi-vertical-business-networking-2026-12-16-selva-rosa",
+      "title": "Multi-Vertical Business Networking | Elevating Your Potential",
+      "category": "business",
+      "start": "2026-12-16T18:00:00-05:00",
+      "end": "2026-12-16T20:00:00-05:00",
+      "venue": "Selva Rosa Cocina & Bar",
+      "area": "Maitland",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/multi-vertical-business-networking-elevating-your-potential-orlando-tickets-2001005149267",
       "source": "Eventbrite"
     },
     {
@@ -1395,18 +1384,6 @@
       "source": "Eventbrite"
     },
     {
-      "id": "lucy-spotts-2026-12-22-ole-red-orlando",
-      "title": "Lucy Spotts",
-      "category": "fun",
-      "start": "2026-12-22T18:00:00-05:00",
-      "end": "2026-12-22T21:00:00-05:00",
-      "venue": "Ole Red Orlando",
-      "area": "International Drive",
-      "price": "Free",
-      "url": "https://olered.com/orlando/events/booking_01m52ya0v1dq4wrsq3c19mfw2v/",
-      "source": "Ole Red Orlando"
-    },
-    {
       "id": "holiday-market-2026-12-22-kaleidoscope-thornton-park",
       "title": "Holiday Market",
       "category": "fun",
@@ -1419,15 +1396,16 @@
       "source": "Kaleidoscope Thornton Park"
     },
     {
-      "id": "long-for-rest-with-katana-torn-from-silence-breach-of-peace-and-playing-with-knives-2026-12-22-wills-pub",
-      "title": "Long For Rest with Katana, Torn From Silence, Breach of Peace, and Playing With Knives",
+      "id": "lucy-spotts-2026-12-22-ole-red-orlando",
+      "title": "Lucy Spotts",
       "category": "fun",
-      "start": "2026-12-22T19:00:00-05:00",
-      "venue": "Will's Pub",
-      "area": "Mills 50, Orlando",
-      "price": "$10/$15",
-      "url": "https://willspub.org/tm-attraction/long-for-rest/",
-      "source": "Will's Pub"
+      "start": "2026-12-22T18:00:00-05:00",
+      "end": "2026-12-22T21:00:00-05:00",
+      "venue": "Ole Red Orlando",
+      "area": "International Drive",
+      "price": "Free",
+      "url": "https://olered.com/orlando/events/booking_01m52ya0v1dq4wrsq3c19mfw2v/",
+      "source": "Ole Red Orlando"
     },
     {
       "id": "blue-man-group-2026-12-22-icon-park",
@@ -1441,6 +1419,17 @@
       "source": "Consequence Live"
     },
     {
+      "id": "long-for-rest-with-katana-torn-from-silence-breach-of-peace-and-playing-with-knives-2026-12-22-wills-pub",
+      "title": "Long For Rest with Katana, Torn From Silence, Breach of Peace, and Playing With Knives",
+      "category": "fun",
+      "start": "2026-12-22T19:00:00-05:00",
+      "venue": "Will's Pub",
+      "area": "Mills 50, Orlando",
+      "price": "$10/$15",
+      "url": "https://willspub.org/tm-attraction/long-for-rest/",
+      "source": "Will's Pub"
+    },
+    {
       "id": "christmas-with-soul-2026-12-22-wayne-densch-performing-arts-center",
       "title": "Christmas with Soul",
       "category": "fun",
@@ -1450,6 +1439,18 @@
       "price": "$85.10 - $152.95",
       "url": "https://eventguide.com/orlando/d/515618.htm",
       "source": "EventGuide Orlando"
+    },
+    {
+      "id": "jon-horton-dtolive-2026-12-23-duncan-park",
+      "title": "Jon Horton - DTOLive!",
+      "category": "fun",
+      "start": "2026-12-23T11:30:00-05:00",
+      "end": "2026-12-23T13:30:00-05:00",
+      "venue": "Duncan Park",
+      "area": "Downtown Orlando",
+      "price": "Free",
+      "url": "https://www.downtownorlando.com/Fun/Events/Jon-Horton-1223",
+      "source": "Downtown Orlando"
     },
     {
       "id": "orlando-tech-lunch-2026-12-23-topgolf-orlando",
@@ -1464,16 +1465,38 @@
       "source": "Eventbrite"
     },
     {
-      "id": "jon-horton-dtolive-2026-12-23-duncan-park",
-      "title": "Jon Horton - DTOLive!",
+      "id": "asian-lantern-festival-into-the-wild-santa-nights-2026-12-23-central-florida-zoo",
+      "title": "Asian Lantern Festival: Into the Wild - Santa Nights",
       "category": "fun",
-      "start": "2026-12-23T11:30:00-05:00",
-      "end": "2026-12-23T13:30:00-05:00",
-      "venue": "Duncan Park",
+      "start": "2026-12-23T18:00:00-05:00",
+      "end": "2026-12-23T22:00:00-05:00",
+      "venue": "Central Florida Zoo",
+      "area": "Sanford",
+      "price": "See link",
+      "url": "https://eventguide.com/orlando/days/2026/12/23.htm",
+      "source": "EventGuide"
+    },
+    {
+      "id": "candlelight-mozart-vs-beethoven-2026-12-23-orlando-museum-of-art",
+      "title": "Candlelight: Mozart vs. Beethoven",
+      "category": "fun",
+      "start": "2026-12-23T18:00:00-05:00",
+      "venue": "Orlando Museum of Art",
+      "area": "Loch Haven Park",
+      "price": "See link",
+      "url": "https://eventguide.com/orlando/days/2026/12/23.htm",
+      "source": "EventGuide"
+    },
+    {
+      "id": "orlando-magic-vs-charlotte-hornets-2026-12-23-kia-center",
+      "title": "Orlando Magic vs. Charlotte Hornets",
+      "category": "fun",
+      "start": "2026-12-23T19:00:00-05:00",
+      "venue": "Kia Center",
       "area": "Downtown Orlando",
-      "price": "Free",
-      "url": "https://www.downtownorlando.com/Fun/Events/Jon-Horton-1223",
-      "source": "Downtown Orlando"
+      "price": "See link",
+      "url": "https://www.kiacenter.com/events/detail/orlando-magic-vs-charlotte-hornets-122326",
+      "source": "Kia Center"
     },
     {
       "id": "tanner-johnson-quartet-2026-12-23-judsons-live",
@@ -1508,6 +1531,31 @@
       "price": "Free (donations welcome)",
       "url": "https://www.eventbrite.com/e/yoga-on-the-rooftop-wednesday-1223-tickets-2005636735466",
       "source": "Eventbrite"
+    },
+    {
+      "id": "orlando-entrepreneurs-networking-mixer-2026-12-24-189-s-orange-ave",
+      "title": "Orlando Entrepreneurs Networking Mixer",
+      "category": "business",
+      "start": "2026-12-24T18:00:00-05:00",
+      "end": "2026-12-24T20:00:00-05:00",
+      "venue": "189 S Orange Ave",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.meetup.com/meetup-group-udsnxyci/events/nvvbcvyjcqbgc/",
+      "image": "https://secure.meetupstatic.com/photos/event/9/8/4/6/600_532598982.jpeg",
+      "source": "Meetup"
+    },
+    {
+      "id": "prelude-music-to-midnight-mass-2026-12-24-cathedral-church-of-saint-luke",
+      "title": "Prelude Music to Midnight Mass",
+      "category": "fun",
+      "start": "2026-12-24T22:30:00-05:00",
+      "end": "2026-12-24T23:00:00-05:00",
+      "venue": "Cathedral Church of Saint Luke",
+      "area": "Downtown Orlando",
+      "price": "Free",
+      "url": "https://www.downtownorlando.com/Fun/Events/Prelude-Music-to-Midnight-Mass",
+      "source": "Downtown Orlando"
     }
   ]
 }
