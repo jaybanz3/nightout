@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T14:16:49-05:00",
+  "updated": "2026-12-09T20:15:46-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -38,18 +38,6 @@
       "source": "Orlando Ballet"
     },
     {
-      "id": "smart-connections-holiday-mixer-2026-12-09-avalon-park",
-      "title": "Smart Connections Holiday Mixer",
-      "category": "business",
-      "start": "2026-12-09T17:30:00-05:00",
-      "end": "2026-12-09T20:00:00-05:00",
-      "venue": "The Marketplace Building in Avalon Park",
-      "area": "Avalon Park",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/smart-connections-holiday-mixer-tickets-2002742256000",
-      "source": "Eventbrite"
-    },
-    {
       "id": "sim-cfl-annual-holiday-party-2026-12-09-dubsdread",
       "title": "SIM CFL 2026 Annual Holiday Party",
       "category": "business",
@@ -60,18 +48,6 @@
       "price": "$25",
       "url": "https://simcfl.org/event-6536591",
       "source": "SIM Central Florida"
-    },
-    {
-      "id": "skill-and-tell-orlando-innovators-using-ai-2026-12-09-the-conduit",
-      "title": "Skill & Tell: How Orlando's Innovators Are Using AI",
-      "category": "business",
-      "start": "2026-12-09T18:00:00-05:00",
-      "end": "2026-12-09T20:00:00-05:00",
-      "venue": "The Conduit",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.meetup.com/orlando-innovation-league/events/316680304/",
-      "source": "Meetup"
     },
     {
       "id": "outlander-in-concert-2026-12-09-walt-disney-theater-at-dr-phillips-center",
