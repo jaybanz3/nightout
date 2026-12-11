@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T14:13:38-05:00",
+  "updated": "2026-12-10T20:16:00-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -36,42 +36,6 @@
       "price": "See link",
       "url": "https://www.orlandoballet.org/performances-events/the-nutcracker/",
       "source": "Orlando Ballet"
-    },
-    {
-      "id": "southeast-rug-orlando-december-2026-2026-12-10-embassy-suites-by-hilton-orlando-downtown",
-      "title": "Southeast RUG - Orlando December 2026",
-      "category": "business",
-      "start": "2026-12-10T09:00:00-05:00",
-      "end": "2026-12-10T17:00:00-05:00",
-      "venue": "Embassy Suites by Hilton Orlando Downtown",
-      "area": "Downtown Orlando",
-      "price": "Free to Oracle customers",
-      "url": "https://www.eventbrite.com/e/southeast-rug-orlando-december-2026-tickets-1980093652417",
-      "source": "Eventbrite"
-    },
-    {
-      "id": "a-virada-de-chaves-empreender-com-proposito-2026-12-10-royal-business-center",
-      "title": "A Virada de Chaves - Empreender com Propósito",
-      "category": "business",
-      "start": "2026-12-10T10:00:00-05:00",
-      "end": "2026-12-10T15:00:00-05:00",
-      "venue": "Royal Business Center",
-      "area": "Orlando (32835)",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/a-virada-de-chaves-empreender-com-proposito-tickets-2003120244574",
-      "source": "Eventbrite"
-    },
-    {
-      "id": "volvamos-a-decir-si-vendor-networking-2026-12-10-santa-rosa-casselberry",
-      "title": "Volvamos a Decir Sí | Orlando Vendor Networking Gathering",
-      "category": "business",
-      "start": "2026-12-10T17:30:00-05:00",
-      "end": "2026-12-10T19:30:00-05:00",
-      "venue": "Santa Rosa Mexican Restaurant and Bar",
-      "area": "Casselberry",
-      "price": "Free",
-      "url": "https://www.eventbrite.com/e/volvamos-a-decir-si-orlando-vendor-networking-gathering-tickets-2005435141493",
-      "source": "Eventbrite"
     },
     {
       "id": "end-of-year-celebration-2026-alpfa-orlando-2026-12-10-the-wellborn",
@@ -121,43 +85,6 @@
       "url": "https://orlandochamberofcommerce.com/event-detail-page.php?id=01m7tk3jhx1gkxjxk1y73xpyfj",
       "image": "https://app.orlandochamberofcommerce.com/storage/events/01M7TK3JC44AVS0TXB293PN7MV.jpg",
       "source": "Orlando Chamber of Commerce"
-    },
-    {
-      "id": "orlando-entrepreneurs-networking-mixer-2026-12-10-rusteak-ocoee",
-      "title": "Orlando Entrepreneurs Networking Mixer",
-      "category": "business",
-      "start": "2026-12-10T18:00:00-05:00",
-      "end": "2026-12-10T20:00:00-05:00",
-      "venue": "Rusteak Ocoee",
-      "area": "Ocoee",
-      "price": "See link",
-      "url": "https://www.meetup.com/meetup-group-udsnxyci/events/nvvbcvyjcqbnb/",
-      "source": "Meetup"
-    },
-    {
-      "id": "the-business-circle-year-end-gathering-and-food-drive-2026-12-10-8529-southpark-cir-suite",
-      "title": "The Business Circle Year-End Gathering & Food Drive",
-      "category": "business",
-      "start": "2026-12-10T18:00:00-05:00",
-      "end": "2026-12-10T20:00:00-05:00",
-      "venue": "8529 Southpark Cir, Suite 430",
-      "area": "Southwest Orlando",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/the-business-circle-year-end-gathering-food-drive-tickets-2004437243754",
-      "source": "Eventbrite"
-    },
-    {
-      "id": "wealth-well-being-workshop-2026-12-10-grand-avenue-neighborhood-center",
-      "title": "Wealth & Well-Being Workshop",
-      "category": "business",
-      "start": "2026-12-10T18:00:00-05:00",
-      "end": "2026-12-10T19:30:00-05:00",
-      "venue": "Grand Avenue Neighborhood Center",
-      "area": "Orlando",
-      "price": "Free",
-      "url": "https://ma.to/event/wealth-well-being-workshop-2026-12-10-grand-avenue",
-      "image": "https://mato.s3.us-east-1.amazonaws.com/instagram/post-image/5a135539ced17f1f80bd439d058a492343c5c9371c08ab19f52441c8c1295460-original.webp",
-      "source": "MATO"
     },
     {
       "id": "odevs-ignite-the-holidays-2026-12-10-zymarium-meadery",
