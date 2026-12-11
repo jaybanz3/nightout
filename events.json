@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T08:25:00-05:00",
+  "updated": "2026-12-11T14:10:27-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -48,30 +48,6 @@
       "price": "See link",
       "url": "https://www.st.lukes.org/christmasconcert/",
       "source": "St. Luke's Orlando"
-    },
-    {
-      "id": "village-business-connector-2026-12-11-hearthstone-nona-lakes",
-      "title": "Village Business Connector",
-      "category": "business",
-      "start": "2026-12-11T10:00:00-05:00",
-      "end": "2026-12-11T12:00:00-05:00",
-      "venue": "HearthStone at Nona Lakes",
-      "area": "Lake Nona",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/village-business-connector-12112026-tickets-2005090103475",
-      "source": "Eventbrite"
-    },
-    {
-      "id": "the-commingle-2026-12-11-corona-cigar-company",
-      "title": "The Commingle",
-      "category": "business",
-      "start": "2026-12-11T12:00:00-05:00",
-      "end": "2026-12-11T14:00:00-05:00",
-      "venue": "Corona Cigar Company & Diamond Crown Lounge",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/the-commingle-tickets-2005039644551",
-      "source": "Eventbrite"
     },
     {
       "id": "cross-market-business-networking-online-all-professionals-welcome-2026-12-11-online",
@@ -1263,6 +1239,18 @@
       "source": "Ticket Tailor"
     },
     {
+      "id": "rotary-club-of-winter-garden-lunch-meeting-2026-12-22-30-w-garden-ave",
+      "title": "Rotary Club of Winter Garden Lunch / Meeting",
+      "category": "business",
+      "start": "2026-12-22T11:45:00-05:00",
+      "end": "2026-12-22T15:00:00-05:00",
+      "venue": "30 W Garden Ave",
+      "area": "Winter Garden",
+      "price": "See link",
+      "url": "https://events.yodel.today/sworlando-fl/event/Rotary-Club-of-Winter-Garden/Rotary-Club-of-Winter-Garden-Lunch---Meeting/6a9b342f9e234e02195375f2",
+      "source": "Yodel SW Orlando"
+    },
+    {
       "id": "best-orlando-networking-2026-12-22-location-shared-with-meetup-members",
       "title": "Best Orlando Networking",
       "category": "business",
@@ -1365,6 +1353,18 @@
       "price": "$85.10 - $152.95",
       "url": "https://eventguide.com/orlando/d/515618.htm",
       "source": "EventGuide Orlando"
+    },
+    {
+      "id": "lip-gloss-id-s-2026-12-22-cosmo-downtown",
+      "title": "Lip Gloss & ID's",
+      "category": "fun",
+      "start": "2026-12-22T22:00:00-05:00",
+      "end": "2026-12-23T02:00:00-05:00",
+      "venue": "Cosmo Downtown",
+      "area": "Downtown Orlando",
+      "price": "Free for ladies with RSVP until 12 AM",
+      "url": "https://www.eventbrite.com/e/lip-gloss-ids-tickets-2006109679053",
+      "source": "Eventbrite"
     },
     {
       "id": "jon-horton-dtolive-2026-12-23-duncan-park",
@@ -1541,6 +1541,19 @@
       "price": "See link",
       "url": "https://www.eventbrite.com/e/drunk-on-xmas-at-cosmo-downtown-tickets-2005484884275",
       "source": "Eventbrite"
+    },
+    {
+      "id": "harmony-saturday-at-anthem-orlando-2026-12-26-anthem-orlando",
+      "title": "Harmony Saturday at Anthem Orlando",
+      "category": "fun",
+      "start": "2026-12-26T22:00:00-05:00",
+      "end": "2026-12-27T02:30:00-05:00",
+      "venue": "Anthem Orlando",
+      "area": "Downtown Orlando",
+      "price": "Free ticket while they last, then $5-$10",
+      "url": "https://anthemorlando.com/event/harmony-saturday-anthem-orlando-12-26-2026/",
+      "image": "https://cdn.anthemorlando.com/wp-content/uploads/2026/12/harmony-saturday-erik-armiliato-juka-anthem-orlando-12-26-2026-scaled.jpg",
+      "source": "Anthem Orlando"
     }
   ]
 }
