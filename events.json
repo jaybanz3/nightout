@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T14:10:27-05:00",
+  "updated": "2026-12-11T20:15:00-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -48,17 +48,6 @@
       "price": "See link",
       "url": "https://www.st.lukes.org/christmasconcert/",
       "source": "St. Luke's Orlando"
-    },
-    {
-      "id": "cross-market-business-networking-online-all-professionals-welcome-2026-12-11-online",
-      "title": "Cross-Market Business Networking [ONLINE] | All Professionals Welcome",
-      "category": "business",
-      "start": "2026-12-11T14:30:00-05:00",
-      "venue": "Online",
-      "area": "Online (Orlando Business Networking group)",
-      "price": "See link",
-      "url": "https://www.meetup.com/orlando-business-networking/events/tmwswtyjcqbpb/",
-      "source": "Meetup"
     },
     {
       "id": "merry-market-2026-12-11-lake-eola-park",
@@ -358,6 +347,18 @@
       "source": "Orlando Weekly"
     },
     {
+      "id": "online-ai-bootcamp-2026-12-13-online-orange-county-library-system",
+      "title": "Online: AI Bootcamp",
+      "category": "business",
+      "start": "2026-12-13T13:00:00-05:00",
+      "end": "2026-12-13T15:00:00-05:00",
+      "venue": "Online (Orange County Library System)",
+      "area": "Online",
+      "price": "See link",
+      "url": "https://attend.ocls.org/event/17973319",
+      "source": "Orlando AI Events / OCLS"
+    },
+    {
       "id": "safia-and-the-speak-ez-dtolive-2026-12-13-lake-eola-amphitheater",
       "title": "Safia and the Speak EZ - DTOLive!",
       "category": "fun",
@@ -405,6 +406,18 @@
       "source": "City of Orlando"
     },
     {
+      "id": "canva-projects-ai-tools-2026-12-14-orlando-public-library",
+      "title": "Canva Projects - AI Tools",
+      "category": "business",
+      "start": "2026-12-14T10:30:00-05:00",
+      "end": "2026-12-14T11:30:00-05:00",
+      "venue": "Orlando Public Library",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://attend.ocls.org/event/17988259",
+      "source": "Orlando AI Events / OCLS"
+    },
+    {
       "id": "winter-park-professional-women-luncheon-2026-12-14-winter-park-chamber-of-commerce",
       "title": "Winter Park Professional Women Luncheon",
       "category": "business",
@@ -415,6 +428,18 @@
       "price": "$35 members, $50 nonmembers",
       "url": "https://business.winterpark.org/events/details/winter-park-professional-women-5055194",
       "source": "Winter Park Chamber of Commerce"
+    },
+    {
+      "id": "using-media-and-ai-literacy-tools-2026-12-14-alafaya-branch-library",
+      "title": "Using Media & AI Literacy Tools",
+      "category": "business",
+      "start": "2026-12-14T11:45:00-05:00",
+      "end": "2026-12-14T12:45:00-05:00",
+      "venue": "Alafaya Branch Library",
+      "area": "East Orlando (Alafaya)",
+      "price": "No materials fee; $10 out-of-district fee",
+      "url": "https://attend.ocls.org/event/17553971",
+      "source": "Orlando AI Events / OCLS"
     },
     {
       "id": "orlando-magic-vs-philadelphia-76ers-2026-12-14-kia-center",
@@ -604,6 +629,18 @@
       "url": "https://business.seminolebusiness.org/events/details/joint-chamber-speed-networking-social-with-seminole-county-chamber-and-the-hispanic-chamber-of-metro-orlando-44720",
       "image": "https://chambermaster.blob.core.windows.net/images/events/2138/44720/EventSNPImage_SpeedNetworkingSocialInvite12-17(Seminole).png",
       "source": "Seminole County Chamber"
+    },
+    {
+      "id": "canva-projects-ai-tools-2026-12-17-south-creek-branch-library",
+      "title": "Canva Projects - AI Tools",
+      "category": "business",
+      "start": "2026-12-17T11:45:00-05:00",
+      "end": "2026-12-17T12:45:00-05:00",
+      "venue": "South Creek Branch Library",
+      "area": "South Orlando",
+      "price": "See link",
+      "url": "https://attend.ocls.org/event/17829478",
+      "source": "Orlando AI Events / OCLS"
     },
     {
       "id": "merry-market-2026-12-17-lake-eola-park",
@@ -1227,6 +1264,18 @@
       "source": "Meetup"
     },
     {
+      "id": "using-media-and-ai-literacy-tools-2026-12-22-south-trail-branch-library",
+      "title": "Using Media & AI Literacy Tools",
+      "category": "business",
+      "start": "2026-12-22T10:15:00-05:00",
+      "end": "2026-12-22T11:15:00-05:00",
+      "venue": "South Trail Branch Library",
+      "area": "South Orlando",
+      "price": "No materials fee; $10 out-of-district fee",
+      "url": "https://attend.ocls.org/event/17629282",
+      "source": "Orlando AI Events / OCLS"
+    },
+    {
       "id": "hospitality-holiday-lunch-2026-12-22-olive-garden-international-dr",
       "title": "Hospitality Holiday Lunch",
       "category": "business",
@@ -1541,6 +1590,28 @@
       "price": "See link",
       "url": "https://www.eventbrite.com/e/drunk-on-xmas-at-cosmo-downtown-tickets-2005484884275",
       "source": "Eventbrite"
+    },
+    {
+      "id": "eden-s-blessing-with-no-rum-and-gatorbaby-2026-12-26-will-s-pub",
+      "title": "Eden's Blessing with No Rum and GatorBaby",
+      "category": "fun",
+      "start": "2026-12-26T20:00:00-05:00",
+      "venue": "Will's Pub",
+      "area": "Mills 50",
+      "price": "See link",
+      "url": "https://www.concertlands.com/events-aff/eden-s-blessing-with-no-rum-orlando-2026-12-26-4fb33afa13e34263865fc837c9b40e12",
+      "source": "ConcertLands"
+    },
+    {
+      "id": "ron-taylor-2026-12-26-funny-bone-comedy-club",
+      "title": "Ron Taylor",
+      "category": "fun",
+      "start": "2026-12-26T20:15:00-05:00",
+      "venue": "Funny Bone Comedy Club",
+      "area": "Orlando (I-Drive area)",
+      "price": "See link",
+      "url": "https://concerts.consequence.net/events/ron-taylor-at-funny-bone-comedy-club-orlando-on-2026-12-26-20-15",
+      "source": "Consequence Live"
     },
     {
       "id": "harmony-saturday-at-anthem-orlando-2026-12-26-anthem-orlando",
