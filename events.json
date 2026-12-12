@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T08:30:00-05:00",
+  "updated": "2026-12-12T14:07:46-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -50,29 +50,6 @@
       "source": "St. Luke's Orlando"
     },
     {
-      "id": "orlando-jingle-bell-run-2026-12-12-baldwin-park",
-      "title": "Orlando Jingle Bell Run",
-      "category": "fun",
-      "start": "2026-12-12T08:00:00-05:00",
-      "venue": "Baldwin Park",
-      "area": "Baldwin Park",
-      "price": "See link",
-      "url": "https://www.orlandoweekly.com/arts/things-to-do/orlando-holiday-events-guide-2026/",
-      "source": "Orlando Weekly"
-    },
-    {
-      "id": "lattes-and-latinas-vision-boards-2026-12-12-1000-legion-place",
-      "title": "Lattes & Latinas | Vision Boards",
-      "category": "business",
-      "start": "2026-12-12T09:00:00-05:00",
-      "end": "2026-12-12T11:00:00-05:00",
-      "venue": "1000 Legion Place",
-      "area": "Downtown Orlando",
-      "price": "$20",
-      "url": "https://www.meetup.com/lattes-latinas/events/317555292/",
-      "source": "Meetup"
-    },
-    {
       "id": "marketing-and-sales-masterclass-2026-12-12-ucf-bip",
       "title": "Marketing and Sales Masterclass",
       "category": "business",
@@ -119,19 +96,6 @@
       "source": "Kia Center"
     },
     {
-      "id": "men-of-equity-rooftop-meet-and-build-2026-12-12-aspire-rooftop-clubhouse",
-      "title": "Men of Equity: Brotherhood, Business, Wealth - Rooftop Meet & Build",
-      "category": "business",
-      "start": "2026-12-12T12:00:00-05:00",
-      "end": "2026-12-12T14:00:00-05:00",
-      "venue": "Aspire Rooftop Clubhouse",
-      "area": "Downtown Orlando",
-      "price": "Free",
-      "url": "https://www.meetup.com/menofequity/events/bzlvztyjcqbqb/",
-      "image": "https://secure.meetupstatic.com/photos/event/1/0/f/4/600_535444340.jpeg",
-      "source": "Meetup"
-    },
-    {
       "id": "impulsa-2027-mentalidad-marca-y-acci-n-empresarios-y-emprendedores-2026-12-12-6775-chopra-ter",
       "title": "IMPULSA 2027 | Mentalidad, Marca y Acción – Empresarios y Emprendedores",
       "category": "business",
@@ -153,6 +117,18 @@
       "area": "Orlando (I-Drive area)",
       "price": "See link",
       "url": "https://www.eventbrite.com/e/conecta-manifiesta-2027-vision-board-women-networking-tickets-2005790123253",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "luti-connect-orlando-2026-12-12-citrus-club",
+      "title": "Luti Connect Orlando",
+      "category": "business",
+      "start": "2026-12-12T14:00:00-05:00",
+      "end": "2026-12-12T18:00:00-05:00",
+      "venue": "Citrus Club",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/luti-connect-orlando-tickets-2003588723808",
       "source": "Eventbrite"
     },
     {
@@ -213,6 +189,17 @@
       "source": "Orlando Show Guide"
     },
     {
+      "id": "violectric-holiday-show-2026-12-12-lake-eola",
+      "title": "14th Annual Violectric Holiday Show",
+      "category": "fun",
+      "start": "2026-12-12T19:00:00-05:00",
+      "venue": "Lake Eola Park",
+      "area": "Downtown Orlando",
+      "price": "Free",
+      "url": "https://www.downtownorlando.com/Fun/Events/Violectric-Holiday-Show-2026",
+      "source": "Downtown Orlando"
+    },
+    {
       "id": "holiday-movie-elf-2026-12-12-lake-eola",
       "title": "Holiday Movies at Lake Eola Park: Elf",
       "category": "fun",
@@ -233,17 +220,6 @@
       "price": "See link",
       "url": "https://orlandoshowguide.com/calendar/2026-12/",
       "source": "Orlando Show Guide"
-    },
-    {
-      "id": "violectric-holiday-show-2026-12-12-lake-eola",
-      "title": "14th Annual Violectric Holiday Show",
-      "category": "fun",
-      "start": "2026-12-12T19:00:00-05:00",
-      "venue": "Lake Eola Park",
-      "area": "Downtown Orlando",
-      "price": "Free",
-      "url": "https://www.downtownorlando.com/Fun/Events/Violectric-Holiday-Show-2026",
-      "source": "Downtown Orlando"
     },
     {
       "id": "approximately-12-pubs-of-christmas-2026-12-12-mills-50",
@@ -626,6 +602,19 @@
       "source": "City of Orlando"
     },
     {
+      "id": "ococ-christmas-party-2026-12-16-eola-view",
+      "title": "2nd Annual Orlando Chamber of Commerce Christmas Party",
+      "category": "business",
+      "start": "2026-12-16T18:00:00-05:00",
+      "end": "2026-12-16T21:00:00-05:00",
+      "venue": "Eola View",
+      "area": "Downtown Orlando",
+      "price": "$50 members, $75 non-members",
+      "url": "https://www.orlandochamberofcommerce.com/event-detail-page.php?id=6902951",
+      "image": "https://app.orlandochamberofcommerce.com/storage/events/01M8M33XMPJ0WX0QEF76BANZ4M.jpg",
+      "source": "Orlando Chamber of Commerce"
+    },
+    {
       "id": "general-business-networking-elevating-your-potential-2026-12-16-selva-rosa-maitland",
       "title": "General Business Networking | Elevating Your Potential - Orlando",
       "category": "business",
@@ -648,19 +637,6 @@
       "price": "See link",
       "url": "https://www.eventbrite.com/e/multi-vertical-business-networking-elevating-your-potential-orlando-tickets-2001005149267",
       "source": "Eventbrite"
-    },
-    {
-      "id": "ococ-christmas-party-2026-12-16-eola-view",
-      "title": "2nd Annual Orlando Chamber of Commerce Christmas Party",
-      "category": "business",
-      "start": "2026-12-16T18:00:00-05:00",
-      "end": "2026-12-16T21:00:00-05:00",
-      "venue": "Eola View",
-      "area": "Downtown Orlando",
-      "price": "$50 members, $75 non-members",
-      "url": "https://www.orlandochamberofcommerce.com/event-detail-page.php?id=6902951",
-      "image": "https://app.orlandochamberofcommerce.com/storage/events/01M8M33XMPJ0WX0QEF76BANZ4M.jpg",
-      "source": "Orlando Chamber of Commerce"
     },
     {
       "id": "orlando-magic-vs-cleveland-cavaliers-2026-12-16-kia-center",
@@ -1767,6 +1743,17 @@
       "price": "See link",
       "url": "https://kpoptracker.net/us/events/orlando/midnight-on-horizon/",
       "source": "Kpop Tracker"
+    },
+    {
+      "id": "the-kings-of-latin-jazz-tito-puente-jr-nestor-torres-2026-12-26-judsons-live",
+      "title": "The Kings of Latin Jazz: Tito Puente, Jr. & Nestor Torres - Together!",
+      "category": "fun",
+      "start": "2026-12-26T18:30:00-05:00",
+      "venue": "Judson's Live at Dr. Phillips Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://bungalower.com/events/the-kings-of-latin-jazz-tito-puente-jr-and-nestor-0acf5ef2/",
+      "source": "Bungalower"
     },
     {
       "id": "orlando-magic-vs-toronto-raptors-2026-12-26-kia-center",
