@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T08:16:01-05:00",
+  "updated": "2026-12-13T14:09:27-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -50,29 +50,6 @@
       "source": "EventGuide"
     },
     {
-      "id": "queens-in-celebration-womens-christmas-brunch-2026-12-13-stk",
-      "title": "Queens in Celebration: A Women's Christmas Brunch",
-      "category": "fun",
-      "start": "2026-12-13T11:00:00-05:00",
-      "end": "2026-12-13T13:00:00-05:00",
-      "venue": "STK Orlando",
-      "area": "Disney Springs",
-      "price": "See link",
-      "url": "https://www.meetup.com/brunch-networking-florida/events/317395381/",
-      "source": "Meetup"
-    },
-    {
-      "id": "sanford-food-truck-fiesta-jingle-jam-edition-2026-12-13-west-end-trading-co",
-      "title": "Sanford Food Truck Fiesta: Jingle Jam Edition",
-      "category": "fun",
-      "start": "2026-12-13T11:00:00-05:00",
-      "venue": "West End Trading Co.",
-      "area": "Sanford",
-      "price": "See link",
-      "url": "https://www.orlandoweekly.com/arts/things-to-do/orlando-holiday-events-guide-2026/",
-      "source": "Orlando Weekly"
-    },
-    {
       "id": "online-ai-bootcamp-2026-12-13-online-orange-county-library-system",
       "title": "Online: AI Bootcamp",
       "category": "business",
@@ -95,17 +72,6 @@
       "price": "See link",
       "url": "https://eventguide.com/orlando/days/2026/12/13.htm",
       "source": "EventGuide"
-    },
-    {
-      "id": "dolly-parton-hard-candy-christmas-tribute-drag-brunch-2026-12-13-funny-bone-comedy-club",
-      "title": "Dolly Parton Hard Candy Christmas Tribute Drag Brunch",
-      "category": "fun",
-      "start": "2026-12-13T14:00:00-05:00",
-      "venue": "Funny Bone Comedy Club",
-      "area": "Orlando (I-Drive area)",
-      "price": "See link",
-      "url": "https://orlandoshowguide.com/calendar/2026-12/",
-      "source": "Orlando Show Guide"
     },
     {
       "id": "john-violinist-live-2026-12-13-dr-phillips-center-for-the-performing-arts",
@@ -362,6 +328,19 @@
       "price": "See link",
       "url": "https://orlandoshowguide.com/calendar/2026-12/",
       "source": "Orlando Show Guide"
+    },
+    {
+      "id": "connections-winter-park-chamber-lunch-networking-2026-12-16-mecatos-bakery-and-caf",
+      "title": "Connections (Winter Park Chamber Lunch Networking)",
+      "category": "business",
+      "start": "2026-12-16T11:30:00-05:00",
+      "end": "2026-12-16T13:00:00-05:00",
+      "venue": "Mecatos Bakery & Café",
+      "area": "Winter Park",
+      "price": "Members: $40",
+      "url": "https://business.winterpark.org/events/details/connections-12-19-2026-5048833",
+      "image": "https://chambermaster.blob.core.windows.net/images/events/3221/5048758/EventSNPImage_Connections%20Logo.png",
+      "source": "Winter Park Chamber of Commerce"
     },
     {
       "id": "kaleidoscope-polar-express-2026-12-16-luminary-green",
@@ -749,6 +728,30 @@
       "price": "$25 adults, $18 ages 3-12",
       "url": "https://www.orlando.gov/Events/Orlando-Renaissance-Festival-2026",
       "source": "City of Orlando"
+    },
+    {
+      "id": "holiday-market-2026-12-19-gatsbys-house-of-wellness",
+      "title": "Holiday Market",
+      "category": "fun",
+      "start": "2026-12-19T10:00:00-05:00",
+      "end": "2026-12-19T14:00:00-05:00",
+      "venue": "Gatsbys House of Wellness",
+      "area": "Orlando (32837)",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/holiday-market-tickets-2006014699968",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "kingdom-creations-christmas-festival-market-2026-12-19-nona-adventure-park",
+      "title": "Kingdom Creations Christmas Festival Market",
+      "category": "fun",
+      "start": "2026-12-19T11:00:00-05:00",
+      "end": "2026-12-19T17:00:00-05:00",
+      "venue": "Nona Adventure Park",
+      "area": "Lake Nona",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/kingdom-creations-december-19-christmas-festival-market-tickets-2004525089503",
+      "source": "Eventbrite"
     },
     {
       "id": "christmas-with-c-s-lewis-2026-12-19-alexis-and-jim-pugh-theater-at-dr-phillips-center",
@@ -1562,6 +1565,18 @@
       "source": "Consequence Live"
     },
     {
+      "id": "santa-last-stop-with-cesar-hernandz-and-erik-armiliato-2026-12-26-anthem-orlando",
+      "title": "Santa Last Stop with Cesar Hernandz and Erik Armiliato",
+      "category": "fun",
+      "start": "2026-12-26T21:00:00-05:00",
+      "end": "2026-12-27T02:30:00-05:00",
+      "venue": "Anthem Orlando",
+      "area": "Downtown Orlando",
+      "price": "$10 cover (free and $5 online tickets while they last)",
+      "url": "https://anthemorlando.com/series/harmony-saturdays-orlando/",
+      "source": "Anthem Orlando"
+    },
+    {
       "id": "harmony-saturday-at-anthem-orlando-2026-12-26-anthem-orlando",
       "title": "Harmony Saturday at Anthem Orlando",
       "category": "fun",
@@ -1584,6 +1599,17 @@
       "area": "Downtown Orlando",
       "price": "See link",
       "url": "https://www.eventbrite.com/e/how-cosmo-stole-christmas-tickets-2005732493882",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "habibi-x-mas-orlando-arabic-x-latin-party-18-2026-12-26-debonair-supper-club",
+      "title": "HABIBI X-MAS Orlando: Arabic x Latin Party (18+)",
+      "category": "fun",
+      "start": "2026-12-26T22:30:00-05:00",
+      "venue": "Debonair Supper Club",
+      "area": "Orlando",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/habibi-x-mas-orlando-sat-dec-26-hottest-arabic-x-latin-party-18-tickets-2005999871616",
       "source": "Eventbrite"
     },
     {
