@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T14:07:46-05:00",
+  "updated": "2026-12-12T20:15:00-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -36,123 +36,6 @@
       "price": "See link",
       "url": "https://www.orlandoballet.org/performances-events/the-nutcracker/",
       "source": "Orlando Ballet"
-    },
-    {
-      "id": "sounds-of-the-season-2026-12-10-st-luke-s-sanctuary",
-      "title": "Sounds of the Season",
-      "category": "fun",
-      "start": "2026-12-10T19:00:00-05:00",
-      "end": "2026-12-13T14:30:00-05:00",
-      "venue": "St. Luke's Sanctuary",
-      "area": "Dr. Phillips",
-      "price": "See link",
-      "url": "https://www.st.lukes.org/christmasconcert/",
-      "source": "St. Luke's Orlando"
-    },
-    {
-      "id": "marketing-and-sales-masterclass-2026-12-12-ucf-bip",
-      "title": "Marketing and Sales Masterclass",
-      "category": "business",
-      "start": "2026-12-12T10:00:00-05:00",
-      "end": "2026-12-12T17:00:00-05:00",
-      "venue": "UCF Business Incubation Program - Research Park",
-      "area": "Research Park",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/marketing-and-sales-masterclass-tickets-2003940180023",
-      "source": "Eventbrite"
-    },
-    {
-      "id": "orlando-renaissance-festival-2026-2026-12-12-southport-community-park",
-      "title": "Orlando Renaissance Festival 2026",
-      "category": "fun",
-      "start": "2026-12-12T10:00:00-05:00",
-      "end": "2026-12-12T17:30:00-05:00",
-      "venue": "Southport Community Park",
-      "area": "Southeast Orlando",
-      "price": "$25 adults, $18 ages 3-12",
-      "url": "https://www.orlando.gov/Events/Orlando-Renaissance-Festival-2026",
-      "source": "City of Orlando"
-    },
-    {
-      "id": "berlin-techno-night-festival-2026-12-12-orlando-amphitheater",
-      "title": "Berlin Techno Night Festival",
-      "category": "fun",
-      "start": "2026-12-12T12:00:00-05:00",
-      "venue": "Orlando Amphitheater",
-      "area": "West Orlando",
-      "price": "See link",
-      "url": "https://www.visitorlando.com/event/berlin-techno-night/34641/",
-      "source": "Visit Orlando"
-    },
-    {
-      "id": "hall-of-fame-orlando-2026-12-12-kia-center",
-      "title": "Hall of Fame Orlando: UF vs GT and FAU vs VCU",
-      "category": "fun",
-      "start": "2026-12-12T12:00:00-05:00",
-      "venue": "Kia Center",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.kiacenter.com/events/detail/hall-of-fame-game-2026",
-      "source": "Kia Center"
-    },
-    {
-      "id": "impulsa-2027-mentalidad-marca-y-acci-n-empresarios-y-emprendedores-2026-12-12-6775-chopra-ter",
-      "title": "IMPULSA 2027 | Mentalidad, Marca y Acción – Empresarios y Emprendedores",
-      "category": "business",
-      "start": "2026-12-12T13:00:00-05:00",
-      "end": "2026-12-12T18:00:00-05:00",
-      "venue": "6775 Chopra Ter",
-      "area": "Orlando",
-      "price": "Free",
-      "url": "https://www.eventbrite.com/e/impulsa-2027-mentalidad-marca-y-accion-empresarios-y-emprendedores-tickets-2005485100923",
-      "source": "Eventbrite"
-    },
-    {
-      "id": "conecta-and-manifiesta-2027-vision-board-and-women-networking-2026-12-12-5211-international-dr",
-      "title": "Conecta & Manifiesta 2027 | Vision Board & Women Networking",
-      "category": "business",
-      "start": "2026-12-12T14:00:00-05:00",
-      "end": "2026-12-12T20:00:00-05:00",
-      "venue": "5211 International Dr",
-      "area": "Orlando (I-Drive area)",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/conecta-manifiesta-2027-vision-board-women-networking-tickets-2005790123253",
-      "source": "Eventbrite"
-    },
-    {
-      "id": "luti-connect-orlando-2026-12-12-citrus-club",
-      "title": "Luti Connect Orlando",
-      "category": "business",
-      "start": "2026-12-12T14:00:00-05:00",
-      "end": "2026-12-12T18:00:00-05:00",
-      "venue": "Citrus Club",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/luti-connect-orlando-tickets-2003588723808",
-      "source": "Eventbrite"
-    },
-    {
-      "id": "jimmy-dore-2026-12-12-funny-bone-comedy-club",
-      "title": "Jimmy Dore",
-      "category": "fun",
-      "start": "2026-12-12T15:00:00-05:00",
-      "venue": "Funny Bone Comedy Club",
-      "area": "Orlando (I-Drive area)",
-      "price": "See link",
-      "url": "https://orlandoshowguide.com/calendar/2026-12/",
-      "source": "Orlando Show Guide"
-    },
-    {
-      "id": "thornton-park-district-santacon-2026-12-12",
-      "title": "Thornton Park District SantaCon",
-      "category": "fun",
-      "start": "2026-12-12T16:00:00-05:00",
-      "end": "2026-12-12T20:00:00-05:00",
-      "venue": "Thornton Park District",
-      "area": "Thornton Park",
-      "price": "Free",
-      "url": "https://www.orlando.gov/Events/Thornton-Park-District-SantaCon",
-      "source": "City of Orlando"
     },
     {
       "id": "lukers-2026-christmas-party-2026-12-12-1508-e-concord-st",
@@ -1812,6 +1695,19 @@
       "price": "See link",
       "url": "https://www.eventbrite.com/e/how-cosmo-stole-christmas-tickets-2005732493882",
       "source": "Eventbrite"
+    },
+    {
+      "id": "group-sing-a-long-live-sunday-funday-2026-12-27-anthem-orlando",
+      "title": "Group Sing-A-Long LIVE: Sunday Funday at Anthem Orlando",
+      "category": "fun",
+      "start": "2026-12-27T15:00:00-05:00",
+      "end": "2026-12-27T19:00:00-05:00",
+      "venue": "Anthem Orlando",
+      "area": "Downtown Orlando",
+      "price": "Free (21+)",
+      "url": "https://bungalower.com/events/group-sing-a-long-live-sunday-funday-at-anthem-orl-81dc1302/",
+      "image": "https://anthemorlando.com/wp-content/uploads/2026/09/group-sing-a-long-live-sunday-funday-anthem-orlando-12-27-2026.jpeg",
+      "source": "Bungalower"
     }
   ]
 }
