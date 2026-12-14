@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T14:09:27-05:00",
+  "updated": "2026-12-13T20:12:40-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -38,75 +38,6 @@
       "source": "Orlando Ballet"
     },
     {
-      "id": "downtown-orlando-farmer-s-market-2026-12-13-lake-eola-park",
-      "title": "Downtown Orlando Farmer's Market",
-      "category": "fun",
-      "start": "2026-12-13T10:00:00-05:00",
-      "end": "2026-12-13T15:00:00-05:00",
-      "venue": "Lake Eola Park",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://eventguide.com/orlando/days/2026/12/13.htm",
-      "source": "EventGuide"
-    },
-    {
-      "id": "online-ai-bootcamp-2026-12-13-online-orange-county-library-system",
-      "title": "Online: AI Bootcamp",
-      "category": "business",
-      "start": "2026-12-13T13:00:00-05:00",
-      "end": "2026-12-13T15:00:00-05:00",
-      "venue": "Online (Orange County Library System)",
-      "area": "Online",
-      "price": "See link",
-      "url": "https://attend.ocls.org/event/17973319",
-      "source": "Orlando AI Events / OCLS"
-    },
-    {
-      "id": "the-grinch-cindy-lou-who-whoville-elves-visit-2026-12-13-wekiva-island",
-      "title": "The Grinch, Cindy Lou Who & Whoville Elves Visit",
-      "category": "fun",
-      "start": "2026-12-13T13:00:00-05:00",
-      "end": "2026-12-13T17:00:00-05:00",
-      "venue": "Wekiva Island",
-      "area": "Longwood",
-      "price": "See link",
-      "url": "https://eventguide.com/orlando/days/2026/12/13.htm",
-      "source": "EventGuide"
-    },
-    {
-      "id": "john-violinist-live-2026-12-13-dr-phillips-center-for-the-performing-arts",
-      "title": "John Violinist Live!",
-      "category": "fun",
-      "start": "2026-12-13T15:00:00-05:00",
-      "venue": "Dr. Phillips Center for the Performing Arts",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://eventguide.com/orlando/days/2026/12/13.htm",
-      "source": "EventGuide"
-    },
-    {
-      "id": "osceola-magic-vs-oklahoma-city-blue-2026-12-13-silver-spurs-arena",
-      "title": "Osceola Magic vs. Oklahoma City Blue",
-      "category": "fun",
-      "start": "2026-12-13T15:00:00-05:00",
-      "venue": "Silver Spurs Arena",
-      "area": "Kissimmee",
-      "price": "See link",
-      "url": "https://orlandoshowguide.com/calendar/2026-12/",
-      "source": "Orlando Show Guide"
-    },
-    {
-      "id": "sanford-jazz-ensemble-2026-12-13-wayne-densch-performing-arts-center",
-      "title": "Sanford Jazz Ensemble",
-      "category": "fun",
-      "start": "2026-12-13T15:00:00-05:00",
-      "venue": "Wayne Densch Performing Arts Center",
-      "area": "Sanford",
-      "price": "See link",
-      "url": "https://eventguide.com/orlando/days/2026/12/13.htm",
-      "source": "EventGuide"
-    },
-    {
       "id": "asian-lantern-festival-into-the-wild-festival-nights-2026-12-13-central-florida-zoo",
       "title": "Asian Lantern Festival: Into the Wild - Festival Nights",
       "category": "fun",
@@ -129,18 +60,6 @@
       "price": "Free (21+)",
       "url": "https://www.eventbrite.com/e/countdown-to-doomsday-a-superhero-fan-night-tickets-2006088301111",
       "source": "Eventbrite"
-    },
-    {
-      "id": "safia-and-the-speak-ez-dtolive-2026-12-13-lake-eola-amphitheater",
-      "title": "Safia and the Speak EZ - DTOLive!",
-      "category": "fun",
-      "start": "2026-12-13T18:00:00-05:00",
-      "end": "2026-12-13T19:30:00-05:00",
-      "venue": "Lake Eola Amphitheater",
-      "area": "Downtown Orlando",
-      "price": "Free",
-      "url": "https://www.orlando.gov/Events/Safia-and-the-Speak-EZ-DTOLive-Holiday",
-      "source": "City of Orlando"
     },
     {
       "id": "american-football-2026-12-13-the-plaza-live",
@@ -484,6 +403,18 @@
       "url": "https://luma.com/kkij5b1u",
       "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/ta/526e1fd7-3e19-4999-999c-2d5d6b87b872.png",
       "source": "Luma"
+    },
+    {
+      "id": "self-employed-remote-worker-holiday-mixer-2026-12-17-stagger-inn",
+      "title": "Self-Employed & Remote Worker Holiday Mixer",
+      "category": "business",
+      "start": "2026-12-17T18:30:00-05:00",
+      "end": "2026-12-17T21:00:00-05:00",
+      "venue": "Stagger Inn",
+      "area": "Downtown Orlando",
+      "price": "$20",
+      "url": "https://www.eventbrite.com/e/self-employed-remote-worker-holiday-mixer-tickets-2006406972265",
+      "source": "Eventbrite"
     },
     {
       "id": "matisyahu-festival-of-lights-2026-12-17-house-of-blues",
