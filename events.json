@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T08:10:51-05:00",
+  "updated": "2026-12-14T14:20:00-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -36,54 +36,6 @@
       "price": "See link",
       "url": "https://www.orlandoballet.org/performances-events/the-nutcracker/",
       "source": "Orlando Ballet"
-    },
-    {
-      "id": "small-business-enterprise-certification-workshop-2026-12-14-national-entrepreneur-center",
-      "title": "Small Business Enterprise Certification Workshop",
-      "category": "business",
-      "start": "2026-12-14T10:00:00-05:00",
-      "end": "2026-12-14T12:00:00-05:00",
-      "venue": "National Entrepreneur Center",
-      "area": "Orlando (Parramore)",
-      "price": "Free",
-      "url": "https://www.orlando.gov/Events/Small-Business-Enterprise-Certification-Workshop",
-      "source": "City of Orlando"
-    },
-    {
-      "id": "canva-projects-ai-tools-2026-12-14-orlando-public-library",
-      "title": "Canva Projects - AI Tools",
-      "category": "business",
-      "start": "2026-12-14T10:30:00-05:00",
-      "end": "2026-12-14T11:30:00-05:00",
-      "venue": "Orlando Public Library",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://attend.ocls.org/event/17988259",
-      "source": "Orlando AI Events / OCLS"
-    },
-    {
-      "id": "winter-park-professional-women-luncheon-2026-12-14-winter-park-chamber-of-commerce",
-      "title": "Winter Park Professional Women Luncheon",
-      "category": "business",
-      "start": "2026-12-14T11:30:00-05:00",
-      "end": "2026-12-14T13:00:00-05:00",
-      "venue": "Winter Park Chamber of Commerce",
-      "area": "Winter Park",
-      "price": "$35 members, $50 nonmembers",
-      "url": "https://business.winterpark.org/events/details/winter-park-professional-women-5055194",
-      "source": "Winter Park Chamber of Commerce"
-    },
-    {
-      "id": "using-media-and-ai-literacy-tools-2026-12-14-alafaya-branch-library",
-      "title": "Using Media & AI Literacy Tools",
-      "category": "business",
-      "start": "2026-12-14T11:45:00-05:00",
-      "end": "2026-12-14T12:45:00-05:00",
-      "venue": "Alafaya Branch Library",
-      "area": "East Orlando (Alafaya)",
-      "price": "No materials fee; $10 out-of-district fee",
-      "url": "https://attend.ocls.org/event/17553971",
-      "source": "Orlando AI Events / OCLS"
     },
     {
       "id": "orlando-magic-vs-philadelphia-76ers-2026-12-14-kia-center",
@@ -332,6 +284,19 @@
       "price": "Free",
       "url": "https://www.orlando.gov/Events/Merry-Market-2026",
       "source": "City of Orlando"
+    },
+    {
+      "title": "Orlando Entrepreneurs Networking Mixer",
+      "category": "business",
+      "start": "2026-12-17T18:00:00-05:00",
+      "end": "2026-12-17T20:00:00-05:00",
+      "venue": "189 S Orange Ave",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.meetup.com/meetup-group-udsnxyci/events/rprjcvyjcqbwb/",
+      "image": "https://secure.meetupstatic.com/photos/event/9/8/4/6/600_532598982.jpeg",
+      "source": "Meetup",
+      "id": "orlando-entrepreneurs-networking-mixer-2026-12-17-189-s-orange-ave"
     },
     {
       "id": "faithtech-orlando-december-meetup-2026-12-17-ucf-bip",
@@ -1565,6 +1530,18 @@
       "price": "See link",
       "url": "https://www.jambase.com/show/straight-no-chaser-dr-phillips-center-for-the-performing-arts-20261227",
       "source": "JamBase"
+    },
+    {
+      "title": "Deer Dance (as System of a Down), Tyrant's Circle (as Celtic Frost)",
+      "category": "fun",
+      "start": "2026-12-27T20:00:00-05:00",
+      "venue": "Will's Pub",
+      "area": "Mills 50",
+      "price": "See link",
+      "url": "https://bungalower.com/events/deer-dance-as-system-of-a-down-tyrant-s-circle-as-3a3a7d4f/",
+      "image": "https://i.ticketweb.com/i/00/13/68/30/83_Listings.jpg?v=3",
+      "source": "Bungalower",
+      "id": "deer-dance-as-system-of-a-down-tyrant-s-circle-as-celtic-frost-2026-12-27-will-s-pub"
     },
     {
       "id": "asian-lantern-festival-into-the-wild-festival-nights-2026-12-28-central-florida-zoo",
