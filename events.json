@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T08:17:32-05:00",
+  "updated": "2026-12-15T14:12:29-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -36,30 +36,6 @@
       "price": "See link",
       "url": "https://www.orlandoballet.org/performances-events/the-nutcracker/",
       "source": "Orlando Ballet"
-    },
-    {
-      "id": "crema-at-nona-morning-networking-2026-12-15-nona-blue-modern-tavern",
-      "title": "Crema at Nona Morning Networking",
-      "category": "business",
-      "start": "2026-12-15T08:30:00-05:00",
-      "end": "2026-12-15T09:45:00-05:00",
-      "venue": "Nona Blue Modern Tavern",
-      "area": "Lake Nona",
-      "price": "Free",
-      "url": "https://cremaatnona.com/events/crema-at-nona-2026-12-15",
-      "source": "Crema at Nona"
-    },
-    {
-      "id": "dr-phillips-chamber-monthly-luncheon-2026-12-15-burntwood-tavern",
-      "title": "Dr. Phillips Chamber Monthly Luncheon",
-      "category": "business",
-      "start": "2026-12-15T12:00:00-05:00",
-      "end": "2026-12-15T13:00:00-05:00",
-      "venue": "Burntwood Tavern",
-      "area": "Dr. Phillips",
-      "price": "Free (pay for your meal)",
-      "url": "https://drphillipschamber.org/event/dr-phillips-chamber-monthly-luncheon/2026-12-15/",
-      "source": "Dr. Phillips Chamber of Commerce"
     },
     {
       "id": "19th-hole-golf-networking-2026-12-15-dubsdread",
@@ -1616,6 +1592,40 @@
       "url": "https://bungalower.com/events/adi-s-love-fest-at-anthem-orlando-tuesday-december-f059461f/",
       "image": "https://anthemorlando.com/wp-content/uploads/2026/12/adis-love-fest-new-years-edition-drag-show-anthem-orlando-12-29-2026-scaled.jpg",
       "source": "Bungalower"
+    },
+    {
+      "id": "african-end-of-year-after-work-dinner-social-2026-12-30-beardall-senior-center",
+      "title": "African End of Year After-Work Dinner Social",
+      "category": "business",
+      "start": "2026-12-30T17:00:00-05:00",
+      "end": "2026-12-30T20:00:00-05:00",
+      "venue": "Beardall Senior Center",
+      "area": "Downtown Orlando",
+      "price": "$49.99",
+      "url": "https://allevents.in/orlando/african-end-of-year-after-work-dinner-social/200030908056417",
+      "source": "AllEvents"
+    },
+    {
+      "id": "eternal-nye-2026-12-30-orlando-amphitheater-at-the-central-florida-fairgrounds",
+      "title": "Eternal NYE",
+      "category": "fun",
+      "start": "2026-12-30T17:00:00-05:00",
+      "venue": "Orlando Amphitheater at the Central Florida Fairgrounds",
+      "area": "West Orlando",
+      "price": "See link",
+      "url": "https://www.concertaddicts.com/new/concert-event-listings/usa/orlando-area/eternal-nye--orlando-amphitheater-at-the-central-florida-fair--2026-12-30--17FOv0G6CkpI33X/",
+      "source": "Concert Addicts"
+    },
+    {
+      "id": "john-oliver-2026-12-30-walt-disney-theater-at-dr-phillips-center",
+      "title": "John Oliver",
+      "category": "fun",
+      "start": "2026-12-30T19:00:00-05:00",
+      "venue": "Walt Disney Theater at Dr. Phillips Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.drphillipscenter.org/show/john-oliver-j1zy",
+      "source": "Dr. Phillips Center"
     }
   ]
 }
