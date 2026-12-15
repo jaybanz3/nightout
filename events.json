@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T14:20:00-05:00",
+  "updated": "2026-12-14T20:14:00-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -1554,6 +1554,18 @@
       "price": "See link",
       "url": "https://eventguide.com/orlando/days/2026/12/28.htm",
       "source": "EventGuide"
+    },
+    {
+      "id": "women-only-dinner-2026-12-28-timeleft-orlando",
+      "title": "Women-only Dinner (Timeleft)",
+      "category": "fun",
+      "start": "2026-12-28T19:00:00-05:00",
+      "end": "2026-12-28T22:00:00-05:00",
+      "venue": "Restaurant shared after booking",
+      "area": "Orlando",
+      "price": "See link",
+      "url": "https://timeleft.com/orlando/events/2026-12-28-1900-dinner-women/",
+      "source": "Timeleft"
     },
     {
       "id": "movie-mondays-home-alone-2026-12-28-anthem-orlando",
