@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T20:14:00-05:00",
+  "updated": "2026-12-15T08:17:32-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -36,29 +36,6 @@
       "price": "See link",
       "url": "https://www.orlandoballet.org/performances-events/the-nutcracker/",
       "source": "Orlando Ballet"
-    },
-    {
-      "id": "orlando-magic-vs-philadelphia-76ers-2026-12-14-kia-center",
-      "title": "Orlando Magic vs. Philadelphia 76ers",
-      "category": "fun",
-      "start": "2026-12-14T19:00:00-05:00",
-      "venue": "Kia Center",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.nba.com/magic/game/0022600357-sixers-vs-magic-orlando-fl-12-14-2026",
-      "source": "Orlando Magic"
-    },
-    {
-      "id": "gobn-networking-weekly-meeting-2026-12-15-fumc-orlando",
-      "title": "GOBN Networking Weekly Meeting",
-      "category": "business",
-      "start": "2026-12-15T07:15:00-05:00",
-      "end": "2026-12-15T08:15:00-05:00",
-      "venue": "First United Methodist Church of Orlando",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.meetup.com/greater-orlando-business-network/events/whkxztyjcqbtb/",
-      "source": "Meetup"
     },
     {
       "id": "crema-at-nona-morning-networking-2026-12-15-nona-blue-modern-tavern",
@@ -1578,6 +1555,66 @@
       "price": "Free (21+)",
       "url": "https://bungalower.com/events/movie-mondays-home-alone-at-anthem-orlando-decembe-93d23763/",
       "image": "https://anthemorlando.com/wp-content/uploads/2026/12/movie-mondays-home-alone-anthem-orlando-12-28-2026.jpeg",
+      "source": "Bungalower"
+    },
+    {
+      "id": "pop-tarts-bowl-oklahoma-state-vs-clemson-2026-12-29-camping-world-stadium",
+      "title": "Pop-Tarts Bowl: Oklahoma State vs. Clemson",
+      "category": "fun",
+      "start": "2026-12-29T17:30:00-05:00",
+      "venue": "Camping World Stadium",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.campingworldstadium.com/events/detail/pop-tarts-bowl-2026",
+      "image": "https://www.campingworldstadium.com/assets/img/IMG_6892-a147e8c975.jpeg",
+      "source": "Camping World Stadium"
+    },
+    {
+      "id": "dazzling-nights-2026-12-29-harry-p-leu-gardens",
+      "title": "Dazzling Nights",
+      "category": "fun",
+      "start": "2026-12-29T17:30:00-05:00",
+      "venue": "Harry P. Leu Gardens",
+      "area": "Orlando",
+      "price": "See link",
+      "url": "https://eventguide.com/orlando/days/2026/12/29.htm",
+      "source": "EventGuide"
+    },
+    {
+      "id": "asian-lantern-festival-into-the-wild-festival-nights-2026-12-29-central-florida-zoo",
+      "title": "Asian Lantern Festival: Into the Wild - Festival Nights",
+      "category": "fun",
+      "start": "2026-12-29T18:00:00-05:00",
+      "end": "2026-12-29T22:00:00-05:00",
+      "venue": "Central Florida Zoo",
+      "area": "Sanford",
+      "price": "See link",
+      "url": "https://eventguide.com/orlando/days/2026/12/29.htm",
+      "source": "EventGuide"
+    },
+    {
+      "id": "glitz-and-glamour-gala-2026-12-29-coopers-hawk-international-dr",
+      "title": "Glitz & Glamour Gala Wine Club Pairing Dinner",
+      "category": "fun",
+      "start": "2026-12-29T19:00:00-05:00",
+      "end": "2026-12-29T22:00:00-05:00",
+      "venue": "Cooper's Hawk Winery & Restaurant, 8005 International Dr",
+      "area": "International Drive",
+      "price": "$100 per person",
+      "url": "https://www.eventbrite.com/e/1229-orlando-i-drive-fl-glitz-glamour-gala-tickets-2003620643280",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "adis-love-fest-new-years-edition-2026-12-29-anthem-orlando",
+      "title": "Adi's Love Fest: New Year's Edition",
+      "category": "fun",
+      "start": "2026-12-29T21:30:00-05:00",
+      "end": "2026-12-30T01:00:00-05:00",
+      "venue": "Anthem Orlando",
+      "area": "Downtown Orlando",
+      "price": "$5",
+      "url": "https://bungalower.com/events/adi-s-love-fest-at-anthem-orlando-tuesday-december-f059461f/",
+      "image": "https://anthemorlando.com/wp-content/uploads/2026/12/adis-love-fest-new-years-edition-drag-show-anthem-orlando-12-29-2026-scaled.jpg",
       "source": "Bungalower"
     }
   ]
