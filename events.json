@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T14:12:29-05:00",
+  "updated": "2026-12-15T20:18:52-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -36,64 +36,6 @@
       "price": "See link",
       "url": "https://www.orlandoballet.org/performances-events/the-nutcracker/",
       "source": "Orlando Ballet"
-    },
-    {
-      "id": "19th-hole-golf-networking-2026-12-15-dubsdread",
-      "title": "19th Hole Golf Networking",
-      "category": "business",
-      "start": "2026-12-15T15:30:00-05:00",
-      "end": "2026-12-15T17:30:00-05:00",
-      "venue": "Dubsdread Golf Course",
-      "area": "College Park",
-      "price": "$35",
-      "url": "https://www.meetup.com/19th-hole-golf-networking/events/312051702/",
-      "source": "Meetup"
-    },
-    {
-      "id": "bca-end-of-year-business-celebration-and-christmas-party-2026-12-15-roccos-tacos-and-tequila-bar",
-      "title": "BCA End-of-Year Business Celebration and Christmas Party",
-      "category": "business",
-      "start": "2026-12-15T17:30:00-05:00",
-      "end": "2026-12-15T20:00:00-05:00",
-      "venue": "Rocco's Tacos & Tequila Bar",
-      "area": "Sand Lake Road",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/bca-end-of-year-business-celebration-and-christmas-party-tickets-2005822101902",
-      "source": "Eventbrite"
-    },
-    {
-      "id": "move-monthly-business-networking-2026-12-15-flame-kabob-orlando",
-      "title": "MOVE Monthly Business Networking",
-      "category": "business",
-      "start": "2026-12-15T18:00:00-05:00",
-      "end": "2026-12-15T20:00:00-05:00",
-      "venue": "Flame Kabob Orlando",
-      "area": "Dr. Phillips",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/move-monthly-business-networking-tickets-2005644113534",
-      "source": "Eventbrite"
-    },
-    {
-      "id": "orlando-solar-bears-vs-jacksonville-icemen-2026-12-15-kia-center",
-      "title": "Orlando Solar Bears vs. Jacksonville Icemen",
-      "category": "fun",
-      "start": "2026-12-15T19:00:00-05:00",
-      "venue": "Kia Center",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.kiacenter.com/events/detail/orlando-solar-bears-vs-jacksonville-icemen-31",
-      "source": "Kia Center"
-    },
-    {
-      "id": "vienna-light-orchestra-christmas-tour-2026-2026-12-15-dr-phillips-center-for-the-performin",
-      "title": "Vienna Light Orchestra: Christmas Tour 2026",
-      "category": "fun",
-      "start": "2026-12-15T19:00:00-05:00",
-      "venue": "Dr. Phillips Center for the Performing Arts",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.orlandoweekly.com/arts/things-to-do/orlando-holiday-events-guide-2026/",
-      "source": "Orlando Weekly"
     },
     {
       "id": "irish-christmas-in-america-2026-12-15-judsons-live-at-dr-phillips-center",
@@ -1626,6 +1568,19 @@
       "price": "See link",
       "url": "https://www.drphillipscenter.org/show/john-oliver-j1zy",
       "source": "Dr. Phillips Center"
+    },
+    {
+      "id": "nye-ice-masquerade-party-2026-12-31-icebar-orlando",
+      "title": "NYE Ice Masquerade Party",
+      "category": "fun",
+      "start": "2026-12-31T19:00:00-05:00",
+      "end": "2027-01-01T02:00:00-05:00",
+      "venue": "ICEBAR Orlando",
+      "area": "International Drive",
+      "price": "Starting at $60 (21+)",
+      "url": "https://icebarorlando.com/calendar/nye-ice-masquerade-party/",
+      "image": "https://icebarorlando.com/bc/wp-content/uploads/General-No-QR-1.jpg",
+      "source": "ICEBAR Orlando"
     }
   ]
 }
