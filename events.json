@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T20:18:52-05:00",
+  "updated": "2026-12-16T08:11:33-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -38,15 +38,17 @@
       "source": "Orlando Ballet"
     },
     {
-      "id": "irish-christmas-in-america-2026-12-15-judsons-live-at-dr-phillips-center",
-      "title": "Irish Christmas In America",
-      "category": "fun",
-      "start": "2026-12-15T20:30:00-05:00",
-      "venue": "Judson's Live at Dr. Phillips Center",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://orlandoshowguide.com/calendar/2026-12/",
-      "source": "Orlando Show Guide"
+      "id": "1-million-cups-orlando-weekly-meetup-2026-12-16-frontline-innovation-studios",
+      "title": "1 Million Cups - Orlando Weekly Meetup",
+      "category": "business",
+      "start": "2026-12-16T08:30:00-05:00",
+      "end": "2026-12-16T10:00:00-05:00",
+      "venue": "Frontline Innovation Studios",
+      "area": "West Orlando",
+      "price": "Free",
+      "url": "https://www.meetup.com/1millioncupsorlando/events/317785764/",
+      "image": "https://secure.meetupstatic.com/photos/event/b/8/d/600_523082957.jpeg",
+      "source": "Meetup"
     },
     {
       "id": "connections-winter-park-chamber-lunch-networking-2026-12-16-mecatos-bakery-and-caf",
@@ -72,6 +74,18 @@
       "price": "See link",
       "url": "https://www.orlando.gov/Events/Kaleidoscope-360-The-Polar-Express-2026",
       "source": "City of Orlando"
+    },
+    {
+      "id": "2026-fpra-orlando-holiday-member-mixer-2026-12-16-great-southern-box-company",
+      "title": "2026 FPRA Orlando Holiday Member Mixer",
+      "category": "business",
+      "start": "2026-12-16T17:30:00-05:00",
+      "end": "2026-12-16T19:30:00-05:00",
+      "venue": "Great Southern Box Company",
+      "area": "Packing District",
+      "price": "Free (members)",
+      "url": "https://www.eventbrite.com/e/2026-fpra-orlando-holiday-member-mixer-tickets-2005822661576",
+      "source": "Eventbrite"
     },
     {
       "id": "ococ-christmas-party-2026-12-16-eola-view",
@@ -1523,6 +1537,39 @@
       "source": "Eventbrite"
     },
     {
+      "id": "orlando-solar-bears-vs-florida-everblades-2026-12-29-kia-center",
+      "title": "Orlando Solar Bears vs. Florida Everblades",
+      "category": "fun",
+      "start": "2026-12-29T19:00:00-05:00",
+      "venue": "Kia Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://orlandoirl.com/events/orlando-solar-bears-vs-florida-everblades-2026-12-29",
+      "source": "OrlandoIRL"
+    },
+    {
+      "id": "hannah-stokes-band-2026-12-29-judson-s-live-at-dr-phillips-center",
+      "title": "Hannah Stokes Band",
+      "category": "fun",
+      "start": "2026-12-29T19:00:00-05:00",
+      "venue": "Judson's Live at Dr. Phillips Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://orlandoirl.com/events/dpc-hannah-stokes-2026",
+      "source": "OrlandoIRL"
+    },
+    {
+      "id": "spikeball-happy-hole-idays-2026-12-29-will-s-pub",
+      "title": "Spikeball: Happy Hole-idays",
+      "category": "fun",
+      "start": "2026-12-29T20:00:00-05:00",
+      "venue": "Will's Pub",
+      "area": "Mills 50",
+      "price": "$14.98",
+      "url": "https://orlandoirl.com/events/wills-pub-spikeball-happy-hole-idays-2026-12-29",
+      "source": "OrlandoIRL"
+    },
+    {
       "id": "adis-love-fest-new-years-edition-2026-12-29-anthem-orlando",
       "title": "Adi's Love Fest: New Year's Edition",
       "category": "fun",
@@ -1568,6 +1615,17 @@
       "price": "See link",
       "url": "https://www.drphillipscenter.org/show/john-oliver-j1zy",
       "source": "Dr. Phillips Center"
+    },
+    {
+      "id": "don-soledad-group-featuring-laura-pirela-2026-12-30-judson-s-live-at-dr-phillips-center",
+      "title": "Don Soledad Group featuring Laura Pirela",
+      "category": "fun",
+      "start": "2026-12-30T19:00:00-05:00",
+      "venue": "Judson's Live at Dr. Phillips Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://orlandoirl.com/events/dpc-don-soledad-group-2026",
+      "source": "OrlandoIRL"
     },
     {
       "id": "nye-ice-masquerade-party-2026-12-31-icebar-orlando",
