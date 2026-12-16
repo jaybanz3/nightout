@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T08:11:33-05:00",
+  "updated": "2026-12-16T14:12:18-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -38,30 +38,28 @@
       "source": "Orlando Ballet"
     },
     {
-      "id": "1-million-cups-orlando-weekly-meetup-2026-12-16-frontline-innovation-studios",
-      "title": "1 Million Cups - Orlando Weekly Meetup",
+      "id": "content-drive-ai-and-content-strategy-for-real-estate-professionals-2026-12-16-the-back-nine-golf-winter-park",
+      "title": "Content Drive: AI and Content Strategy for Real Estate Professionals",
       "category": "business",
-      "start": "2026-12-16T08:30:00-05:00",
-      "end": "2026-12-16T10:00:00-05:00",
-      "venue": "Frontline Innovation Studios",
-      "area": "West Orlando",
-      "price": "Free",
-      "url": "https://www.meetup.com/1millioncupsorlando/events/317785764/",
-      "image": "https://secure.meetupstatic.com/photos/event/b/8/d/600_523082957.jpeg",
-      "source": "Meetup"
+      "start": "2026-12-16T15:00:00-05:00",
+      "end": "2026-12-16T18:00:00-05:00",
+      "venue": "The Back Nine Golf - Winter Park",
+      "area": "Winter Park",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/content-drive-ai-and-content-strategy-for-real-estate-professionals-tickets-2005093510666",
+      "source": "Eventbrite"
     },
     {
-      "id": "connections-winter-park-chamber-lunch-networking-2026-12-16-mecatos-bakery-and-caf",
-      "title": "Connections (Winter Park Chamber Lunch Networking)",
+      "id": "ebc-influencer-circle-2026-12-16-online",
+      "title": "EBC Influencer Circle",
       "category": "business",
-      "start": "2026-12-16T11:30:00-05:00",
-      "end": "2026-12-16T13:00:00-05:00",
-      "venue": "Mecatos Bakery & Café",
-      "area": "Winter Park",
-      "price": "Members: $40",
-      "url": "https://business.winterpark.org/events/details/connections-12-19-2026-5048833",
-      "image": "https://chambermaster.blob.core.windows.net/images/events/3221/5048758/EventSNPImage_Connections%20Logo.png",
-      "source": "Winter Park Chamber of Commerce"
+      "start": "2026-12-16T16:00:00-05:00",
+      "end": "2026-12-16T18:00:00-05:00",
+      "venue": "Online",
+      "area": "Online",
+      "price": "See link",
+      "url": "https://www.meetup.com/orlando-entrepreneurs-network/events/317501490/",
+      "source": "Meetup"
     },
     {
       "id": "kaleidoscope-polar-express-2026-12-16-luminary-green",
@@ -136,6 +134,17 @@
       "source": "NBA"
     },
     {
+      "id": "magic-meetup-machine-event-december-16th-2026-12-16-online",
+      "title": "Magic Meetup Machine Event December 16th",
+      "category": "business",
+      "start": "2026-12-16T19:00:00-05:00",
+      "venue": "Online",
+      "area": "Online",
+      "price": "Free",
+      "url": "https://www.meetup.com/orlando-entrepreneur-networking-meetup/events/317740102/",
+      "source": "Meetup"
+    },
+    {
       "id": "once-upon-a-flamenco-christmas-2026-12-16-alexis-and-jim-pugh-theater-at-dr-phillips-center",
       "title": "Once Upon A Flamenco Christmas",
       "category": "fun",
@@ -145,6 +154,18 @@
       "price": "See link",
       "url": "https://orlandoshowguide.com/calendar/2026-12/",
       "source": "Orlando Show Guide"
+    },
+    {
+      "id": "tercer-espacio-free-music-arts-and-community-night-2026-12-16-anthem-orlando",
+      "title": "Tercer Espacio: Free Music, Arts and Community Night",
+      "category": "fun",
+      "start": "2026-12-16T20:00:00-05:00",
+      "end": "2026-12-16T23:59:00-05:00",
+      "venue": "Anthem Orlando",
+      "area": "Downtown Orlando",
+      "price": "Free (21+)",
+      "url": "https://www.eventbrite.com/e/tercer-espacio-free-music-arts-and-community-night-at-anthem-orlando-tickets-2005515712483",
+      "source": "Eventbrite"
     },
     {
       "id": "r-and-b-winedown-2026-12-16-the-social",
@@ -181,6 +202,18 @@
       "price": "See link",
       "url": "https://attend.ocls.org/event/17829478",
       "source": "Orlando AI Events / OCLS"
+    },
+    {
+      "id": "is-your-business-ready-for-ai-free-marketing-workshop-for-small-business-2026-12-17-online",
+      "title": "Is Your Business Ready for AI? Free Marketing Workshop for Small Business",
+      "category": "business",
+      "start": "2026-12-17T15:00:00-05:00",
+      "end": "2026-12-17T16:00:00-05:00",
+      "venue": "Online",
+      "area": "Online",
+      "price": "Free",
+      "url": "https://www.eventbrite.com/e/is-your-business-ready-for-ai-free-marketing-workshop-for-small-business-tickets-2005911126176",
+      "source": "Eventbrite"
     },
     {
       "id": "merry-market-2026-12-17-lake-eola-park",
@@ -1490,6 +1523,19 @@
       "source": "Bungalower"
     },
     {
+      "id": "free-sax-concert-motown-hits-2026-12-29-corner-rose-tea-room",
+      "title": "Free Sax Concert: Motown Hits",
+      "category": "fun",
+      "start": "2026-12-29T12:00:00-05:00",
+      "end": "2026-12-29T13:00:00-05:00",
+      "venue": "Corner Rose Tea Room",
+      "area": "South Orlando",
+      "price": "Free",
+      "url": "https://happeningnext.com/event/free-sax-concert-motown-hits-eid1ef0la2csptr",
+      "image": "https://cdn.happeningnext.com/events5/banners/7c591f3c699edfd344039c4a3102ff2263783d56ab871f56cd11436e68ef1528-rimg-w1200-h600-dc180808-gmir.jpg?v=1796074274",
+      "source": "HappeningNext"
+    },
+    {
       "id": "pop-tarts-bowl-oklahoma-state-vs-clemson-2026-12-29-camping-world-stadium",
       "title": "Pop-Tarts Bowl: Oklahoma State vs. Clemson",
       "category": "fun",
@@ -1568,6 +1614,18 @@
       "price": "$14.98",
       "url": "https://orlandoirl.com/events/wills-pub-spikeball-happy-hole-idays-2026-12-29",
       "source": "OrlandoIRL"
+    },
+    {
+      "id": "spotlight-tuesday-at-anthem-orlando-2026-12-29-anthem-orlando",
+      "title": "Spotlight Tuesday at Anthem Orlando",
+      "category": "fun",
+      "start": "2026-12-29T20:00:00-05:00",
+      "venue": "Anthem Orlando",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.orlandoweekly.com/events//details/spotlight-tuesday-at-anthem-orlando/19790205/2026-12-29T20",
+      "image": "https://orlandoweekly.cityspark.co/socimg/19790205/2026-12-29T20.jpg",
+      "source": "Orlando Weekly"
     },
     {
       "id": "adis-love-fest-new-years-edition-2026-12-29-anthem-orlando",
