@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T08:11:00-05:00",
+  "updated": "2026-12-17T14:17:00-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -36,43 +36,6 @@
       "price": "See link",
       "url": "https://www.orlandoballet.org/performances-events/the-nutcracker/",
       "source": "Orlando Ballet"
-    },
-    {
-      "id": "joint-chamber-speed-networking-2026-12-17-seminole-state-heathrow",
-      "title": "Joint Chamber Speed Networking Social",
-      "category": "business",
-      "start": "2026-12-17T09:00:00-05:00",
-      "end": "2026-12-17T11:30:00-05:00",
-      "venue": "Seminole State College - Heathrow Campus",
-      "area": "Heathrow",
-      "price": "Free",
-      "url": "https://business.seminolebusiness.org/events/details/joint-chamber-speed-networking-social-with-seminole-county-chamber-and-the-hispanic-chamber-of-metro-orlando-44720",
-      "image": "https://chambermaster.blob.core.windows.net/images/events/2138/44720/EventSNPImage_SpeedNetworkingSocialInvite12-17(Seminole).png",
-      "source": "Seminole County Chamber"
-    },
-    {
-      "id": "favob-orlando-coffee-connections-2026-12-17-citrus-club",
-      "title": "FAVOB Orlando Coffee & Connections",
-      "category": "business",
-      "start": "2026-12-17T09:00:00-05:00",
-      "end": "2026-12-17T10:30:00-05:00",
-      "venue": "Citrus Club",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/favob-orlando-coffee-connections-tickets-1994072223700",
-      "source": "Eventbrite"
-    },
-    {
-      "id": "canva-projects-ai-tools-2026-12-17-south-creek-branch-library",
-      "title": "Canva Projects - AI Tools",
-      "category": "business",
-      "start": "2026-12-17T11:45:00-05:00",
-      "end": "2026-12-17T12:45:00-05:00",
-      "venue": "South Creek Branch Library",
-      "area": "South Orlando",
-      "price": "See link",
-      "url": "https://attend.ocls.org/event/17829478",
-      "source": "Orlando AI Events / OCLS"
     },
     {
       "id": "is-your-business-ready-for-ai-free-marketing-workshop-for-small-business-2026-12-17-online",
