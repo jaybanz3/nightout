@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T20:20:00-05:00",
+  "updated": "2026-12-17T08:11:00-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -38,87 +38,6 @@
       "source": "Orlando Ballet"
     },
     {
-      "id": "kaleidoscope-polar-express-2026-12-16-luminary-green",
-      "title": "Kaleidoscope 360° & Luminary Market-Movie Night: The Polar Express",
-      "category": "fun",
-      "start": "2026-12-16T17:30:00-05:00",
-      "end": "2026-12-16T21:00:00-05:00",
-      "venue": "Luminary Green Park",
-      "area": "Creative Village",
-      "price": "See link",
-      "url": "https://www.orlando.gov/Events/Kaleidoscope-360-The-Polar-Express-2026",
-      "source": "City of Orlando"
-    },
-    {
-      "id": "ococ-christmas-party-2026-12-16-eola-view",
-      "title": "2nd Annual Orlando Chamber of Commerce Christmas Party",
-      "category": "business",
-      "start": "2026-12-16T18:00:00-05:00",
-      "end": "2026-12-16T21:00:00-05:00",
-      "venue": "Eola View",
-      "area": "Downtown Orlando",
-      "price": "$50 members, $75 non-members",
-      "url": "https://www.orlandochamberofcommerce.com/event-detail-page.php?id=6902951",
-      "image": "https://app.orlandochamberofcommerce.com/storage/events/01M8M33XMPJ0WX0QEF76BANZ4M.jpg",
-      "source": "Orlando Chamber of Commerce"
-    },
-    {
-      "id": "orlando-magic-vs-cleveland-cavaliers-2026-12-16-kia-center",
-      "title": "Orlando Magic vs. Cleveland Cavaliers",
-      "category": "fun",
-      "start": "2026-12-16T19:00:00-05:00",
-      "venue": "Kia Center",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.nba.com/game/cle-vs-orl-0022600372",
-      "source": "NBA"
-    },
-    {
-      "id": "magic-meetup-machine-event-december-16th-2026-12-16-online",
-      "title": "Magic Meetup Machine Event December 16th",
-      "category": "business",
-      "start": "2026-12-16T19:00:00-05:00",
-      "venue": "Online",
-      "area": "Online",
-      "price": "Free",
-      "url": "https://www.meetup.com/orlando-entrepreneur-networking-meetup/events/317740102/",
-      "source": "Meetup"
-    },
-    {
-      "id": "once-upon-a-flamenco-christmas-2026-12-16-alexis-and-jim-pugh-theater-at-dr-phillips-center",
-      "title": "Once Upon A Flamenco Christmas",
-      "category": "fun",
-      "start": "2026-12-16T19:30:00-05:00",
-      "venue": "Alexis & Jim Pugh Theater at Dr. Phillips Center",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://orlandoshowguide.com/calendar/2026-12/",
-      "source": "Orlando Show Guide"
-    },
-    {
-      "id": "tercer-espacio-free-music-arts-and-community-night-2026-12-16-anthem-orlando",
-      "title": "Tercer Espacio: Free Music, Arts and Community Night",
-      "category": "fun",
-      "start": "2026-12-16T20:00:00-05:00",
-      "end": "2026-12-16T23:59:00-05:00",
-      "venue": "Anthem Orlando",
-      "area": "Downtown Orlando",
-      "price": "Free (21+)",
-      "url": "https://www.eventbrite.com/e/tercer-espacio-free-music-arts-and-community-night-at-anthem-orlando-tickets-2005515712483",
-      "source": "Eventbrite"
-    },
-    {
-      "id": "r-and-b-winedown-2026-12-16-the-social",
-      "title": "R&B Winedown",
-      "category": "fun",
-      "start": "2026-12-16T21:00:00-05:00",
-      "venue": "The Social",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.tkx.events/events/rb-winedown-2026-12-16",
-      "source": "TKX"
-    },
-    {
       "id": "joint-chamber-speed-networking-2026-12-17-seminole-state-heathrow",
       "title": "Joint Chamber Speed Networking Social",
       "category": "business",
@@ -130,6 +49,18 @@
       "url": "https://business.seminolebusiness.org/events/details/joint-chamber-speed-networking-social-with-seminole-county-chamber-and-the-hispanic-chamber-of-metro-orlando-44720",
       "image": "https://chambermaster.blob.core.windows.net/images/events/2138/44720/EventSNPImage_SpeedNetworkingSocialInvite12-17(Seminole).png",
       "source": "Seminole County Chamber"
+    },
+    {
+      "id": "favob-orlando-coffee-connections-2026-12-17-citrus-club",
+      "title": "FAVOB Orlando Coffee & Connections",
+      "category": "business",
+      "start": "2026-12-17T09:00:00-05:00",
+      "end": "2026-12-17T10:30:00-05:00",
+      "venue": "Citrus Club",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/favob-orlando-coffee-connections-tickets-1994072223700",
+      "source": "Eventbrite"
     },
     {
       "id": "canva-projects-ai-tools-2026-12-17-south-creek-branch-library",
@@ -153,6 +84,31 @@
       "area": "Online",
       "price": "Free",
       "url": "https://www.eventbrite.com/e/is-your-business-ready-for-ai-free-marketing-workshop-for-small-business-tickets-2005911126176",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "irl-the-year-end-issue-the-great-exchange-2026-12-17-winter-park-chamber-of-commerce",
+      "title": "IRL: The Year-End Issue, The Great Exchange",
+      "category": "business",
+      "start": "2026-12-17T15:30:00-05:00",
+      "end": "2026-12-17T17:00:00-05:00",
+      "venue": "Winter Park Chamber of Commerce",
+      "area": "Winter Park",
+      "price": "Free",
+      "url": "https://business.winterpark.org/events/details/irl-the-year-end-issue-the-great-exchange-5058175",
+      "image": "https://chambermaster.blob.core.windows.net/images/events/3221/5058175/EventSNPImage_WPP%20IRL%20with%20Sponsor.png",
+      "source": "Winter Park Chamber of Commerce"
+    },
+    {
+      "id": "brindis-navideno-de-inversionistas-2026-12-17-queen-homes-1743-park-center-dr-suite-201",
+      "title": "Brindis Navideño de Inversionistas",
+      "category": "business",
+      "start": "2026-12-17T17:00:00-05:00",
+      "end": "2026-12-17T20:00:00-05:00",
+      "venue": "Queen Homes, 1743 Park Center Dr Suite 201",
+      "area": "Orlando",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/brindis-navideno-de-inversionistas-tickets-2005428446468",
       "source": "Eventbrite"
     },
     {
@@ -1659,6 +1615,18 @@
       "url": "https://icebarorlando.com/calendar/nye-ice-masquerade-party/",
       "image": "https://icebarorlando.com/bc/wp-content/uploads/General-No-QR-1.jpg",
       "source": "ICEBAR Orlando"
+    },
+    {
+      "id": "wjrr-s-heavy-new-year-ft-sevendust-2026-12-31-house-of-blues-orlando",
+      "title": "WJRR's Heavy New Year ft. Sevendust",
+      "category": "fun",
+      "start": "2026-12-31T19:00:00-05:00",
+      "venue": "House of Blues Orlando",
+      "area": "Disney Springs / Lake Buena Vista",
+      "price": "See link",
+      "url": "https://wjrr.iheart.com/calendar/content/2026-12-31-wjrrs-heavy-new-year-sevendust",
+      "image": "https://i.iheart.com/v3/re/assets.calendar/6aa80c3838a0b73b9f36c492?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+      "source": "101one WJRR"
     },
     {
       "id": "blackout-nye-new-year-s-eve-with-dj-liza-rodriguez-2026-12-31-anthem-orlando",
