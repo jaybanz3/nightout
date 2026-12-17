@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T14:12:18-05:00",
+  "updated": "2026-12-16T20:20:00-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -38,30 +38,6 @@
       "source": "Orlando Ballet"
     },
     {
-      "id": "content-drive-ai-and-content-strategy-for-real-estate-professionals-2026-12-16-the-back-nine-golf-winter-park",
-      "title": "Content Drive: AI and Content Strategy for Real Estate Professionals",
-      "category": "business",
-      "start": "2026-12-16T15:00:00-05:00",
-      "end": "2026-12-16T18:00:00-05:00",
-      "venue": "The Back Nine Golf - Winter Park",
-      "area": "Winter Park",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/content-drive-ai-and-content-strategy-for-real-estate-professionals-tickets-2005093510666",
-      "source": "Eventbrite"
-    },
-    {
-      "id": "ebc-influencer-circle-2026-12-16-online",
-      "title": "EBC Influencer Circle",
-      "category": "business",
-      "start": "2026-12-16T16:00:00-05:00",
-      "end": "2026-12-16T18:00:00-05:00",
-      "venue": "Online",
-      "area": "Online",
-      "price": "See link",
-      "url": "https://www.meetup.com/orlando-entrepreneurs-network/events/317501490/",
-      "source": "Meetup"
-    },
-    {
       "id": "kaleidoscope-polar-express-2026-12-16-luminary-green",
       "title": "Kaleidoscope 360° & Luminary Market-Movie Night: The Polar Express",
       "category": "fun",
@@ -72,18 +48,6 @@
       "price": "See link",
       "url": "https://www.orlando.gov/Events/Kaleidoscope-360-The-Polar-Express-2026",
       "source": "City of Orlando"
-    },
-    {
-      "id": "2026-fpra-orlando-holiday-member-mixer-2026-12-16-great-southern-box-company",
-      "title": "2026 FPRA Orlando Holiday Member Mixer",
-      "category": "business",
-      "start": "2026-12-16T17:30:00-05:00",
-      "end": "2026-12-16T19:30:00-05:00",
-      "venue": "Great Southern Box Company",
-      "area": "Packing District",
-      "price": "Free (members)",
-      "url": "https://www.eventbrite.com/e/2026-fpra-orlando-holiday-member-mixer-tickets-2005822661576",
-      "source": "Eventbrite"
     },
     {
       "id": "ococ-christmas-party-2026-12-16-eola-view",
@@ -97,30 +61,6 @@
       "url": "https://www.orlandochamberofcommerce.com/event-detail-page.php?id=6902951",
       "image": "https://app.orlandochamberofcommerce.com/storage/events/01M8M33XMPJ0WX0QEF76BANZ4M.jpg",
       "source": "Orlando Chamber of Commerce"
-    },
-    {
-      "id": "general-business-networking-elevating-your-potential-2026-12-16-selva-rosa-maitland",
-      "title": "General Business Networking | Elevating Your Potential - Orlando",
-      "category": "business",
-      "start": "2026-12-16T18:00:00-05:00",
-      "end": "2026-12-16T20:00:00-05:00",
-      "venue": "Selva Rosa Cocina & Bar",
-      "area": "Maitland",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/general-business-networking-elevating-your-potential-orlando-tickets-2001006005829",
-      "source": "Eventbrite"
-    },
-    {
-      "id": "multi-vertical-business-networking-2026-12-16-selva-rosa",
-      "title": "Multi-Vertical Business Networking | Elevating Your Potential",
-      "category": "business",
-      "start": "2026-12-16T18:00:00-05:00",
-      "end": "2026-12-16T20:00:00-05:00",
-      "venue": "Selva Rosa Cocina & Bar",
-      "area": "Maitland",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/multi-vertical-business-networking-elevating-your-potential-orlando-tickets-2001005149267",
-      "source": "Eventbrite"
     },
     {
       "id": "orlando-magic-vs-cleveland-cavaliers-2026-12-16-kia-center",
@@ -1125,6 +1065,17 @@
       "source": "Eventbrite"
     },
     {
+      "id": "1-million-cups-orlando-weekly-meetup-2026-12-23-frontline-innovation-studios-organizer-notes-new-location-tbd-zoom-option",
+      "title": "1 Million Cups - Orlando Weekly Meetup",
+      "category": "business",
+      "start": "2026-12-23T08:30:00-05:00",
+      "venue": "Frontline Innovation Studios (organizer notes new location TBD; Zoom option)",
+      "area": "Orlando (Parramore)",
+      "price": "Free",
+      "url": "https://www.meetup.com/1millioncupsorlando/events/",
+      "source": "Meetup"
+    },
+    {
       "id": "jon-horton-dtolive-2026-12-23-duncan-park",
       "title": "Jon Horton - DTOLive!",
       "category": "fun",
@@ -1641,6 +1592,17 @@
       "source": "Bungalower"
     },
     {
+      "id": "1-million-cups-orlando-weekly-meetup-2026-12-30-frontline-innovation-studios",
+      "title": "1 Million Cups - Orlando Weekly Meetup",
+      "category": "business",
+      "start": "2026-12-30T08:30:00-05:00",
+      "venue": "Frontline Innovation Studios",
+      "area": "Orlando (Parramore)",
+      "price": "Free",
+      "url": "https://www.meetup.com/1millioncupsorlando/events/",
+      "source": "Meetup"
+    },
+    {
       "id": "african-end-of-year-after-work-dinner-social-2026-12-30-beardall-senior-center",
       "title": "African End of Year After-Work Dinner Social",
       "category": "business",
@@ -1697,6 +1659,18 @@
       "url": "https://icebarorlando.com/calendar/nye-ice-masquerade-party/",
       "image": "https://icebarorlando.com/bc/wp-content/uploads/General-No-QR-1.jpg",
       "source": "ICEBAR Orlando"
+    },
+    {
+      "id": "blackout-nye-new-year-s-eve-with-dj-liza-rodriguez-2026-12-31-anthem-orlando",
+      "title": "BLACKOUT NYE: New Year's Eve with DJ Liza Rodriguez",
+      "category": "fun",
+      "start": "2026-12-31T21:00:00-05:00",
+      "venue": "Anthem Orlando",
+      "area": "Downtown Orlando",
+      "price": "$0-$20",
+      "url": "https://artsinorlando.com/events/blackout-nye-new-years-eve-with-dj-liza-rodriguez-at-anthem-orlando/",
+      "image": "https://artsinorlando.com/wp-content/uploads/2026/07/event-featured-blackout-nye-new-years-eve-with-dj-liza-rodriguez-at-anthem-orlando-1783123107-683x1024.jpeg",
+      "source": "Arts in Orlando"
     }
   ]
 }
