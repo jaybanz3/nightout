@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T20:12:00-05:00",
+  "updated": "2026-12-18T08:19:13-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -36,110 +36,6 @@
       "price": "See link",
       "url": "https://www.orlandoballet.org/performances-events/the-nutcracker/",
       "source": "Orlando Ballet"
-    },
-    {
-      "id": "merry-market-2026-12-17-lake-eola-park",
-      "title": "Merry Market",
-      "category": "fun",
-      "start": "2026-12-17T17:30:00-05:00",
-      "end": "2026-12-17T21:30:00-05:00",
-      "venue": "Lake Eola Park",
-      "area": "Downtown Orlando",
-      "price": "Free",
-      "url": "https://www.orlando.gov/Events/Merry-Market-2026",
-      "source": "City of Orlando"
-    },
-    {
-      "id": "faithtech-orlando-december-meetup-2026-12-17-ucf-bip",
-      "title": "FaithTech Orlando December Meetup",
-      "category": "business",
-      "start": "2026-12-17T18:30:00-05:00",
-      "end": "2026-12-17T20:30:00-05:00",
-      "venue": "UCF Business Incubation Program - Research Park",
-      "price": "Free",
-      "url": "https://www.eventbrite.com/e/faithtech-orlando-december-meetup-tickets-1993944747415",
-      "source": "Eventbrite"
-    },
-    {
-      "id": "holiday-connections-for-a-cause-2026-12-17-debonair",
-      "title": "Holiday Connections For a Cause",
-      "category": "business",
-      "start": "2026-12-17T18:30:00-05:00",
-      "end": "2026-12-17T21:00:00-05:00",
-      "venue": "Debonair Supper Club",
-      "area": "Downtown Orlando",
-      "price": "Free with toy donation",
-      "url": "https://luma.com/kkij5b1u",
-      "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/ta/526e1fd7-3e19-4999-999c-2d5d6b87b872.png",
-      "source": "Luma"
-    },
-    {
-      "id": "self-employed-remote-worker-holiday-mixer-2026-12-17-stagger-inn",
-      "title": "Self-Employed & Remote Worker Holiday Mixer",
-      "category": "business",
-      "start": "2026-12-17T18:30:00-05:00",
-      "end": "2026-12-17T21:00:00-05:00",
-      "venue": "Stagger Inn",
-      "area": "Downtown Orlando",
-      "price": "$20",
-      "url": "https://www.eventbrite.com/e/self-employed-remote-worker-holiday-mixer-tickets-2006406972265",
-      "source": "Eventbrite"
-    },
-    {
-      "id": "matisyahu-festival-of-lights-2026-12-17-house-of-blues",
-      "title": "Matisyahu: Festival of Lights",
-      "category": "fun",
-      "start": "2026-12-17T19:00:00-05:00",
-      "venue": "House of Blues Orlando",
-      "area": "Disney Springs",
-      "price": "See link",
-      "url": "https://www.livenation.com/event/1AxZkfIGkdOXAlk/matisyahu-festival-of-lights",
-      "source": "Live Nation"
-    },
-    {
-      "id": "orlando-solar-bears-vs-savannah-ghost-pirates-2026-12-17-kia-center",
-      "title": "Orlando Solar Bears vs. Savannah Ghost Pirates",
-      "category": "fun",
-      "start": "2026-12-17T19:00:00-05:00",
-      "venue": "Kia Center",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.kiacenter.com/events/detail/orlando-solar-bears-vs-savannah-ghost-pirates-16",
-      "image": "https://www.kiacenter.com/assets/img/AM-Matchup_SAV-4707ddd270.jpg",
-      "source": "Kia Center"
-    },
-    {
-      "id": "patti-labelle-2026-12-17-dr-phillips",
-      "title": "Patti LaBelle",
-      "category": "fun",
-      "start": "2026-12-17T20:00:00-05:00",
-      "venue": "Walt Disney Theater at Dr. Phillips Center",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.drphillipscenter.org/show/patti-labelle-1dmr",
-      "source": "Dr. Phillips Center"
-    },
-    {
-      "id": "candlelight-christmas-classics-2026-12-17-mead-botanical-garden",
-      "title": "Candlelight: Christmas Classics",
-      "category": "fun",
-      "start": "2026-12-17T20:45:00-05:00",
-      "venue": "Mead Botanical Garden",
-      "area": "Winter Park",
-      "price": "See link",
-      "url": "https://orlandoshowguide.com/calendar/2026-12/",
-      "source": "Orlando Show Guide"
-    },
-    {
-      "id": "club-ovo-2026-12-17-celine-orlando",
-      "title": "Club Ovo",
-      "category": "fun",
-      "start": "2026-12-17T22:00:00-05:00",
-      "venue": "Celine Orlando",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://orlandoshowguide.com/calendar/2026-12/",
-      "source": "Orlando Show Guide"
     },
     {
       "id": "altamonte-small-business-networking-2026-12-18-eastmonte-park",
@@ -1649,6 +1545,87 @@
       "price": "See link",
       "url": "https://www.eventbrite.com/e/orlandos-premier-nye-celebration-at-mangos-turn-up-2027-tickets-2005733300294",
       "source": "Eventbrite"
+    },
+    {
+      "id": "eternal-nye-afters-night-2-2027-01-01-orlando-amphitheater",
+      "title": "Eternal NYE - AFTERS - Night 2",
+      "category": "fun",
+      "start": "2027-01-01T00:30:00-05:00",
+      "venue": "Orlando Amphitheater",
+      "area": "Central Florida Fairgrounds, West Orlando",
+      "price": "See link",
+      "url": "https://orlandoshowguide.com/calendar/2027-01/",
+      "source": "Orlando Show Guide"
+    },
+    {
+      "id": "gorgeous-first-fridays-day-one-2027-01-01-blue-martini-lounge-pointe-orlando",
+      "title": "Gorgeous - First Fridays - DAY ONE",
+      "category": "fun",
+      "start": "2027-01-01T18:00:00-05:00",
+      "end": "2027-01-02T01:30:00-05:00",
+      "venue": "Blue Martini Lounge Pointe Orlando",
+      "area": "International Drive",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/gorgeous-first-fridays-day-one-tickets-2005723988442",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "orlando-solar-bears-vs-south-carolina-stingrays-2027-01-01-kia-center",
+      "title": "Orlando Solar Bears vs. South Carolina Stingrays",
+      "category": "fun",
+      "start": "2027-01-01T19:00:00-05:00",
+      "venue": "Kia Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://orlandoshowguide.com/calendar/2027-01/",
+      "source": "Orlando Show Guide"
+    },
+    {
+      "id": "1st-day-out-new-year-s-day-celebration-2027-in-orlando-2027-01-01-euphoria-downtown-orlando",
+      "title": "1ST DAY OUT | New Year's Day Celebration 2027 in Orlando",
+      "category": "fun",
+      "start": "2027-01-01T22:00:00-05:00",
+      "end": "2027-01-02T02:00:00-05:00",
+      "venue": "Euphoria Downtown Orlando",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/1st-day-out-new-years-day-celebration-2027-in-orlando-tickets-2005830121890",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "famous-fridays-welcome-to-2k27-edition-2027-01-01-cosmo-downtown",
+      "title": "Famous Fridays - Welcome to 2K27 Edition",
+      "category": "fun",
+      "start": "2027-01-01T22:00:00-05:00",
+      "end": "2027-01-02T02:00:00-05:00",
+      "venue": "Cosmo Downtown",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/famous-fridays-welcome-to-2k27-edition-tickets-2005829997518",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "lostboyjay-celine-orlando-rooftop-2027-01-01-celine-orlando-22-s-magnolia-ave",
+      "title": "LOSTBOYJAY @ Celine Orlando Rooftop",
+      "category": "fun",
+      "start": "2027-01-01T22:00:00-05:00",
+      "end": "2027-01-02T02:00:00-05:00",
+      "venue": "Celine Orlando, 22 S Magnolia Ave",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/lostboyjay-celine-orlando-rooftop-tickets-2004821750825",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "dj-bmf-2027-01-01-lil-indies-1036-n-mills-ave",
+      "title": "DJ BMF",
+      "category": "fun",
+      "start": "2027-01-01T22:00:00-05:00",
+      "venue": "Lil' Indies, 1036 N Mills Ave",
+      "area": "Mills 50",
+      "price": "See link",
+      "url": "https://www.jambase.com/show/dj-bmf-lil-indies-20270101",
+      "source": "JamBase"
     }
   ]
 }
