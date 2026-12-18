@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T08:19:13-05:00",
+  "updated": "2026-12-18T14:14:36-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -36,55 +36,6 @@
       "price": "See link",
       "url": "https://www.orlandoballet.org/performances-events/the-nutcracker/",
       "source": "Orlando Ballet"
-    },
-    {
-      "id": "altamonte-small-business-networking-2026-12-18-eastmonte-park",
-      "title": "Altamonte Small Business Networking",
-      "category": "business",
-      "start": "2026-12-18T07:30:00-05:00",
-      "end": "2026-12-18T09:00:00-05:00",
-      "venue": "Eastmonte Park",
-      "area": "Altamonte Springs",
-      "price": "Free (Seminole County Chamber members, RSVP required)",
-      "url": "https://business.seminolebusiness.org/events/details/altamonte-small-business-networking-42208",
-      "image": "https://chambermaster.blob.core.windows.net/images/events/2138/42208/EventPhotoFull_asc_logo_h_2c_rgb.png",
-      "source": "Seminole County Chamber"
-    },
-    {
-      "id": "networking-to-grow-your-business-2026-12-18-1155-louisiana-ave-ste-109",
-      "title": "Networking to grow YOUR business!",
-      "category": "business",
-      "start": "2026-12-18T08:00:00-05:00",
-      "end": "2026-12-18T09:00:00-05:00",
-      "venue": "1155 Louisiana Ave. Ste. 109",
-      "area": "Winter Park",
-      "price": "See link",
-      "url": "https://www.meetup.com/business-power-partners-winter-park-fl/events/rvjhvtyjcqbxb/",
-      "source": "Meetup"
-    },
-    {
-      "id": "crea-tu-marca-personal-by-maryelin-caldera-2026-12-18-alliance-culture-center",
-      "title": "Crea tu Marca Personal By Maryelin Caldera",
-      "category": "business",
-      "start": "2026-12-18T10:00:00-05:00",
-      "end": "2026-12-18T12:00:00-05:00",
-      "venue": "Alliance Culture Center",
-      "area": "Orlando",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/crea-tu-marca-personal-by-maryelin-caldera-tickets-2005487265397",
-      "source": "Eventbrite"
-    },
-    {
-      "id": "ladies-entrepreneurs-of-dr-phillips-luncheon-2026-12-18-dezerland-park-orlando",
-      "title": "Ladies Entrepreneurs of Dr. Phillips Luncheon",
-      "category": "business",
-      "start": "2026-12-18T12:00:00-05:00",
-      "end": "2026-12-18T13:00:00-05:00",
-      "venue": "Dezerland Park Orlando",
-      "area": "International Drive",
-      "price": "Free to register (food purchased separately)",
-      "url": "https://drphillipschamber.org/series/ladies-entrepreneurs-of-dr-phillips/",
-      "source": "Dr. Phillips Chamber of Commerce"
     },
     {
       "id": "wall-street-plaza-rolling-2026-12-18-wall-street-plaza",
@@ -413,6 +364,18 @@
       "source": "Live Nation"
     },
     {
+      "id": "orlando-singles-night-ages-25-39-relish-2026-12-19-wxyz-bar-at-aloft-hotel",
+      "title": "Orlando Singles Night, Ages 25–39 | Relish",
+      "category": "fun",
+      "start": "2026-12-19T19:00:00-05:00",
+      "end": "2026-12-19T21:00:00-05:00",
+      "venue": "WXYZ Bar at Aloft Hotel",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/orlando-singles-night-ages-2539-sat-dec-19-relish-tickets-2005596644553",
+      "source": "Eventbrite"
+    },
+    {
       "id": "relish-saturday-night-ages-25-39-orlando-s-elevated-dating-experience-2026-12-19-wxyz-bar-at-aloft-hotel-orlando",
       "title": "Relish Saturday Night Ages 25-39: Orlando's Elevated Dating Experience",
       "category": "fun",
@@ -445,6 +408,18 @@
       "price": "See link",
       "url": "https://www.orlandoweekly.com/arts/things-to-do/orlando-holiday-events-guide-2026/",
       "source": "Orlando Weekly"
+    },
+    {
+      "id": "chutney-soca-parang-back-in-times-party-2026-12-19-blu-cafe-orlando",
+      "title": "Chutney, Soca & Parang – Back In Times Party",
+      "category": "fun",
+      "start": "2026-12-19T21:00:00-05:00",
+      "end": "2026-12-20T02:00:00-05:00",
+      "venue": "Blu Cafe Orlando",
+      "area": "Ocoee",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/chutney-soca-parang-back-in-times-party-tickets-2005675731103",
+      "source": "Eventbrite"
     },
     {
       "id": "marvin-s-room-the-ultimate-r-b-experience-2026-12-19-the-beacham",
@@ -599,17 +574,6 @@
       "source": "DICE"
     },
     {
-      "id": "out-of-the-weeds-save-10-hours-a-week-with-ai-online-2026-12-21-online",
-      "title": "Out of the Weeds: Save 10 Hours a Week with AI [ONLINE]",
-      "category": "business",
-      "start": "2026-12-21T12:00:00-05:00",
-      "venue": "Online",
-      "area": "Online (The AI Launchpad, Orlando)",
-      "price": "See link",
-      "url": "https://www.meetup.com/the-ai-launchpad/",
-      "source": "Meetup"
-    },
-    {
       "id": "orlandopreneur-monthly-startup-happy-hour-2026-12-21-debonair",
       "title": "OrlandoPreneur Monthly Startup Happy Hour",
       "category": "business",
@@ -761,6 +725,18 @@
       "source": "Meetup"
     },
     {
+      "id": "look-for-clients-in-2027-four-steps-to-follow-2026-12-22-online",
+      "title": "Look for Clients in 2027: Four Steps to Follow [ONLINE]",
+      "category": "business",
+      "start": "2026-12-22T15:00:00-05:00",
+      "end": "2026-12-22T15:35:00-05:00",
+      "venue": "Online",
+      "area": "Online (Orlando)",
+      "price": "Free",
+      "url": "https://www.meetup.com/the-ai-launchpad/",
+      "source": "Meetup"
+    },
+    {
       "id": "staffdna-cure-bowl-2026-12-22-acrisure-bounce-house",
       "title": "StaffDNA Cure Bowl: Toledo vs. Georgia Southern",
       "category": "fun",
@@ -909,6 +885,18 @@
       "area": "Ocoee",
       "price": "Free",
       "url": "https://www.meetup.com/meetup-group-udsnxyci/events/",
+      "source": "Meetup"
+    },
+    {
+      "id": "social-video-for-local-businesses-edit-faster-with-claude-2026-12-23-online",
+      "title": "Social Video for Local Businesses: Edit Faster with Claude [ONLINE]",
+      "category": "business",
+      "start": "2026-12-23T15:00:00-05:00",
+      "end": "2026-12-23T15:45:00-05:00",
+      "venue": "Online",
+      "area": "Online (Orlando)",
+      "price": "Free",
+      "url": "https://www.meetup.com/the-ai-launchpad/",
       "source": "Meetup"
     },
     {
@@ -1299,6 +1287,30 @@
       "source": "HappeningNext"
     },
     {
+      "id": "put-your-business-online-with-ai-a-live-build-2026-12-29-online",
+      "title": "Put Your Business Online with AI: A Live Build [ONLINE]",
+      "category": "business",
+      "start": "2026-12-29T12:00:00-05:00",
+      "end": "2026-12-29T12:45:00-05:00",
+      "venue": "Online",
+      "area": "Online (Orlando)",
+      "price": "Free",
+      "url": "https://www.meetup.com/the-ai-launchpad/",
+      "source": "Meetup"
+    },
+    {
+      "id": "free-workshop-2027-vision-boards-2026-12-29-charter-research",
+      "title": "Free Workshop: 2027 Vision Boards",
+      "category": "business",
+      "start": "2026-12-29T15:00:00-05:00",
+      "end": "2026-12-29T16:00:00-05:00",
+      "venue": "Charter Research, 1724 N Mills Ave Suite 200",
+      "area": "Mills 50",
+      "price": "Free",
+      "url": "https://www.eventbrite.com/e/free-workshop-2027-vision-boards-tickets-2005633433590",
+      "source": "Eventbrite"
+    },
+    {
       "id": "dazzling-nights-2026-12-29-harry-p-leu-gardens",
       "title": "Dazzling Nights",
       "category": "fun",
@@ -1415,6 +1427,18 @@
       "source": "Meetup"
     },
     {
+      "id": "short-form-video-in-2027-use-claude-to-edit-and-repurpose-2026-12-30-online",
+      "title": "Short-Form Video in 2027: Use Claude to Edit and Repurpose [ONLINE]",
+      "category": "business",
+      "start": "2026-12-30T15:00:00-05:00",
+      "end": "2026-12-30T15:45:00-05:00",
+      "venue": "Online",
+      "area": "Online (Orlando)",
+      "price": "Free",
+      "url": "https://www.meetup.com/the-ai-launchpad/",
+      "source": "Meetup"
+    },
+    {
       "id": "african-end-of-year-after-work-dinner-social-2026-12-30-beardall-senior-center",
       "title": "African End of Year After-Work Dinner Social",
       "category": "business",
@@ -1510,6 +1534,19 @@
       "source": "101one WJRR"
     },
     {
+      "id": "new-years-eve-2027-at-savoy-orlando-2026-12-31-savoy-orlando",
+      "title": "New Year's Eve 2027 at Savoy Orlando",
+      "category": "fun",
+      "start": "2026-12-31T20:00:00-05:00",
+      "end": "2027-01-01T03:00:00-05:00",
+      "venue": "Savoy Orlando, 1913 N Orange Ave",
+      "area": "Ivanhoe Village",
+      "price": "$15+",
+      "url": "https://www.savoyorlando.com/pages/events/new-years-eve-at-savoy-2027",
+      "image": "https://www.savoyorlando.com/cdn/shop/files/Screenshot_2026-03-11_at_9.03.20_PM.png?v=1773278071",
+      "source": "Savoy Orlando"
+    },
+    {
       "id": "new-years-eve-at-encore-studio-76-2026-12-31-encore-clubhouse",
       "title": "New Year's Eve at Encore: Studio 76",
       "category": "fun",
@@ -1593,6 +1630,17 @@
       "source": "Eventbrite"
     },
     {
+      "id": "dj-bmf-2027-01-01-lil-indies-1036-n-mills-ave",
+      "title": "DJ BMF",
+      "category": "fun",
+      "start": "2027-01-01T22:00:00-05:00",
+      "venue": "Lil' Indies, 1036 N Mills Ave",
+      "area": "Mills 50",
+      "price": "See link",
+      "url": "https://www.jambase.com/show/dj-bmf-lil-indies-20270101",
+      "source": "JamBase"
+    },
+    {
       "id": "famous-fridays-welcome-to-2k27-edition-2027-01-01-cosmo-downtown",
       "title": "Famous Fridays - Welcome to 2K27 Edition",
       "category": "fun",
@@ -1617,15 +1665,16 @@
       "source": "Eventbrite"
     },
     {
-      "id": "dj-bmf-2027-01-01-lil-indies-1036-n-mills-ave",
-      "title": "DJ BMF",
-      "category": "fun",
-      "start": "2027-01-01T22:00:00-05:00",
-      "venue": "Lil' Indies, 1036 N Mills Ave",
-      "area": "Mills 50",
+      "id": "podcast-to-cash-tour-orlando-2027-01-02-tin-roof-orlando",
+      "title": "Podcast To Cash Tour (Orlando)",
+      "category": "business",
+      "start": "2027-01-02T10:00:00-05:00",
+      "end": "2027-01-02T16:00:00-05:00",
+      "venue": "Tin Roof Orlando",
+      "area": "I-Drive",
       "price": "See link",
-      "url": "https://www.jambase.com/show/dj-bmf-lil-indies-20270101",
-      "source": "JamBase"
+      "url": "https://www.eventbrite.com/e/podcast-to-cash-tour-orlando-tickets-1977769818768",
+      "source": "Eventbrite"
     }
   ]
 }
