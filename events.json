@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T14:17:00-05:00",
+  "updated": "2026-12-17T20:12:00-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -38,43 +38,6 @@
       "source": "Orlando Ballet"
     },
     {
-      "id": "is-your-business-ready-for-ai-free-marketing-workshop-for-small-business-2026-12-17-online",
-      "title": "Is Your Business Ready for AI? Free Marketing Workshop for Small Business",
-      "category": "business",
-      "start": "2026-12-17T15:00:00-05:00",
-      "end": "2026-12-17T16:00:00-05:00",
-      "venue": "Online",
-      "area": "Online",
-      "price": "Free",
-      "url": "https://www.eventbrite.com/e/is-your-business-ready-for-ai-free-marketing-workshop-for-small-business-tickets-2005911126176",
-      "source": "Eventbrite"
-    },
-    {
-      "id": "irl-the-year-end-issue-the-great-exchange-2026-12-17-winter-park-chamber-of-commerce",
-      "title": "IRL: The Year-End Issue, The Great Exchange",
-      "category": "business",
-      "start": "2026-12-17T15:30:00-05:00",
-      "end": "2026-12-17T17:00:00-05:00",
-      "venue": "Winter Park Chamber of Commerce",
-      "area": "Winter Park",
-      "price": "Free",
-      "url": "https://business.winterpark.org/events/details/irl-the-year-end-issue-the-great-exchange-5058175",
-      "image": "https://chambermaster.blob.core.windows.net/images/events/3221/5058175/EventSNPImage_WPP%20IRL%20with%20Sponsor.png",
-      "source": "Winter Park Chamber of Commerce"
-    },
-    {
-      "id": "brindis-navideno-de-inversionistas-2026-12-17-queen-homes-1743-park-center-dr-suite-201",
-      "title": "Brindis Navideño de Inversionistas",
-      "category": "business",
-      "start": "2026-12-17T17:00:00-05:00",
-      "end": "2026-12-17T20:00:00-05:00",
-      "venue": "Queen Homes, 1743 Park Center Dr Suite 201",
-      "area": "Orlando",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/brindis-navideno-de-inversionistas-tickets-2005428446468",
-      "source": "Eventbrite"
-    },
-    {
       "id": "merry-market-2026-12-17-lake-eola-park",
       "title": "Merry Market",
       "category": "fun",
@@ -85,19 +48,6 @@
       "price": "Free",
       "url": "https://www.orlando.gov/Events/Merry-Market-2026",
       "source": "City of Orlando"
-    },
-    {
-      "title": "Orlando Entrepreneurs Networking Mixer",
-      "category": "business",
-      "start": "2026-12-17T18:00:00-05:00",
-      "end": "2026-12-17T20:00:00-05:00",
-      "venue": "189 S Orange Ave",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.meetup.com/meetup-group-udsnxyci/events/rprjcvyjcqbwb/",
-      "image": "https://secure.meetupstatic.com/photos/event/9/8/4/6/600_532598982.jpeg",
-      "source": "Meetup",
-      "id": "orlando-entrepreneurs-networking-mixer-2026-12-17-189-s-orange-ave"
     },
     {
       "id": "faithtech-orlando-december-meetup-2026-12-17-ucf-bip",
@@ -241,6 +191,29 @@
       "source": "Dr. Phillips Chamber of Commerce"
     },
     {
+      "id": "wall-street-plaza-rolling-2026-12-18-wall-street-plaza",
+      "title": "Wall Street Plaza Rolling",
+      "category": "fun",
+      "start": "2026-12-18T16:00:00-05:00",
+      "end": "2026-12-18T23:59:00-05:00",
+      "venue": "Wall Street Plaza",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.orlando.gov/Events/Wall-Street-Rolling-2027",
+      "source": "City of Orlando"
+    },
+    {
+      "id": "ai-social-orlando-python-2026-12-18-grape-and-the-grain",
+      "title": "AI Social",
+      "category": "business",
+      "start": "2026-12-18T18:00:00-05:00",
+      "venue": "Grape and the Grain Wine Bar, 1110 Virginia Dr",
+      "area": "Mills 50",
+      "price": "See link",
+      "url": "https://www.meetup.com/orlandopy/events/",
+      "source": "Meetup"
+    },
+    {
       "id": "leo-aether-band-dtolive-2026-12-18-lake-eola-amphitheater",
       "title": "The Leo Aether Band - DTOLive!",
       "category": "fun",
@@ -368,18 +341,6 @@
       "source": "Orlando Show Guide"
     },
     {
-      "id": "orlando-renaissance-festival-2026-2026-12-19-southport-community-park",
-      "title": "Orlando Renaissance Festival 2026",
-      "category": "fun",
-      "start": "2026-12-19T10:00:00-05:00",
-      "end": "2026-12-19T17:30:00-05:00",
-      "venue": "Southport Community Park",
-      "area": "Southeast Orlando",
-      "price": "$25 adults, $18 ages 3-12",
-      "url": "https://www.orlando.gov/Events/Orlando-Renaissance-Festival-2026",
-      "source": "City of Orlando"
-    },
-    {
       "id": "holiday-market-2026-12-19-gatsbys-house-of-wellness",
       "title": "Holiday Market",
       "category": "fun",
@@ -390,6 +351,18 @@
       "price": "See link",
       "url": "https://www.eventbrite.com/e/holiday-market-tickets-2006014699968",
       "source": "Eventbrite"
+    },
+    {
+      "id": "orlando-renaissance-festival-2026-2026-12-19-southport-community-park",
+      "title": "Orlando Renaissance Festival 2026",
+      "category": "fun",
+      "start": "2026-12-19T10:00:00-05:00",
+      "end": "2026-12-19T17:30:00-05:00",
+      "venue": "Southport Community Park",
+      "area": "Southeast Orlando",
+      "price": "$25 adults, $18 ages 3-12",
+      "url": "https://www.orlando.gov/Events/Orlando-Renaissance-Festival-2026",
+      "source": "City of Orlando"
     },
     {
       "id": "kingdom-creations-christmas-festival-market-2026-12-19-nona-adventure-park",
@@ -832,6 +805,18 @@
       "source": "Meetup"
     },
     {
+      "id": "launch-increase-deal-flow-business-using-ai-2026-12-21-online",
+      "title": "Special Event: Launch Increase your Deal Flow & Business Using AI",
+      "category": "business",
+      "start": "2026-12-21T20:35:00-05:00",
+      "venue": "Online",
+      "area": "Online (Orlando)",
+      "price": "See link",
+      "url": "https://www.meetup.com/real-estate-wealth-institute-orlando/events/317598977/",
+      "image": "https://secure.meetupstatic.com/photos/event/3/a/7/3/600_537314963.jpeg",
+      "source": "Meetup"
+    },
+    {
       "id": "using-media-and-ai-literacy-tools-2026-12-22-south-trail-branch-library",
       "title": "Using Media & AI Literacy Tools",
       "category": "business",
@@ -1017,6 +1002,18 @@
       "price": "See link",
       "url": "https://www.eventbrite.com/e/orlando-tech-lunch-tickets-1991804590147",
       "source": "Eventbrite"
+    },
+    {
+      "id": "lensz-coaching-lunch-and-learn-2026-12-23-rusteak-ocoee",
+      "title": "Lensz Coaching Lunch and Learn: Thinking Into Results",
+      "category": "business",
+      "start": "2026-12-23T12:30:00-05:00",
+      "end": "2026-12-23T13:30:00-05:00",
+      "venue": "Rusteak Ocoee, 1681 Amazing Way",
+      "area": "Ocoee",
+      "price": "Free",
+      "url": "https://www.meetup.com/meetup-group-udsnxyci/events/",
+      "source": "Meetup"
     },
     {
       "id": "asian-lantern-festival-into-the-wild-santa-nights-2026-12-23-central-florida-zoo",
@@ -1406,6 +1403,17 @@
       "source": "HappeningNext"
     },
     {
+      "id": "dazzling-nights-2026-12-29-harry-p-leu-gardens",
+      "title": "Dazzling Nights",
+      "category": "fun",
+      "start": "2026-12-29T17:30:00-05:00",
+      "venue": "Harry P. Leu Gardens",
+      "area": "Orlando",
+      "price": "See link",
+      "url": "https://eventguide.com/orlando/days/2026/12/29.htm",
+      "source": "EventGuide"
+    },
+    {
       "id": "pop-tarts-bowl-oklahoma-state-vs-clemson-2026-12-29-camping-world-stadium",
       "title": "Pop-Tarts Bowl: Oklahoma State vs. Clemson",
       "category": "fun",
@@ -1416,17 +1424,6 @@
       "url": "https://www.campingworldstadium.com/events/detail/pop-tarts-bowl-2026",
       "image": "https://www.campingworldstadium.com/assets/img/IMG_6892-a147e8c975.jpeg",
       "source": "Camping World Stadium"
-    },
-    {
-      "id": "dazzling-nights-2026-12-29-harry-p-leu-gardens",
-      "title": "Dazzling Nights",
-      "category": "fun",
-      "start": "2026-12-29T17:30:00-05:00",
-      "venue": "Harry P. Leu Gardens",
-      "area": "Orlando",
-      "price": "See link",
-      "url": "https://eventguide.com/orlando/days/2026/12/29.htm",
-      "source": "EventGuide"
     },
     {
       "id": "asian-lantern-festival-into-the-wild-festival-nights-2026-12-29-central-florida-zoo",
@@ -1453,17 +1450,6 @@
       "source": "Eventbrite"
     },
     {
-      "id": "orlando-solar-bears-vs-florida-everblades-2026-12-29-kia-center",
-      "title": "Orlando Solar Bears vs. Florida Everblades",
-      "category": "fun",
-      "start": "2026-12-29T19:00:00-05:00",
-      "venue": "Kia Center",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://orlandoirl.com/events/orlando-solar-bears-vs-florida-everblades-2026-12-29",
-      "source": "OrlandoIRL"
-    },
-    {
       "id": "hannah-stokes-band-2026-12-29-judson-s-live-at-dr-phillips-center",
       "title": "Hannah Stokes Band",
       "category": "fun",
@@ -1472,6 +1458,17 @@
       "area": "Downtown Orlando",
       "price": "See link",
       "url": "https://orlandoirl.com/events/dpc-hannah-stokes-2026",
+      "source": "OrlandoIRL"
+    },
+    {
+      "id": "orlando-solar-bears-vs-florida-everblades-2026-12-29-kia-center",
+      "title": "Orlando Solar Bears vs. Florida Everblades",
+      "category": "fun",
+      "start": "2026-12-29T19:00:00-05:00",
+      "venue": "Kia Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://orlandoirl.com/events/orlando-solar-bears-vs-florida-everblades-2026-12-29",
       "source": "OrlandoIRL"
     },
     {
@@ -1545,6 +1542,17 @@
       "source": "Concert Addicts"
     },
     {
+      "id": "don-soledad-group-featuring-laura-pirela-2026-12-30-judson-s-live-at-dr-phillips-center",
+      "title": "Don Soledad Group featuring Laura Pirela",
+      "category": "fun",
+      "start": "2026-12-30T19:00:00-05:00",
+      "venue": "Judson's Live at Dr. Phillips Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://orlandoirl.com/events/dpc-don-soledad-group-2026",
+      "source": "OrlandoIRL"
+    },
+    {
       "id": "john-oliver-2026-12-30-walt-disney-theater-at-dr-phillips-center",
       "title": "John Oliver",
       "category": "fun",
@@ -1556,15 +1564,29 @@
       "source": "Dr. Phillips Center"
     },
     {
-      "id": "don-soledad-group-featuring-laura-pirela-2026-12-30-judson-s-live-at-dr-phillips-center",
-      "title": "Don Soledad Group featuring Laura Pirela",
-      "category": "fun",
+      "id": "makerfx-monthly-membership-meeting-2026-12-30-makerfx-makerspace",
+      "title": "MakerFX Monthly Membership Meeting",
+      "category": "business",
       "start": "2026-12-30T19:00:00-05:00",
-      "venue": "Judson's Live at Dr. Phillips Center",
-      "area": "Downtown Orlando",
+      "end": "2026-12-30T20:30:00-05:00",
+      "venue": "MakerFX Makerspace, 8600 Commodity Circle #158",
+      "area": "South Orlando",
       "price": "See link",
-      "url": "https://orlandoirl.com/events/dpc-don-soledad-group-2026",
-      "source": "OrlandoIRL"
+      "url": "https://www.meetup.com/makerfx/events/wfshvsyjcqbnc/",
+      "image": "https://secure.meetupstatic.com/photos/event/4/7/b/e/600_468858366.jpeg",
+      "source": "Meetup"
+    },
+    {
+      "id": "new-years-eve-2027-at-tin-roof-2026-12-31-tin-roof-orlando",
+      "title": "New Year's Eve 2027 at Tin Roof Orlando",
+      "category": "fun",
+      "start": "2026-12-31T18:00:00-05:00",
+      "end": "2026-12-31T23:45:00-05:00",
+      "venue": "Tin Roof Orlando, 8371 International Dr",
+      "area": "International Drive",
+      "price": "$10 GA / $25 Skip the Line",
+      "url": "https://iconparkorlando.com/events/tin-roof-new-years-eve-2027-at-tin-roof-in-orlando/",
+      "source": "ICON Park"
     },
     {
       "id": "nye-ice-masquerade-party-2026-12-31-icebar-orlando",
@@ -1592,6 +1614,19 @@
       "source": "101one WJRR"
     },
     {
+      "id": "new-years-eve-at-encore-studio-76-2026-12-31-encore-clubhouse",
+      "title": "New Year's Eve at Encore: Studio 76",
+      "category": "fun",
+      "start": "2026-12-31T20:00:00-05:00",
+      "end": "2027-01-01T00:30:00-05:00",
+      "venue": "Encore Clubhouse",
+      "area": "Kissimmee / Orlando",
+      "price": "From $79",
+      "url": "https://resortsbyspectrum.com/upcoming-events/encore-resort-new-year/",
+      "image": "https://resortsbyspectrum.com/wp-content/uploads/2026/10/encore-new-years-studio-76.jpg",
+      "source": "Spectrum Resort Orlando"
+    },
+    {
       "id": "blackout-nye-new-year-s-eve-with-dj-liza-rodriguez-2026-12-31-anthem-orlando",
       "title": "BLACKOUT NYE: New Year's Eve with DJ Liza Rodriguez",
       "category": "fun",
@@ -1602,6 +1637,18 @@
       "url": "https://artsinorlando.com/events/blackout-nye-new-years-eve-with-dj-liza-rodriguez-at-anthem-orlando/",
       "image": "https://artsinorlando.com/wp-content/uploads/2026/07/event-featured-blackout-nye-new-years-eve-with-dj-liza-rodriguez-at-anthem-orlando-1783123107-683x1024.jpeg",
       "source": "Arts in Orlando"
+    },
+    {
+      "id": "orlandos-premier-nye-celebration-mangos-2026-12-31-mangos-orlando",
+      "title": "Orlando's Premier NYE Celebration at Mango's – Turn Up 2027!",
+      "category": "fun",
+      "start": "2026-12-31T21:00:00-05:00",
+      "end": "2027-01-01T03:00:00-05:00",
+      "venue": "Mango's Tropical Cafe Orlando, 8126 International Dr",
+      "area": "International Drive",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/orlandos-premier-nye-celebration-at-mangos-turn-up-2027-tickets-2005733300294",
+      "source": "Eventbrite"
     }
   ]
 }
