@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T14:14:36-05:00",
+  "updated": "2026-12-18T20:16:28-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -59,18 +59,6 @@
       "price": "See link",
       "url": "https://www.meetup.com/orlandopy/events/",
       "source": "Meetup"
-    },
-    {
-      "id": "leo-aether-band-dtolive-2026-12-18-lake-eola-amphitheater",
-      "title": "The Leo Aether Band - DTOLive!",
-      "category": "fun",
-      "start": "2026-12-18T18:00:00-05:00",
-      "end": "2026-12-18T19:30:00-05:00",
-      "venue": "Lake Eola Amphitheater",
-      "area": "Downtown Orlando",
-      "price": "Free",
-      "url": "https://www.orlando.gov/Events/The-Leo-Aether-Band-DTOLive-Holiday",
-      "source": "City of Orlando"
     },
     {
       "id": "helen-55-doolittle-twin-rova-2026-12-18-the-conduit",
@@ -1674,6 +1662,41 @@
       "area": "I-Drive",
       "price": "See link",
       "url": "https://www.eventbrite.com/e/podcast-to-cash-tour-orlando-tickets-1977769818768",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "k-wave-festival-2027-01-02-avalon-park",
+      "title": "K-Wave Festival",
+      "category": "fun",
+      "start": "2027-01-02T11:00:00-05:00",
+      "end": "2027-01-02T21:00:00-05:00",
+      "venue": "3651 Avalon Park E Blvd",
+      "area": "Avalon Park",
+      "price": "Free",
+      "url": "https://www.eventbrite.com/e/k-wave-festival-tickets-2005732676428",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "ethos-citrus-bowl-oklahoma-vs-wisconsin-2027-01-02-camping-world-stadium",
+      "title": "Ethos Citrus Bowl: Oklahoma vs. Wisconsin",
+      "category": "fun",
+      "start": "2027-01-02T12:00:00-05:00",
+      "venue": "Camping World Stadium",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.campingworldstadium.com/events/detail/citrus-bowl-2026",
+      "source": "Camping World Stadium"
+    },
+    {
+      "id": "welcome-to-2k27-new-years-weekend-orlando-2027-01-02-cosmo-downtown",
+      "title": "WELCOME TO 2K27 – NEW YEAR'S WEEKEND ORLANDO",
+      "category": "fun",
+      "start": "2027-01-02T22:00:00-05:00",
+      "end": "2027-01-03T02:00:00-05:00",
+      "venue": "Cosmo Downtown",
+      "area": "Downtown Orlando",
+      "price": "Free before midnight with RSVP / See link",
+      "url": "https://www.eventbrite.com/e/welcome-to-2k27-new-years-weekend-orlando-tickets-2006475049887",
       "source": "Eventbrite"
     }
   ]
