@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T20:16:28-05:00",
+  "updated": "2026-12-19T08:14:34-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -36,144 +36,6 @@
       "price": "See link",
       "url": "https://www.orlandoballet.org/performances-events/the-nutcracker/",
       "source": "Orlando Ballet"
-    },
-    {
-      "id": "wall-street-plaza-rolling-2026-12-18-wall-street-plaza",
-      "title": "Wall Street Plaza Rolling",
-      "category": "fun",
-      "start": "2026-12-18T16:00:00-05:00",
-      "end": "2026-12-18T23:59:00-05:00",
-      "venue": "Wall Street Plaza",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.orlando.gov/Events/Wall-Street-Rolling-2027",
-      "source": "City of Orlando"
-    },
-    {
-      "id": "ai-social-orlando-python-2026-12-18-grape-and-the-grain",
-      "title": "AI Social",
-      "category": "business",
-      "start": "2026-12-18T18:00:00-05:00",
-      "venue": "Grape and the Grain Wine Bar, 1110 Virginia Dr",
-      "area": "Mills 50",
-      "price": "See link",
-      "url": "https://www.meetup.com/orlandopy/events/",
-      "source": "Meetup"
-    },
-    {
-      "id": "helen-55-doolittle-twin-rova-2026-12-18-the-conduit",
-      "title": "Helen 55, Doolittle, and Twin Rova",
-      "category": "fun",
-      "start": "2026-12-18T19:00:00-05:00",
-      "venue": "The Conduit",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.livenation.com/event/rZ7HnEZ1AfuU4V/helen-55-letters-to-part-and-doolittle-in-orlando",
-      "source": "Live Nation"
-    },
-    {
-      "id": "jess-hilarious-2026-12-18-funny-bone-comedy-club",
-      "title": "Jess Hilarious",
-      "category": "fun",
-      "start": "2026-12-18T19:00:00-05:00",
-      "venue": "Funny Bone Comedy Club",
-      "area": "Orlando (I-Drive area)",
-      "price": "See link",
-      "url": "https://orlandoshowguide.com/calendar/2026-12/",
-      "source": "Orlando Show Guide"
-    },
-    {
-      "id": "networking-karaoke-with-andy-2026-12-18-deltona",
-      "title": "Networking Karaoke with Andy: Jingle, Mingle & Network",
-      "category": "business",
-      "start": "2026-12-18T19:00:00-05:00",
-      "end": "2026-12-18T21:00:00-05:00",
-      "venue": "1049 E Normandy Blvd",
-      "area": "Deltona",
-      "price": "Free",
-      "url": "https://ma.to/event/networking-karaoke-with-andy-18-dec-2026",
-      "source": "MATO"
-    },
-    {
-      "id": "a-tremonti-christmas-tremonti-sings-sinatra-2026-12-18-walt-disney-theater-at-dr-phillips-center",
-      "title": "A Tremonti Christmas: Tremonti Sings Sinatra",
-      "category": "fun",
-      "start": "2026-12-18T20:00:00-05:00",
-      "venue": "Walt Disney Theater at Dr. Phillips Center",
-      "area": "Downtown Orlando",
-      "price": "$46.91–$265.21",
-      "url": "https://orlandocitizen.com/tremonti-sings-sinatra-orlando-december-18/",
-      "source": "Orlando Citizen"
-    },
-    {
-      "id": "david-bisbal-tour-eternos-2026-12-18-hard-rock-live",
-      "title": "David Bisbal - Tour Eternos 2026",
-      "category": "fun",
-      "start": "2026-12-18T20:00:00-05:00",
-      "end": "2026-12-18T22:00:00-05:00",
-      "venue": "Hard Rock Live Orlando",
-      "area": "Universal Orlando",
-      "price": "$59.50–$129.50",
-      "url": "https://www.livenation.com/event/17FOv0G65l6e4js/david-bisbal-tour-eternos-2026",
-      "source": "Live Nation"
-    },
-    {
-      "id": "sass-band-dtolive-2026-12-18-lake-eola-amphitheater",
-      "title": "Sass Band - DTOLive!",
-      "category": "fun",
-      "start": "2026-12-18T20:00:00-05:00",
-      "end": "2026-12-18T21:30:00-05:00",
-      "venue": "Lake Eola Amphitheater",
-      "area": "Downtown Orlando",
-      "price": "Free",
-      "url": "https://www.orlando.gov/Events/Sass-Band-DTOLive-Holiday",
-      "source": "City of Orlando"
-    },
-    {
-      "id": "2000s-rave-2026-12-18-the-beacham",
-      "title": "2000's Rave",
-      "category": "fun",
-      "start": "2026-12-18T21:00:00-05:00",
-      "venue": "The Beacham",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.tkx.events/events/2000s-rave-2026-12-18",
-      "source": "TKX"
-    },
-    {
-      "id": "snow-in-the-basement-2026-12-18-luna-bar",
-      "title": "Basement Party Series Presents \"Snow In The Basement\"",
-      "category": "fun",
-      "start": "2026-12-18T21:00:00-05:00",
-      "end": "2026-12-19T02:00:00-05:00",
-      "venue": "Luna Bar",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/basement-party-series-presents-snow-in-the-basement-tickets-2005408218967",
-      "source": "Eventbrite"
-    },
-    {
-      "id": "ugly-sweater-party-2026-12-18-paddywagon-lake-buena-vista",
-      "title": "Ugly Sweater Party",
-      "category": "fun",
-      "start": "2026-12-18T21:00:00-05:00",
-      "venue": "Paddywagon Irish Pub Lake Buena Vista",
-      "area": "Lake Buena Vista",
-      "price": "See link",
-      "url": "https://paddywagonorlando.com/ugly-sweater-party-lbv-2026/",
-      "image": "https://paddywagonorlando.com/wp-content/uploads/2026/11/ugly-sweater-party-lbv-2026.jpg",
-      "source": "Paddywagon Orlando"
-    },
-    {
-      "id": "krewella-2026-12-18-celine-orlando",
-      "title": "Krewella",
-      "category": "fun",
-      "start": "2026-12-18T22:00:00-05:00",
-      "venue": "Celine Orlando",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://orlandoshowguide.com/calendar/2026-12/",
-      "source": "Orlando Show Guide"
     },
     {
       "id": "holiday-market-2026-12-19-gatsbys-house-of-wellness",
@@ -364,18 +226,6 @@
       "source": "Eventbrite"
     },
     {
-      "id": "relish-saturday-night-ages-25-39-orlando-s-elevated-dating-experience-2026-12-19-wxyz-bar-at-aloft-hotel-orlando",
-      "title": "Relish Saturday Night Ages 25-39: Orlando's Elevated Dating Experience",
-      "category": "fun",
-      "start": "2026-12-19T19:00:00-05:00",
-      "end": "2026-12-19T21:00:00-05:00",
-      "venue": "WXYZ Bar at Aloft Hotel Orlando",
-      "area": "Orlando",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/relishsaturday-night-ages-25-39-orlandos-elevated-dating-experience-tickets-2005209912828",
-      "source": "Eventbrite"
-    },
-    {
       "id": "stefano-2026-12-19-judson-s-live-at-dr-phillips-center",
       "title": "Stefano",
       "category": "fun",
@@ -419,6 +269,17 @@
       "area": "Downtown Orlando",
       "price": "See link",
       "url": "https://www.eventbrite.com/e/marvins-room-the-ultimate-rb-experience-tickets-1998134037695",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "one-more-drink-holiday-party-debonair-2026-12-19-debonair-supper-club",
+      "title": "One More Drink Holiday Party at Debonair Supper Club",
+      "category": "fun",
+      "start": "2026-12-19T21:30:00-05:00",
+      "venue": "Debonair Supper Club, 183 S Orange Ave",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/one-more-drink-holiday-party-host-attorney-greg-francis-at-debonair-tickets-2005103932839",
       "source": "Eventbrite"
     },
     {
@@ -806,6 +667,18 @@
       "source": "Will's Pub"
     },
     {
+      "id": "networking-and-new-connections-2026-12-22-online",
+      "title": "Networking and New Connections",
+      "category": "business",
+      "start": "2026-12-22T19:00:00-05:00",
+      "venue": "Online",
+      "area": "Orlando (Online)",
+      "price": "See link",
+      "url": "https://www.meetup.com/networking-with-the-right-ones/events/317756626/",
+      "image": "https://secure.meetupstatic.com/photos/event/3/3/0/5/600_537493061.jpeg",
+      "source": "Meetup"
+    },
+    {
       "id": "christmas-with-soul-2026-12-22-wayne-densch-performing-arts-center",
       "title": "Christmas with Soul",
       "category": "fun",
@@ -1166,6 +1039,19 @@
       "url": "https://bungalower.com/events/group-sing-a-long-live-sunday-funday-at-anthem-orl-81dc1302/",
       "image": "https://anthemorlando.com/wp-content/uploads/2026/09/group-sing-a-long-live-sunday-funday-anthem-orlando-12-27-2026.jpeg",
       "source": "Bungalower"
+    },
+    {
+      "id": "tech-careers-skill-share-game-night-2026-12-27-ten10-brewing-company",
+      "title": "Tech Careers Skill Share & Game Night @ Ten10 Brewing Company",
+      "category": "business",
+      "start": "2026-12-27T16:00:00-05:00",
+      "end": "2026-12-27T18:00:00-05:00",
+      "venue": "Ten10 Brewing Company, 1010 Virginia Dr",
+      "area": "Orlando (Mills 50 / Ivanhoe Village)",
+      "price": "See link",
+      "url": "https://www.meetup.com/the-world-might-be-ending-but-lets-have-fun-anyway-optimis/events/317706649/",
+      "image": "https://secure.meetupstatic.com/photos/event/1/6/4/b/600_537005707.jpeg",
+      "source": "Meetup"
     },
     {
       "id": "asian-lantern-festival-into-the-wild-festival-nights-2026-12-27-central-florida-zoo",
@@ -1677,6 +1563,18 @@
       "source": "Eventbrite"
     },
     {
+      "id": "canva-projects-ai-tools-2027-01-02-south-creek-branch-library",
+      "title": "Canva Projects - AI Tools",
+      "category": "business",
+      "start": "2027-01-02T11:45:00-05:00",
+      "end": "2027-01-02T12:45:00-05:00",
+      "venue": "South Creek Branch Library",
+      "area": "South Orlando",
+      "price": "See link",
+      "url": "https://www.orlandoaievents.com/events/canva-projects-ai-tools-orl-ai-051",
+      "source": "Orlando AI Events"
+    },
+    {
       "id": "ethos-citrus-bowl-oklahoma-vs-wisconsin-2027-01-02-camping-world-stadium",
       "title": "Ethos Citrus Bowl: Oklahoma vs. Wisconsin",
       "category": "fun",
@@ -1686,6 +1584,19 @@
       "price": "See link",
       "url": "https://www.campingworldstadium.com/events/detail/citrus-bowl-2026",
       "source": "Camping World Stadium"
+    },
+    {
+      "id": "mersiv-at-the-vanguard-2027-01-02-the-vanguard",
+      "title": "Mersiv",
+      "category": "fun",
+      "start": "2027-01-02T22:00:00-05:00",
+      "end": "2027-01-03T02:30:00-05:00",
+      "venue": "The Vanguard, 578 N Orange Ave",
+      "area": "Downtown Orlando",
+      "price": "$29.99-$64.99",
+      "url": "https://thevanguard.live/event/mersiv-at-the-vanguard-2004911197362",
+      "image": "https://cdn.prod.website-files.com/5e334f1f73464275631ebcd7/6b258ae7c85f416e84a21409_https%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1200053735%252F2919243488831%252F1%252Foriginal.jpeg",
+      "source": "The Vanguard"
     },
     {
       "id": "welcome-to-2k27-new-years-weekend-orlando-2027-01-02-cosmo-downtown",
