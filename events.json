@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T08:14:34-05:00",
+  "updated": "2026-12-19T14:10:21-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -36,18 +36,6 @@
       "price": "See link",
       "url": "https://www.orlandoballet.org/performances-events/the-nutcracker/",
       "source": "Orlando Ballet"
-    },
-    {
-      "id": "holiday-market-2026-12-19-gatsbys-house-of-wellness",
-      "title": "Holiday Market",
-      "category": "fun",
-      "start": "2026-12-19T10:00:00-05:00",
-      "end": "2026-12-19T14:00:00-05:00",
-      "venue": "Gatsbys House of Wellness",
-      "area": "Orlando (32837)",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/holiday-market-tickets-2006014699968",
-      "source": "Eventbrite"
     },
     {
       "id": "orlando-renaissance-festival-2026-2026-12-19-southport-community-park",
@@ -1371,6 +1359,17 @@
       "source": "Meetup"
     },
     {
+      "id": "ball-drop-soiree-at-ivanhoe-park-brewing-2026-12-31-ivanhoe-park-brewing-co",
+      "title": "Ball Drop Soirée at Ivanhoe Park Brewing",
+      "category": "fun",
+      "start": "2026-12-31T18:00:00-05:00",
+      "venue": "Ivanhoe Park Brewing Co.",
+      "area": "Ivanhoe Village",
+      "price": "See link",
+      "url": "https://bungalower.com/events/ball-drop-soiree-at-ivanhoe-park-brewing-dad257e6/",
+      "source": "Bungalower"
+    },
+    {
       "id": "new-years-eve-2027-at-tin-roof-2026-12-31-tin-roof-orlando",
       "title": "New Year's Eve 2027 at Tin Roof Orlando",
       "category": "fun",
@@ -1434,6 +1433,50 @@
       "source": "Spectrum Resort Orlando"
     },
     {
+      "id": "nye-at-thornton-park-2027-2026-12-31-the-abbey",
+      "title": "NYE at Thornton Park 2027",
+      "category": "fun",
+      "start": "2026-12-31T20:00:00-05:00",
+      "venue": "The Abbey",
+      "area": "Downtown Orlando",
+      "price": "$30–$40",
+      "url": "https://bungalower.com/events/nye-at-the-abbey-2027-b562d11c/",
+      "source": "Bungalower"
+    },
+    {
+      "id": "thornton-park-new-years-eve-party-2026-12-31-east-washington-street-thornton-park",
+      "title": "Thornton Park New Year's Eve Party",
+      "category": "fun",
+      "start": "2026-12-31T20:00:00-05:00",
+      "venue": "East Washington Street – Thornton Park",
+      "area": "Thornton Park",
+      "price": "From $40",
+      "url": "https://bungalower.com/events/thornton-park-new-year-s-eve-party-ebc7b915/",
+      "source": "Bungalower"
+    },
+    {
+      "id": "nye-2027-at-tori-tori-2026-12-31-tori-tori",
+      "title": "NYE 2027 at Tori Tori",
+      "category": "fun",
+      "start": "2026-12-31T20:30:00-05:00",
+      "venue": "Tori Tori",
+      "area": "Mills 50",
+      "price": "$130–$190",
+      "url": "https://bungalower.com/events/nye-2027-at-tori-tori/",
+      "source": "Bungalower"
+    },
+    {
+      "id": "a-proper-new-years-eve-2026-12-31-proper-orlando",
+      "title": "A Proper New Years Eve",
+      "category": "fun",
+      "start": "2026-12-31T21:00:00-05:00",
+      "venue": "Proper Orlando",
+      "area": "Downtown Orlando",
+      "price": "$0–$108.55",
+      "url": "https://bungalower.com/events/a-proper-new-years-eve-3ec676ab/",
+      "source": "Bungalower"
+    },
+    {
       "id": "blackout-nye-new-year-s-eve-with-dj-liza-rodriguez-2026-12-31-anthem-orlando",
       "title": "BLACKOUT NYE: New Year's Eve with DJ Liza Rodriguez",
       "category": "fun",
@@ -1444,6 +1487,39 @@
       "url": "https://artsinorlando.com/events/blackout-nye-new-years-eve-with-dj-liza-rodriguez-at-anthem-orlando/",
       "image": "https://artsinorlando.com/wp-content/uploads/2026/07/event-featured-blackout-nye-new-years-eve-with-dj-liza-rodriguez-at-anthem-orlando-1783123107-683x1024.jpeg",
       "source": "Arts in Orlando"
+    },
+    {
+      "id": "gimme-gimme-disco-nye-celebration-2026-12-31-conduit",
+      "title": "Gimme Gimme Disco (NYE Celebration)",
+      "category": "fun",
+      "start": "2026-12-31T21:00:00-05:00",
+      "venue": "Conduit",
+      "area": "Winter Park",
+      "price": "See link",
+      "url": "https://bungalower.com/events/gimme-gimme-disco-nye-celebtration-769b9823/",
+      "source": "Bungalower"
+    },
+    {
+      "id": "new-years-eve-block-party-at-wall-street-plaza-2026-12-31-wall-street-plaza",
+      "title": "New Year's Eve Block Party at Wall Street Plaza",
+      "category": "fun",
+      "start": "2026-12-31T21:00:00-05:00",
+      "venue": "Wall Street Plaza",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://bungalower.com/events/new-year-s-eve-block-party-at-wall-street-plaza-464e5af2/",
+      "source": "Bungalower"
+    },
+    {
+      "id": "new-years-eve-party-at-the-museum-2026-12-31-orlando-museum-of-art",
+      "title": "New Years Eve Party at the Museum",
+      "category": "fun",
+      "start": "2026-12-31T21:00:00-05:00",
+      "venue": "Orlando Museum of Art",
+      "area": "Ivanhoe Village",
+      "price": "See link",
+      "url": "https://bungalower.com/events/new-years-eve-party-at-the-museum-a10040c6/",
+      "source": "Bungalower"
     },
     {
       "id": "orlandos-premier-nye-celebration-mangos-2026-12-31-mangos-orlando",
@@ -1458,6 +1534,50 @@
       "source": "Eventbrite"
     },
     {
+      "id": "new-years-eve-at-the-ren-the-capitol-party-2026-12-31-the-renaissance-theatre",
+      "title": "New Year's Eve at The Ren: The Capitol Party",
+      "category": "fun",
+      "start": "2026-12-31T21:30:00-05:00",
+      "venue": "The Renaissance Theatre",
+      "area": "Ivanhoe Village",
+      "price": "From $50",
+      "url": "https://bungalower.com/events/new-year-s-eve-at-the-ren-the-capitol-party-2de2e53b/",
+      "source": "Bungalower"
+    },
+    {
+      "id": "3ballmty-at-the-vanguard-nye-2026-12-31-the-vanguard",
+      "title": "3BallMTY At The Vanguard NYE",
+      "category": "fun",
+      "start": "2026-12-31T22:00:00-05:00",
+      "venue": "The Vanguard",
+      "area": "Downtown Orlando",
+      "price": "$46.51",
+      "url": "https://bungalower.com/events/3ballmty-at-the-vanguard-nye-025f1dd9/",
+      "source": "Bungalower"
+    },
+    {
+      "id": "dj-bmfs-bad-muthafinkin-new-years-eve-2026-12-31-lil-indies",
+      "title": "DJ BMF's Bad Muthafinkin' New Years Eve",
+      "category": "fun",
+      "start": "2026-12-31T22:00:00-05:00",
+      "venue": "Lil' Indies",
+      "area": "Mills 50",
+      "price": "See link",
+      "url": "https://bungalower.com/events/dj-bmf-s-bad-muthafinkin-new-years-eve-5cf312ba/",
+      "source": "Bungalower"
+    },
+    {
+      "id": "tobehonest-at-celine-orlando-rooftop-nye-2026-12-31-celine-orlando",
+      "title": "TOBEHONEST @ Celine Orlando Rooftop on New Years Eve",
+      "category": "fun",
+      "start": "2026-12-31T22:00:00-05:00",
+      "venue": "Celine Orlando",
+      "area": "Downtown Orlando",
+      "price": "$0–$82.98",
+      "url": "https://bungalower.com/events/tobehonest-celine-orlando-on-new-years-eve-de0ca63b/",
+      "source": "Bungalower"
+    },
+    {
       "id": "eternal-nye-afters-night-2-2027-01-01-orlando-amphitheater",
       "title": "Eternal NYE - AFTERS - Night 2",
       "category": "fun",
@@ -1467,6 +1587,17 @@
       "price": "See link",
       "url": "https://orlandoshowguide.com/calendar/2027-01/",
       "source": "Orlando Show Guide"
+    },
+    {
+      "id": "tke-x-celine-presents-new-years-day-fitness-rave-2027-01-01-celine-orlando",
+      "title": "TKE x CELINE Presents: New Year's Day Fitness Rave",
+      "category": "fun",
+      "start": "2027-01-01T12:30:00-05:00",
+      "venue": "Celine Orlando",
+      "area": "Downtown Orlando",
+      "price": "$28.79–$51.47",
+      "url": "https://bungalower.com/events/tke-x-celine-presents-new-year-s-day-fitness-rave-be1865fd/",
+      "source": "Bungalower"
     },
     {
       "id": "gorgeous-first-fridays-day-one-2027-01-01-blue-martini-lounge-pointe-orlando",
@@ -1584,6 +1715,50 @@
       "price": "See link",
       "url": "https://www.campingworldstadium.com/events/detail/citrus-bowl-2026",
       "source": "Camping World Stadium"
+    },
+    {
+      "id": "ucf-knights-womens-basketball-vs-arizona-state-sun-devils-2027-01-02-addition-financial-arena",
+      "title": "UCF Knights Women's Basketball vs. Arizona State Sun Devils",
+      "category": "fun",
+      "start": "2027-01-02T13:00:00-05:00",
+      "venue": "Addition Financial Arena",
+      "area": "UCF / East Orlando",
+      "price": "From $20",
+      "url": "https://orlandoshowguide.com/event/ucf-knights-womens-basketball-vs-arizona-state-sun-devils-january-02-2027/",
+      "source": "Orlando Show Guide"
+    },
+    {
+      "id": "ucf-knights-vs-utah-utes-2027-01-02-addition-financial-arena",
+      "title": "UCF Knights vs. Utah Utes",
+      "category": "fun",
+      "start": "2027-01-02T16:00:00-05:00",
+      "venue": "Addition Financial Arena",
+      "area": "UCF / East Orlando",
+      "price": "From $17",
+      "url": "https://orlandoshowguide.com/event/ucf-knights-vs-utah-utes-january-02-2027/",
+      "source": "Orlando Show Guide"
+    },
+    {
+      "id": "orlando-solar-bears-vs-south-carolina-stingrays-2027-01-02-kia-center",
+      "title": "Orlando Solar Bears vs. South Carolina Stingrays",
+      "category": "fun",
+      "start": "2027-01-02T19:00:00-05:00",
+      "venue": "Kia Center",
+      "area": "Downtown Orlando",
+      "price": "From $45",
+      "url": "https://orlandoshowguide.com/event/orlando-solar-bears-vs-south-carolina-stingrays-january-02-2027/",
+      "source": "Orlando Show Guide"
+    },
+    {
+      "id": "el-chacal-2027-01-02-house-of-blues-orlando",
+      "title": "El Chacal",
+      "category": "fun",
+      "start": "2027-01-02T20:30:00-05:00",
+      "venue": "House of Blues Orlando",
+      "area": "Disney Springs",
+      "price": "From $86",
+      "url": "https://orlandoshowguide.com/event/el-chacal-january-02-2027/",
+      "source": "Orlando Show Guide"
     },
     {
       "id": "mersiv-at-the-vanguard-2027-01-02-the-vanguard",
