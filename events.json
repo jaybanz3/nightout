@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T14:10:21-05:00",
+  "updated": "2026-12-19T20:11:30-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -38,53 +38,6 @@
       "source": "Orlando Ballet"
     },
     {
-      "id": "orlando-renaissance-festival-2026-2026-12-19-southport-community-park",
-      "title": "Orlando Renaissance Festival 2026",
-      "category": "fun",
-      "start": "2026-12-19T10:00:00-05:00",
-      "end": "2026-12-19T17:30:00-05:00",
-      "venue": "Southport Community Park",
-      "area": "Southeast Orlando",
-      "price": "$25 adults, $18 ages 3-12",
-      "url": "https://www.orlando.gov/Events/Orlando-Renaissance-Festival-2026",
-      "source": "City of Orlando"
-    },
-    {
-      "id": "kingdom-creations-christmas-festival-market-2026-12-19-nona-adventure-park",
-      "title": "Kingdom Creations Christmas Festival Market",
-      "category": "fun",
-      "start": "2026-12-19T11:00:00-05:00",
-      "end": "2026-12-19T17:00:00-05:00",
-      "venue": "Nona Adventure Park",
-      "area": "Lake Nona",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/kingdom-creations-december-19-christmas-festival-market-tickets-2004525089503",
-      "source": "Eventbrite"
-    },
-    {
-      "id": "christmas-with-c-s-lewis-2026-12-19-alexis-and-jim-pugh-theater-at-dr-phillips-center",
-      "title": "Christmas with C.S. Lewis",
-      "category": "fun",
-      "start": "2026-12-19T14:00:00-05:00",
-      "venue": "Alexis & Jim Pugh Theater at Dr. Phillips Center",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://orlandoshowguide.com/calendar/2026-12/",
-      "source": "Orlando Show Guide"
-    },
-    {
-      "id": "trans-siberian-orchestra-the-ghosts-of-christmas-eve-2026-12-19-kia-center",
-      "title": "Trans-Siberian Orchestra: The Ghosts of Christmas Eve",
-      "category": "fun",
-      "start": "2026-12-19T14:30:00-05:00",
-      "venue": "Kia Center",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.kiacenter.com/events/detail/trans-siberian-orchestra-2026",
-      "image": "https://www.kiacenter.com/assets/img/TSO_2026_EventImage_840x500-668943d79b.png",
-      "source": "Kia Center"
-    },
-    {
       "id": "a-very-peppermint-christmas-2026-12-19-lake-nona-town-center",
       "title": "A Very Peppermint Christmas",
       "category": "fun",
@@ -109,30 +62,6 @@
       "source": "Eventbrite"
     },
     {
-      "id": "holidays-in-heritage-square-2026-12-19-orange-county-regional-history-center",
-      "title": "Holidays in Heritage Square",
-      "category": "fun",
-      "start": "2026-12-19T17:00:00-05:00",
-      "end": "2026-12-19T20:00:00-05:00",
-      "venue": "Orange County Regional History Center",
-      "area": "Downtown Orlando",
-      "price": "Free",
-      "url": "https://www.thehistorycenter.org/event/holidays-in-heritage-square-8/",
-      "image": "https://www.thehistorycenter.org/wp-content/uploads/2026/11/HHS-Website-Event.jpg",
-      "source": "Orange County Regional History Center"
-    },
-    {
-      "id": "josh-johnson-s-comedy-band-camp-2026-12-19-walt-disney-theater-at-dr-phillips-center",
-      "title": "Josh Johnson's Comedy Band Camp",
-      "category": "fun",
-      "start": "2026-12-19T17:00:00-05:00",
-      "venue": "Walt Disney Theater at Dr. Phillips Center",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.downtownorlando.com/Fun/Events/Josh-Johnsons-Comedy-Band-Camp",
-      "source": "Downtown Orlando"
-    },
-    {
       "id": "baldwin-park-community-market-merry-movie-night-2026-12-19-mayor-glenda-hood-park",
       "title": "Baldwin Park Community Market: Merry Movie Night",
       "category": "fun",
@@ -155,17 +84,6 @@
       "price": "See link",
       "url": "https://mycentralfloridafamily.com/event/dazzling-nights/2026-12-19/",
       "source": "MyCentralFloridaFamily.com"
-    },
-    {
-      "id": "peace-cult-2026-12-19-the-social",
-      "title": "Peace Cult",
-      "category": "fun",
-      "start": "2026-12-19T18:00:00-05:00",
-      "venue": "The Social",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://orlandoshowguide.com/calendar/2026-12/",
-      "source": "Orlando Show Guide"
     },
     {
       "id": "gillian-carter-2026-12-19-wills-pub",
@@ -375,6 +293,18 @@
       "price": "See link",
       "url": "https://www.downtownorlando.com/Fun/Events/Storm-Large-Holiday-Ordeal",
       "source": "Downtown Orlando"
+    },
+    {
+      "id": "magic-meetup-machine-event-december-20th-2026-12-20-online",
+      "title": "Magic Meetup Machine Event December 20th",
+      "category": "business",
+      "start": "2026-12-20T19:00:00-05:00",
+      "venue": "Online",
+      "area": "Online (Orlando)",
+      "price": "Free",
+      "url": "https://www.meetup.com/orlando-entrepreneur-networking-meetup/events/317877320/",
+      "image": "https://secure.meetupstatic.com/photos/event/d/b/9/4/600_537476212.jpeg",
+      "source": "Meetup"
     },
     {
       "id": "rory-with-dklimb-unwanted-superheroes-and-the-4js-2026-12-20-will-s-pub",
@@ -1750,6 +1680,19 @@
       "source": "Orlando Show Guide"
     },
     {
+      "id": "candlelight-stranger-things-2027-01-02-orlando-museum-of-art",
+      "title": "Candlelight: Stranger Things",
+      "category": "fun",
+      "start": "2027-01-02T19:15:00-05:00",
+      "end": "2027-01-02T20:15:00-05:00",
+      "venue": "Orlando Museum of Art",
+      "area": "Orlando (Loch Haven Park)",
+      "price": "From $37.50",
+      "url": "https://feverup.com/m/859306",
+      "image": "https://applications-media.feverup.com/image/upload/f_auto,ar_15:8,c_fill/fever2/plan/photo/ae84d566-90a2-477c-9515-dde6f94ae332.jpg",
+      "source": "Fever"
+    },
+    {
       "id": "el-chacal-2027-01-02-house-of-blues-orlando",
       "title": "El Chacal",
       "category": "fun",
@@ -1784,6 +1727,67 @@
       "price": "Free before midnight with RSVP / See link",
       "url": "https://www.eventbrite.com/e/welcome-to-2k27-new-years-weekend-orlando-tickets-2006475049887",
       "source": "Eventbrite"
+    },
+    {
+      "id": "tailgate-party-at-dave-and-busters-2027-01-03-dave-and-busters-orlando",
+      "title": "Tailgate Party at Dave & Buster's",
+      "category": "fun",
+      "start": "2027-01-03T13:00:00-05:00",
+      "end": "2027-01-03T16:00:00-05:00",
+      "venue": "Dave & Buster's Orlando",
+      "area": "International Drive",
+      "price": "Free RSVP / $20 Game Play Deal",
+      "url": "https://www.eventbrite.com/e/tailgate-party-at-dave-busters-tickets-2006343341945",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "forever-my-rb-block-party-2027-01-03-wall-street-plaza",
+      "title": "Forever My R&B Block Party",
+      "category": "fun",
+      "start": "2027-01-03T17:00:00-05:00",
+      "end": "2027-01-03T21:30:00-05:00",
+      "venue": "Wall Street Plaza",
+      "area": "Downtown Orlando",
+      "price": "Free Tickets Available",
+      "url": "https://allevents.in/orlando/forever-my-randb-block-party/4600031202687123",
+      "image": "https://cdn-az.allevents.in/events5/banners/cf33d020-f190-11f1-8133-03e41d53fefd-rimg-w1121-h1403-dc080808-gmir.png?v=1796573968",
+      "source": "AllEvents"
+    },
+    {
+      "id": "mike-epps-2027-01-03-orlando-funny-bone-comedy-club",
+      "title": "Mike Epps",
+      "category": "fun",
+      "start": "2027-01-03T18:00:00-05:00",
+      "venue": "Orlando Funny Bone Comedy Club",
+      "area": "International Drive",
+      "price": "$98 - $115",
+      "url": "https://orlando.funnybone.com/events/category/series/mike-epps/orlando-funny-bone/",
+      "image": "https://orlando.funnybone.com/wp-content/uploads/2026/12/nye-with-mike-epps.jpeg",
+      "source": "Orlando Funny Bone"
+    },
+    {
+      "id": "orlando-magic-vs-memphis-grizzlies-2027-01-03-kia-center",
+      "title": "Orlando Magic vs. Memphis Grizzlies",
+      "category": "fun",
+      "start": "2027-01-03T18:00:00-05:00",
+      "venue": "Kia Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.nba.com/game/mem-vs-orl-0022600504",
+      "source": "NBA.com"
+    },
+    {
+      "id": "candlelight-the-lord-of-the-rings-2027-01-03-orlando-museum-of-art",
+      "title": "Candlelight: The Lord of the Rings",
+      "category": "fun",
+      "start": "2027-01-03T20:30:00-05:00",
+      "end": "2027-01-03T21:30:00-05:00",
+      "venue": "Orlando Museum of Art",
+      "area": "Orlando (Loch Haven Park)",
+      "price": "From $67.00",
+      "url": "https://feverup.com/m/525142",
+      "image": "https://applications-media.feverup.com/image/upload/f_auto,ar_15:8,c_fill/fever2/plan/photo/5ff26064-c92d-11f0-815e-56aad7e89d08.jpg",
+      "source": "Fever"
     }
   ]
 }
