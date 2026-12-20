@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T20:11:30-05:00",
+  "updated": "2026-12-20T08:18:37-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -36,157 +36,6 @@
       "price": "See link",
       "url": "https://www.orlandoballet.org/performances-events/the-nutcracker/",
       "source": "Orlando Ballet"
-    },
-    {
-      "id": "a-very-peppermint-christmas-2026-12-19-lake-nona-town-center",
-      "title": "A Very Peppermint Christmas",
-      "category": "fun",
-      "start": "2026-12-19T17:00:00-05:00",
-      "end": "2026-12-19T22:00:00-05:00",
-      "venue": "Lake Nona Town Center",
-      "area": "Lake Nona",
-      "price": "See link",
-      "url": "https://www.ohwhatfunlakenona.com/calendar/a-very-peppermint-christmas-dec19",
-      "source": "Oh, What Fun! Lake Nona"
-    },
-    {
-      "id": "bloom-the-red-day-party-2026-12-19-the-beacham",
-      "title": "BLOOM The Red Day Party",
-      "category": "fun",
-      "start": "2026-12-19T17:00:00-05:00",
-      "end": "2026-12-19T22:00:00-05:00",
-      "venue": "The Beacham",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/bloom-the-red-day-party-tickets-2004098001070",
-      "source": "Eventbrite"
-    },
-    {
-      "id": "baldwin-park-community-market-merry-movie-night-2026-12-19-mayor-glenda-hood-park",
-      "title": "Baldwin Park Community Market: Merry Movie Night",
-      "category": "fun",
-      "start": "2026-12-19T17:30:00-05:00",
-      "end": "2026-12-19T21:30:00-05:00",
-      "venue": "Mayor Glenda Hood Park",
-      "area": "Baldwin Park",
-      "price": "Free",
-      "url": "https://www.orlando.gov/Events/Baldwin-Park-Community-Market-Merry-Movie-Night",
-      "source": "City of Orlando"
-    },
-    {
-      "id": "dazzling-nights-2026-12-19-harry-p-leu-gardens",
-      "title": "Dazzling Nights",
-      "category": "fun",
-      "start": "2026-12-19T17:30:00-05:00",
-      "end": "2026-12-19T21:30:00-05:00",
-      "venue": "Harry P. Leu Gardens",
-      "area": "Orlando",
-      "price": "See link",
-      "url": "https://mycentralfloridafamily.com/event/dazzling-nights/2026-12-19/",
-      "source": "MyCentralFloridaFamily.com"
-    },
-    {
-      "id": "gillian-carter-2026-12-19-wills-pub",
-      "title": "Gillian Carter",
-      "category": "fun",
-      "start": "2026-12-19T19:00:00-05:00",
-      "venue": "Will's Pub",
-      "area": "Mills 50",
-      "price": "See link",
-      "url": "https://concerts.consequence.net/events/gillian-carter-at-wills-pub-on-2026-12-19-19-00",
-      "source": "Consequence Live"
-    },
-    {
-      "id": "holiday-movies-at-lake-eola-park-a-christmas-story-2026-12-19-east-lawn-at-lake-eola-park",
-      "title": "Holiday Movies at Lake Eola Park: A Christmas Story",
-      "category": "fun",
-      "start": "2026-12-19T19:00:00-05:00",
-      "end": "2026-12-19T21:00:00-05:00",
-      "venue": "East Lawn at Lake Eola Park",
-      "area": "Downtown Orlando",
-      "price": "Free",
-      "url": "https://www.orlando.gov/Events/Holiday-Movies-at-Lake-Eola-Park-A-Christmas-Story-2026",
-      "source": "City of Orlando"
-    },
-    {
-      "id": "lyfe-jennings-2026-12-19-house-of-blues-orlando",
-      "title": "Lyfe Jennings",
-      "category": "fun",
-      "start": "2026-12-19T19:00:00-05:00",
-      "venue": "House of Blues Orlando",
-      "area": "Disney Springs",
-      "price": "See link",
-      "url": "https://www.livenation.com/event/17FOv0G659FkJQx/lyfe-jennings",
-      "source": "Live Nation"
-    },
-    {
-      "id": "orlando-singles-night-ages-25-39-relish-2026-12-19-wxyz-bar-at-aloft-hotel",
-      "title": "Orlando Singles Night, Ages 25–39 | Relish",
-      "category": "fun",
-      "start": "2026-12-19T19:00:00-05:00",
-      "end": "2026-12-19T21:00:00-05:00",
-      "venue": "WXYZ Bar at Aloft Hotel",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/orlando-singles-night-ages-2539-sat-dec-19-relish-tickets-2005596644553",
-      "source": "Eventbrite"
-    },
-    {
-      "id": "stefano-2026-12-19-judson-s-live-at-dr-phillips-center",
-      "title": "Stefano",
-      "category": "fun",
-      "start": "2026-12-19T19:00:00-05:00",
-      "venue": "Judson's Live at Dr. Phillips Center",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://artsinorlando.com/events/stefano/",
-      "source": "Arts in Orlando"
-    },
-    {
-      "id": "duke-s-nutcracker-2026-12-19-timucua-white-house",
-      "title": "Duke's Nutcracker",
-      "category": "fun",
-      "start": "2026-12-19T19:30:00-05:00",
-      "venue": "Timucua White House",
-      "area": "South Orlando",
-      "price": "See link",
-      "url": "https://www.orlandoweekly.com/arts/things-to-do/orlando-holiday-events-guide-2026/",
-      "source": "Orlando Weekly"
-    },
-    {
-      "id": "chutney-soca-parang-back-in-times-party-2026-12-19-blu-cafe-orlando",
-      "title": "Chutney, Soca & Parang – Back In Times Party",
-      "category": "fun",
-      "start": "2026-12-19T21:00:00-05:00",
-      "end": "2026-12-20T02:00:00-05:00",
-      "venue": "Blu Cafe Orlando",
-      "area": "Ocoee",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/chutney-soca-parang-back-in-times-party-tickets-2005675731103",
-      "source": "Eventbrite"
-    },
-    {
-      "id": "marvin-s-room-the-ultimate-r-b-experience-2026-12-19-the-beacham",
-      "title": "Marvin's Room (The Ultimate R&B Experience)",
-      "category": "fun",
-      "start": "2026-12-19T21:30:00-05:00",
-      "end": "2026-12-20T02:15:00-05:00",
-      "venue": "The Beacham",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/marvins-room-the-ultimate-rb-experience-tickets-1998134037695",
-      "source": "Eventbrite"
-    },
-    {
-      "id": "one-more-drink-holiday-party-debonair-2026-12-19-debonair-supper-club",
-      "title": "One More Drink Holiday Party at Debonair Supper Club",
-      "category": "fun",
-      "start": "2026-12-19T21:30:00-05:00",
-      "venue": "Debonair Supper Club, 183 S Orange Ave",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/one-more-drink-holiday-party-host-attorney-greg-francis-at-debonair-tickets-2005103932839",
-      "source": "Eventbrite"
     },
     {
       "id": "pnc-championship-sunday-2026-12-20-the-ritz-carlton-golf-club-orlando",
@@ -1658,6 +1507,19 @@
       "source": "Orlando Show Guide"
     },
     {
+      "id": "day-one-artist-market-musician-flea-market-2027-01-02-my-sisters-house",
+      "title": "DAY ONE: Artist Market & Musician Flea Market",
+      "category": "fun",
+      "start": "2027-01-02T14:00:00-05:00",
+      "end": "2027-01-02T18:00:00-05:00",
+      "venue": "My Sister's House (12 N Primrose Dr)",
+      "area": "The Milk District",
+      "price": "From $7",
+      "url": "https://allevents.in/orlando/day-one-artist-market-and-musician-flea-market/100002005903414109",
+      "image": "https://cdn-az.allevents.in/events7/banners/c0d11e462cf8ccd919bafef8a643bc2b26da61c5d656728728a9f75b02d0c03c-rimg-w1200-h1476-dc5898e8-gmir.jpg?v=1796345226",
+      "source": "AllEvents"
+    },
+    {
       "id": "ucf-knights-vs-utah-utes-2027-01-02-addition-financial-arena",
       "title": "UCF Knights vs. Utah Utes",
       "category": "fun",
@@ -1738,6 +1600,30 @@
       "area": "International Drive",
       "price": "Free RSVP / $20 Game Play Deal",
       "url": "https://www.eventbrite.com/e/tailgate-party-at-dave-busters-tickets-2006343341945",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "day-two-artist-market-musician-flea-market-2027-01-03-my-sisters-house",
+      "title": "DAY TWO: Artist Market & Musician Flea Market",
+      "category": "fun",
+      "start": "2027-01-03T14:00:00-05:00",
+      "end": "2027-01-03T18:00:00-05:00",
+      "venue": "My Sister's House (12 N Primrose Dr)",
+      "area": "The Milk District",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/day-two-artist-market-musician-flea-market-tickets-2005903716012",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "vision-board-and-sound-bath-2027-01-03-gatsbys-house-of-wellness",
+      "title": "Vision Board and Sound Bath",
+      "category": "fun",
+      "start": "2027-01-03T14:00:00-05:00",
+      "end": "2027-01-03T16:00:00-05:00",
+      "venue": "Gatsbys House of Wellness",
+      "area": "Orlando",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/vision-board-and-sound-bath-tickets-2005903726042",
       "source": "Eventbrite"
     },
     {
