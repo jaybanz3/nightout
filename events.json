@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T08:18:37-05:00",
+  "updated": "2026-12-20T14:10:05-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -38,16 +38,6 @@
       "source": "Orlando Ballet"
     },
     {
-      "id": "pnc-championship-sunday-2026-12-20-the-ritz-carlton-golf-club-orlando",
-      "title": "PNC Championship - Sunday",
-      "category": "fun",
-      "start": "2026-12-20T07:00:00-05:00",
-      "venue": "The Ritz-Carlton Golf Club Orlando",
-      "price": "See link",
-      "url": "https://orlandoshowguide.com/calendar/2026-12/",
-      "source": "Orlando Show Guide"
-    },
-    {
       "id": "tcg-takeover-2026-12-20-kia-center",
       "title": "TCG Takeover",
       "category": "fun",
@@ -59,17 +49,6 @@
       "url": "https://tcgexpos.com/event/tcg-takeover-kia-center/",
       "image": "https://tcgexpos.com/wp-content/uploads/2026/11/tcg-takeover-kia-center-flyer.webp",
       "source": "TCG Expos"
-    },
-    {
-      "id": "calling-crystal-2026-12-20-the-kitchen-hard-rock-hotel",
-      "title": "Calling Crystal",
-      "category": "fun",
-      "start": "2026-12-20T10:30:00-05:00",
-      "venue": "The Kitchen at Hard Rock Hotel",
-      "area": "Universal / International Drive",
-      "price": "See link",
-      "url": "https://www.bandsintown.com/e/109242986-calling-crystal-at-the-kitchen",
-      "source": "Bandsintown"
     },
     {
       "id": "holiday-milk-mart-2026-12-20-the-milk-district",
@@ -94,18 +73,6 @@
       "price": "Free",
       "url": "https://www.bodegamarketorlando.com/events/una-navidad-sin-ti-a-bad-bunny-christmas-market",
       "source": "La Bodega"
-    },
-    {
-      "id": "ella-and-the-bossa-beat-a-bossa-nova-christmas-2026-12-20-dr-phillips-center-for-the-perfo",
-      "title": "Ella & The Bossa Beat: A Bossa Nova Christmas",
-      "category": "fun",
-      "start": "2026-12-20T14:00:00-05:00",
-      "venue": "Dr. Phillips Center for the Performing Arts",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.bandsintown.com/e/108992202-ella-and-the-bossa-beat-at-dr.-phillips-center-for-the-performing-arts",
-      "image": "https://photos.bandsintown.com/thumb/26364040.jpeg",
-      "source": "Bandsintown"
     },
     {
       "id": "oh-what-fun-sunday-family-fun-days-2026-12-20-lake-nona-town-center",
@@ -1674,6 +1641,31 @@
       "url": "https://feverup.com/m/525142",
       "image": "https://applications-media.feverup.com/image/upload/f_auto,ar_15:8,c_fill/fever2/plan/photo/5ff26064-c92d-11f0-815e-56aad7e89d08.jpg",
       "source": "Fever"
+    },
+    {
+      "id": "ai-bot-summit-6-in-orlando-2027-01-04-the-florida-hotel-conference-center",
+      "title": "AI Bot Summit 6 in Orlando: Build Your AI Crew in 3 Days",
+      "category": "business",
+      "start": "2027-01-04T09:00:00-05:00",
+      "end": "2027-01-06T17:30:00-05:00",
+      "venue": "The Florida Hotel & Conference Center",
+      "area": "South Orlando",
+      "price": "From $297",
+      "url": "https://www.meetup.com/wealthmeetups/events/317596079/",
+      "image": "https://secure.meetupstatic.com/photos/event/3/0/5/6/600_537312374.jpeg",
+      "source": "Meetup"
+    },
+    {
+      "id": "dragged-from-the-grave-goth-drag-at-anthem-orlando-2027-01-04-anthem-orlando",
+      "title": "Dragged From The Grave: Goth Drag at Anthem Orlando",
+      "category": "fun",
+      "start": "2027-01-04T20:00:00-05:00",
+      "end": "2027-01-04T23:00:00-05:00",
+      "venue": "Anthem Orlando",
+      "area": "Downtown Orlando",
+      "price": "$13 at door (Free RSVP)",
+      "url": "https://www.eventbrite.com/e/dragged-from-the-grave-goth-drag-at-anthem-orlando-tickets-2005716445882",
+      "source": "Eventbrite"
     }
   ]
 }
