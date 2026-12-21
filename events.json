@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T20:12:08-05:00",
+  "updated": "2026-12-21T08:11:41-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -36,64 +36,6 @@
       "price": "See link",
       "url": "https://www.orlandoballet.org/performances-events/the-nutcracker/",
       "source": "Orlando Ballet"
-    },
-    {
-      "id": "oh-what-fun-sunday-family-fun-days-2026-12-20-lake-nona-town-center",
-      "title": "Sunday Family Fun Days at Oh, What Fun!",
-      "category": "fun",
-      "start": "2026-12-20T17:00:00-05:00",
-      "end": "2026-12-20T22:00:00-05:00",
-      "venue": "Lake Nona Town Center",
-      "area": "Lake Nona",
-      "price": "See link",
-      "url": "https://www.ohwhatfunlakenona.com/calendar/sunday-family-fun-days-dec-20",
-      "source": "Oh, What Fun! Lake Nona"
-    },
-    {
-      "id": "magic-meetup-machine-event-december-20th-2026-12-20-online",
-      "title": "Magic Meetup Machine Event December 20th",
-      "category": "business",
-      "start": "2026-12-20T19:00:00-05:00",
-      "venue": "Online",
-      "area": "Online (Orlando)",
-      "price": "Free",
-      "url": "https://www.meetup.com/orlando-entrepreneur-networking-meetup/events/317877320/",
-      "image": "https://secure.meetupstatic.com/photos/event/d/b/9/4/600_537476212.jpeg",
-      "source": "Meetup"
-    },
-    {
-      "id": "rory-with-dklimb-unwanted-superheroes-and-the-4js-2026-12-20-will-s-pub",
-      "title": "Rory with DKLIMB, Unwanted Superheroes, and The 4Js",
-      "category": "fun",
-      "start": "2026-12-20T19:00:00-05:00",
-      "venue": "Will's Pub",
-      "area": "Mills 50",
-      "price": "See link",
-      "url": "https://concerts.consequence.net/events/rory-with-dklimb-unwanted-superheroes-and-the-4js-at-wills-pub-on-2026-12-20-19-00",
-      "source": "Consequence Live"
-    },
-    {
-      "id": "hannah-stokes-band-dtolive-2026-12-20-lake-eola-amphitheater",
-      "title": "The Hannah Stokes Band - DTOLive!",
-      "category": "fun",
-      "start": "2026-12-20T20:00:00-05:00",
-      "end": "2026-12-20T21:30:00-05:00",
-      "venue": "Lake Eola Amphitheater",
-      "area": "Downtown Orlando",
-      "price": "Free",
-      "url": "https://www.orlando.gov/Events/The-Hannah-Stokes-Band-DTOLive-Holiday",
-      "source": "City of Orlando"
-    },
-    {
-      "id": "tommy-phillips-cam-stockman-2026-12-20-elixir-orlando",
-      "title": "Tommy Phillips + Cam Stockman",
-      "category": "fun",
-      "start": "2026-12-20T21:00:00-05:00",
-      "venue": "Elixir Orlando",
-      "area": "Downtown Orlando",
-      "price": "From $24.58",
-      "url": "https://dice.fm/event/l8m9vr-tommy-phillips-cam-stockman-orlando-20th-dec-elixir-orlando-orlando-tickets",
-      "source": "DICE"
     },
     {
       "id": "orlandopreneur-monthly-startup-happy-hour-2026-12-21-debonair",
@@ -446,17 +388,6 @@
       "source": "EventGuide"
     },
     {
-      "id": "candlelight-mozart-vs-beethoven-2026-12-23-orlando-museum-of-art",
-      "title": "Candlelight: Mozart vs. Beethoven",
-      "category": "fun",
-      "start": "2026-12-23T18:00:00-05:00",
-      "venue": "Orlando Museum of Art",
-      "area": "Loch Haven Park",
-      "price": "See link",
-      "url": "https://eventguide.com/orlando/days/2026/12/23.htm",
-      "source": "EventGuide"
-    },
-    {
       "id": "orlando-magic-vs-charlotte-hornets-2026-12-23-kia-center",
       "title": "Orlando Magic vs. Charlotte Hornets",
       "category": "fun",
@@ -739,18 +670,6 @@
       "source": "Meetup"
     },
     {
-      "id": "asian-lantern-festival-into-the-wild-festival-nights-2026-12-27-central-florida-zoo",
-      "title": "Asian Lantern Festival: Into the Wild - Festival Nights",
-      "category": "fun",
-      "start": "2026-12-27T18:00:00-05:00",
-      "end": "2026-12-27T22:00:00-05:00",
-      "venue": "Central Florida Zoo",
-      "area": "Sanford",
-      "price": "See link",
-      "url": "https://eventguide.com/orlando/days/2026/12/27.htm",
-      "source": "EventGuide"
-    },
-    {
       "id": "orlando-magic-vs-milwaukee-bucks-2026-12-27-kia-center",
       "title": "Orlando Magic vs. Milwaukee Bucks",
       "category": "fun",
@@ -760,17 +679,6 @@
       "price": "See link",
       "url": "https://www.kiacenter.com/events/detail/orlando-magic-vs-milwaukee-bucks-122726",
       "source": "Kia Center"
-    },
-    {
-      "id": "ron-taylor-2026-12-27-funny-bone-comedy-club",
-      "title": "Ron Taylor",
-      "category": "fun",
-      "start": "2026-12-27T18:00:00-05:00",
-      "venue": "Funny Bone Comedy Club",
-      "area": "Orlando (I-Drive area)",
-      "price": "See link",
-      "url": "https://eventguide.com/orlando/days/2026/12/27.htm",
-      "source": "EventGuide"
     },
     {
       "id": "straight-no-chaser-2026-12-27-walt-disney-theater-at-dr-phillips-center",
@@ -891,18 +799,6 @@
       "url": "https://www.campingworldstadium.com/events/detail/pop-tarts-bowl-2026",
       "image": "https://www.campingworldstadium.com/assets/img/IMG_6892-a147e8c975.jpeg",
       "source": "Camping World Stadium"
-    },
-    {
-      "id": "asian-lantern-festival-into-the-wild-festival-nights-2026-12-29-central-florida-zoo",
-      "title": "Asian Lantern Festival: Into the Wild - Festival Nights",
-      "category": "fun",
-      "start": "2026-12-29T18:00:00-05:00",
-      "end": "2026-12-29T22:00:00-05:00",
-      "venue": "Central Florida Zoo",
-      "area": "Sanford",
-      "price": "See link",
-      "url": "https://eventguide.com/orlando/days/2026/12/29.htm",
-      "source": "EventGuide"
     },
     {
       "id": "glitz-and-glamour-gala-2026-12-29-coopers-hawk-international-dr",
@@ -1054,6 +950,18 @@
       "url": "https://www.meetup.com/makerfx/events/wfshvsyjcqbnc/",
       "image": "https://secure.meetupstatic.com/photos/event/4/7/b/e/600_468858366.jpeg",
       "source": "Meetup"
+    },
+    {
+      "id": "hot-mess-a-comedy-show-for-clowns-2026-12-30-savoy-orlando",
+      "title": "Hot Mess: a comedy show for clowns!",
+      "category": "fun",
+      "start": "2026-12-30T19:30:00-05:00",
+      "end": "2026-12-30T21:00:00-05:00",
+      "venue": "Savoy Orlando",
+      "area": "Ivanhoe Village",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/hot-mess-a-comedy-show-for-clowns-tickets-2005422310114",
+      "source": "Eventbrite"
     },
     {
       "id": "ball-drop-soiree-at-ivanhoe-park-brewing-2026-12-31-ivanhoe-park-brewing-co",
@@ -1309,17 +1217,6 @@
       "source": "Eventbrite"
     },
     {
-      "id": "orlando-solar-bears-vs-south-carolina-stingrays-2027-01-01-kia-center",
-      "title": "Orlando Solar Bears vs. South Carolina Stingrays",
-      "category": "fun",
-      "start": "2027-01-01T19:00:00-05:00",
-      "venue": "Kia Center",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://orlandoshowguide.com/calendar/2027-01/",
-      "source": "Orlando Show Guide"
-    },
-    {
       "id": "1st-day-out-new-year-s-day-celebration-2027-in-orlando-2027-01-01-euphoria-downtown-orlando",
       "title": "1ST DAY OUT | New Year's Day Celebration 2027 in Orlando",
       "category": "fun",
@@ -1365,6 +1262,19 @@
       "price": "See link",
       "url": "https://www.eventbrite.com/e/lostboyjay-celine-orlando-rooftop-tickets-2004821750825",
       "source": "Eventbrite"
+    },
+    {
+      "id": "repticon-orlando-2027-01-02-central-florida-fair",
+      "title": "Repticon Orlando",
+      "category": "fun",
+      "start": "2027-01-02T09:00:00-05:00",
+      "end": "2027-01-03T16:00:00-05:00",
+      "venue": "Central Florida Fair",
+      "area": "West Orlando",
+      "price": "See link",
+      "url": "https://allevents.in/orlando/repticon-orlando/200031154877106",
+      "image": "https://cdn-az.allevents.in/events6/banners/bd469a0544272d02714ff28c5be85466506a7eb58b02bd4a6a6ee03679f09306-rimg-w1100-h576-dcd8b898-gmir?v=1795813565",
+      "source": "AllEvents"
     },
     {
       "id": "podcast-to-cash-tour-orlando-2027-01-02-tin-roof-orlando",
@@ -1644,6 +1554,19 @@
       "source": "Fever"
     },
     {
+      "id": "hello-orlando-after-dark-2027-01-03-la-rosa",
+      "title": "HELLO ORLANDO AFTER DARK",
+      "category": "fun",
+      "start": "2027-01-03T22:00:00-05:00",
+      "end": "2027-01-04T02:00:00-05:00",
+      "venue": "La Rosa",
+      "area": "Downtown Orlando",
+      "price": "Free Tickets Available",
+      "url": "https://allevents.in/orlando/hello-orlando-after-dark/4600031202727405",
+      "image": "https://cdn-az.allevents.in/events1/banners/a80d1e60-f191-11f1-8133-03e41d53fefd-rimg-w1080-h1350-dc080808-gmir.png?v=1796574331",
+      "source": "AllEvents"
+    },
+    {
       "id": "ai-bot-summit-6-in-orlando-2027-01-04-the-florida-hotel-conference-center",
       "title": "AI Bot Summit 6 in Orlando: Build Your AI Crew in 3 Days",
       "category": "business",
@@ -1655,6 +1578,29 @@
       "url": "https://www.meetup.com/wealthmeetups/events/317596079/",
       "image": "https://secure.meetupstatic.com/photos/event/3/0/5/6/600_537312374.jpeg",
       "source": "Meetup"
+    },
+    {
+      "id": "seaworld-orlandos-three-kings-celebration-2027-01-04-seaworld-orlando",
+      "title": "SeaWorld Orlando's Three Kings Celebration",
+      "category": "fun",
+      "start": "2027-01-04T11:00:00-05:00",
+      "end": "2027-01-04T17:30:00-05:00",
+      "venue": "SeaWorld Orlando",
+      "area": "International Drive",
+      "price": "With admission",
+      "url": "https://fun4orlandokids.com/calendar/eventdetail/205478/-/seaworld-orlando-s-three-kings-celebration",
+      "source": "Fun 4 Orlando Kids"
+    },
+    {
+      "id": "the-moss-park-strings-2027-01-04-lil-indies",
+      "title": "The Moss Park Strings",
+      "category": "fun",
+      "start": "2027-01-04T19:00:00-05:00",
+      "venue": "Lil' Indies",
+      "area": "Mills 50",
+      "price": "Free",
+      "url": "https://www.concertlands.com/events-aff/the-moss-park-strings-orlando-2027-01-04-f68f5baf3e144fd8",
+      "source": "ConcertLands"
     },
     {
       "id": "dragged-from-the-grave-goth-drag-at-anthem-orlando-2027-01-04-anthem-orlando",
