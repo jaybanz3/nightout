@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T08:11:41-05:00",
+  "updated": "2026-12-21T08:12:04-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -388,6 +388,17 @@
       "source": "EventGuide"
     },
     {
+      "id": "candlelight-mozart-vs-beethoven-2026-12-23-orlando-museum-of-art",
+      "title": "Candlelight: Mozart vs. Beethoven",
+      "category": "fun",
+      "start": "2026-12-23T18:00:00-05:00",
+      "venue": "Orlando Museum of Art",
+      "area": "Loch Haven Park",
+      "price": "See link",
+      "url": "https://eventguide.com/orlando/days/2026/12/23.htm",
+      "source": "EventGuide"
+    },
+    {
       "id": "orlando-magic-vs-charlotte-hornets-2026-12-23-kia-center",
       "title": "Orlando Magic vs. Charlotte Hornets",
       "category": "fun",
@@ -670,6 +681,18 @@
       "source": "Meetup"
     },
     {
+      "id": "asian-lantern-festival-into-the-wild-festival-nights-2026-12-27-central-florida-zoo",
+      "title": "Asian Lantern Festival: Into the Wild - Festival Nights",
+      "category": "fun",
+      "start": "2026-12-27T18:00:00-05:00",
+      "end": "2026-12-27T22:00:00-05:00",
+      "venue": "Central Florida Zoo",
+      "area": "Sanford",
+      "price": "See link",
+      "url": "https://eventguide.com/orlando/days/2026/12/27.htm",
+      "source": "EventGuide"
+    },
+    {
       "id": "orlando-magic-vs-milwaukee-bucks-2026-12-27-kia-center",
       "title": "Orlando Magic vs. Milwaukee Bucks",
       "category": "fun",
@@ -679,6 +702,17 @@
       "price": "See link",
       "url": "https://www.kiacenter.com/events/detail/orlando-magic-vs-milwaukee-bucks-122726",
       "source": "Kia Center"
+    },
+    {
+      "id": "ron-taylor-2026-12-27-funny-bone-comedy-club",
+      "title": "Ron Taylor",
+      "category": "fun",
+      "start": "2026-12-27T18:00:00-05:00",
+      "venue": "Funny Bone Comedy Club",
+      "area": "Orlando (I-Drive area)",
+      "price": "See link",
+      "url": "https://eventguide.com/orlando/days/2026/12/27.htm",
+      "source": "EventGuide"
     },
     {
       "id": "straight-no-chaser-2026-12-27-walt-disney-theater-at-dr-phillips-center",
@@ -799,6 +833,18 @@
       "url": "https://www.campingworldstadium.com/events/detail/pop-tarts-bowl-2026",
       "image": "https://www.campingworldstadium.com/assets/img/IMG_6892-a147e8c975.jpeg",
       "source": "Camping World Stadium"
+    },
+    {
+      "id": "asian-lantern-festival-into-the-wild-festival-nights-2026-12-29-central-florida-zoo",
+      "title": "Asian Lantern Festival: Into the Wild - Festival Nights",
+      "category": "fun",
+      "start": "2026-12-29T18:00:00-05:00",
+      "end": "2026-12-29T22:00:00-05:00",
+      "venue": "Central Florida Zoo",
+      "area": "Sanford",
+      "price": "See link",
+      "url": "https://eventguide.com/orlando/days/2026/12/29.htm",
+      "source": "EventGuide"
     },
     {
       "id": "glitz-and-glamour-gala-2026-12-29-coopers-hawk-international-dr",
@@ -1215,6 +1261,17 @@
       "price": "See link",
       "url": "https://www.eventbrite.com/e/gorgeous-first-fridays-day-one-tickets-2005723988442",
       "source": "Eventbrite"
+    },
+    {
+      "id": "orlando-solar-bears-vs-south-carolina-stingrays-2027-01-01-kia-center",
+      "title": "Orlando Solar Bears vs. South Carolina Stingrays",
+      "category": "fun",
+      "start": "2027-01-01T19:00:00-05:00",
+      "venue": "Kia Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://orlandoshowguide.com/calendar/2027-01/",
+      "source": "Orlando Show Guide"
     },
     {
       "id": "1st-day-out-new-year-s-day-celebration-2027-in-orlando-2027-01-01-euphoria-downtown-orlando",
