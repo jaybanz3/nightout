@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T08:12:04-05:00",
+  "updated": "2026-12-21T14:13:07-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -492,6 +492,18 @@
       "source": "Downtown Orlando"
     },
     {
+      "id": "wall-street-plaza-rolling-2026-12-25-wall-street-plaza",
+      "title": "Wall Street Plaza Rolling",
+      "category": "fun",
+      "start": "2026-12-25T16:00:00-05:00",
+      "end": "2026-12-25T23:59:00-05:00",
+      "venue": "Wall Street Plaza",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.orlando.gov/Events/Wall-Street-Rolling-2027",
+      "source": "City of Orlando"
+    },
+    {
       "id": "drunk-on-xmas-at-cosmo-downtown-2026-12-25-cosmo-downtown",
       "title": "DRUNK ON XMAS at COSMO DOWNTOWN",
       "category": "fun",
@@ -549,6 +561,18 @@
       "price": "See link",
       "url": "https://kpoptracker.net/us/events/orlando/midnight-on-horizon/",
       "source": "Kpop Tracker"
+    },
+    {
+      "id": "wall-street-plaza-rolling-2026-12-26-wall-street-plaza",
+      "title": "Wall Street Plaza Rolling",
+      "category": "fun",
+      "start": "2026-12-26T12:00:00-05:00",
+      "end": "2026-12-26T23:59:00-05:00",
+      "venue": "Wall Street Plaza",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.orlando.gov/Events/Wall-Street-Rolling-2027",
+      "source": "City of Orlando"
     },
     {
       "id": "the-kings-of-latin-jazz-tito-puente-jr-nestor-torres-2026-12-26-judsons-live",
@@ -1251,6 +1275,18 @@
       "source": "Bungalower"
     },
     {
+      "id": "wall-street-plaza-rolling-2027-01-01-wall-street-plaza",
+      "title": "Wall Street Plaza Rolling",
+      "category": "fun",
+      "start": "2027-01-01T16:00:00-05:00",
+      "end": "2027-01-01T23:59:00-05:00",
+      "venue": "Wall Street Plaza",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.orlando.gov/Events/Wall-Street-Rolling-2027",
+      "source": "City of Orlando"
+    },
+    {
       "id": "gorgeous-first-fridays-day-one-2027-01-01-blue-martini-lounge-pointe-orlando",
       "title": "Gorgeous - First Fridays - DAY ONE",
       "category": "fun",
@@ -1635,6 +1671,19 @@
       "url": "https://www.meetup.com/wealthmeetups/events/317596079/",
       "image": "https://secure.meetupstatic.com/photos/event/3/0/5/6/600_537312374.jpeg",
       "source": "Meetup"
+    },
+    {
+      "id": "ieee-cvf-wacv-2027-2027-01-04-disney-springs",
+      "title": "IEEE/CVF Winter Conference on Applications of Computer Vision (WACV 2027)",
+      "category": "business",
+      "start": "2027-01-04T09:00:00-05:00",
+      "end": "2027-01-08T17:00:00-05:00",
+      "venue": "Disney Springs",
+      "area": "Lake Buena Vista",
+      "price": "From $275",
+      "url": "https://wacv.thecvf.com/",
+      "image": "https://media.eventhosts.cc/Conferences/WACV2027/wacv27-hero.jpg",
+      "source": "IEEE / CVF"
     },
     {
       "id": "seaworld-orlandos-three-kings-celebration-2027-01-04-seaworld-orlando",
