@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T14:10:05-05:00",
+  "updated": "2026-12-20T20:12:08-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -38,43 +38,6 @@
       "source": "Orlando Ballet"
     },
     {
-      "id": "tcg-takeover-2026-12-20-kia-center",
-      "title": "TCG Takeover",
-      "category": "fun",
-      "start": "2026-12-20T10:00:00-05:00",
-      "end": "2026-12-20T18:00:00-05:00",
-      "venue": "Kia Center",
-      "area": "Downtown Orlando",
-      "price": "$25 general admission; $100 VIP",
-      "url": "https://tcgexpos.com/event/tcg-takeover-kia-center/",
-      "image": "https://tcgexpos.com/wp-content/uploads/2026/11/tcg-takeover-kia-center-flyer.webp",
-      "source": "TCG Expos"
-    },
-    {
-      "id": "holiday-milk-mart-2026-12-20-the-milk-district",
-      "title": "Holiday Milk Mart",
-      "category": "fun",
-      "start": "2026-12-20T12:00:00-05:00",
-      "end": "2026-12-20T18:00:00-05:00",
-      "venue": "The Milk District",
-      "area": "Milk District",
-      "price": "See link",
-      "url": "https://www.orlando.gov/Events/Holiday-Milk-Mart",
-      "source": "City of Orlando"
-    },
-    {
-      "id": "una-navidad-sin-ti-a-bad-bunny-christmas-market-2026-12-20-la-bodega-2178-packing-district-way",
-      "title": "Una Navidad Sin Ti: A Bad Bunny Christmas Market",
-      "category": "fun",
-      "start": "2026-12-20T12:00:00-05:00",
-      "end": "2026-12-20T16:00:00-05:00",
-      "venue": "La Bodega, 2178 Packing District Way",
-      "area": "Packing District",
-      "price": "Free",
-      "url": "https://www.bodegamarketorlando.com/events/una-navidad-sin-ti-a-bad-bunny-christmas-market",
-      "source": "La Bodega"
-    },
-    {
       "id": "oh-what-fun-sunday-family-fun-days-2026-12-20-lake-nona-town-center",
       "title": "Sunday Family Fun Days at Oh, What Fun!",
       "category": "fun",
@@ -85,30 +48,6 @@
       "price": "See link",
       "url": "https://www.ohwhatfunlakenona.com/calendar/sunday-family-fun-days-dec-20",
       "source": "Oh, What Fun! Lake Nona"
-    },
-    {
-      "id": "aleksandra-vargas-aletier-band-dtolive-2026-12-20-lake-eola-amphitheater",
-      "title": "Aleksandra Vargas and the Aletier Band - DTOLive!",
-      "category": "fun",
-      "start": "2026-12-20T18:00:00-05:00",
-      "end": "2026-12-20T19:30:00-05:00",
-      "venue": "Lake Eola Amphitheater",
-      "area": "Downtown Orlando",
-      "price": "Free",
-      "url": "https://www.orlando.gov/Events/Aleksandra-Vargas-and-the-Aletier-Band-DTOLive-Holiday",
-      "source": "City of Orlando"
-    },
-    {
-      "id": "storm-large-holiday-ordeal-2026-12-20-judson-s-live-at-dr-phillips-center",
-      "title": "Storm Large: Holiday Ordeal",
-      "category": "fun",
-      "start": "2026-12-20T18:00:00-05:00",
-      "end": "2026-12-20T19:30:00-05:00",
-      "venue": "Judson's Live at Dr. Phillips Center",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.downtownorlando.com/Fun/Events/Storm-Large-Holiday-Ordeal",
-      "source": "Downtown Orlando"
     },
     {
       "id": "magic-meetup-machine-event-december-20th-2026-12-20-online",
@@ -643,6 +582,18 @@
       "area": "Downtown Orlando",
       "price": "See link",
       "url": "https://www.eventbrite.com/e/the-perfect-holiday-christmas-night-in-orlando-euphoria-downtown-tickets-2005829831020",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "rompiendo-el-2027-2026-12-26-evolution-network",
+      "title": "Rompiendo El 2027",
+      "category": "business",
+      "start": "2026-12-26T10:00:00-05:00",
+      "end": "2026-12-26T16:00:00-05:00",
+      "venue": "Evolution Network, 2400 Sand Lake Rd Ste 777",
+      "area": "South Orlando",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/rompiendo-el-2027-tickets-2005821406823",
       "source": "Eventbrite"
     },
     {
@@ -1487,6 +1438,18 @@
       "source": "AllEvents"
     },
     {
+      "id": "snow-white-and-the-seven-dwarfs-2027-01-02-steinmetz-hall",
+      "title": "Snow White and the Seven Dwarfs — by The United European Ballet Company",
+      "category": "fun",
+      "start": "2027-01-02T16:00:00-05:00",
+      "venue": "Steinmetz Hall at Dr. Phillips Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://bungalower.com/events/snow-white-and-the-seven-dwarfs-by-the-united-euro-e13d7ad8/",
+      "image": "https://img.drphillipscenter.org/zSuSbIINCW-e5ejo_lksXx49SgRuapKX_oy5ACGmXO8/c:4002:2101:fp:0.5:0.33/s:1200:630:1/aHR0cHM6Ly9kcnBoaWxsaXBzY2VudGVyLm9yZy8vY21zX2ZpbGVzL3N5c3RlbS9pbWFnZXMvaW1nNTE2NF9vcmlnLmpwZw",
+      "source": "Bungalower"
+    },
+    {
       "id": "ucf-knights-vs-utah-utes-2027-01-02-addition-financial-arena",
       "title": "UCF Knights vs. Utah Utes",
       "category": "fun",
@@ -1520,6 +1483,19 @@
       "url": "https://feverup.com/m/859306",
       "image": "https://applications-media.feverup.com/image/upload/f_auto,ar_15:8,c_fill/fever2/plan/photo/ae84d566-90a2-477c-9515-dde6f94ae332.jpg",
       "source": "Fever"
+    },
+    {
+      "id": "a-musical-tribute-to-frank-sinatra-starring-tony-sands-2027-01-02-blue-bamboo-center-for-the-arts",
+      "title": "A Musical Tribute to Frank Sinatra starring Tony Sands",
+      "category": "fun",
+      "start": "2027-01-02T20:00:00-05:00",
+      "end": "2027-01-03T00:00:00-05:00",
+      "venue": "Blue Bamboo Center for the Arts",
+      "area": "Winter Park",
+      "price": "See link",
+      "url": "https://bungalower.com/events/events/a-musical-tribute-to-frank-sinatra-starring-tony-s-6d8efe0f/",
+      "image": "https://s3.amazonaws.com/opendate-aws-assets/confirms/website_event_images/000/795/483/compressed/open-uri20261102-888-ri44is.jpg?1793641606",
+      "source": "Bungalower"
     },
     {
       "id": "el-chacal-2027-01-02-house-of-blues-orlando",
@@ -1594,6 +1570,18 @@
       "source": "Eventbrite"
     },
     {
+      "id": "assel-jean-pierre-trio-2027-01-03-judsons-live-at-dr-phillips-center",
+      "title": "Assel Jean-Pierre Trio",
+      "category": "fun",
+      "start": "2027-01-03T17:00:00-05:00",
+      "venue": "Judson's Live at Dr. Phillips Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://bungalower.com/events/assel-jean-pierre-trio-at-judson-s-live-dr-phillip-52c45218/",
+      "image": "https://img.drphillipscenter.org/qfbhPKfhAJViZUcsgIAZ_djx79teghyjRpqEAX1NsMA/c:4002:2101:fp:0.5:0.33/s:1200:630:1/aHR0cHM6Ly9kcnBoaWxsaXBzY2VudGVyLm9yZy8vY21zX2ZpbGVzL3N5c3RlbS9pbWFnZXMvaW1nNjA3Ml9vcmlnLmpwZw",
+      "source": "Bungalower"
+    },
+    {
       "id": "forever-my-rb-block-party-2027-01-03-wall-street-plaza",
       "title": "Forever My R&B Block Party",
       "category": "fun",
@@ -1628,6 +1616,19 @@
       "price": "See link",
       "url": "https://www.nba.com/game/mem-vs-orl-0022600504",
       "source": "NBA.com"
+    },
+    {
+      "id": "rejuvenation-orchestra-sam-rivers-legacy-public-rehearsal-2027-01-03-timucua-arts-foundation",
+      "title": "Rejuvenation Orchestra – Sam Rivers Legacy: Public Rehearsal",
+      "category": "fun",
+      "start": "2027-01-03T19:00:00-05:00",
+      "end": "2027-01-03T21:00:00-05:00",
+      "venue": "Timucua Arts Foundation",
+      "area": "SoDo",
+      "price": "Pay what you like",
+      "url": "https://bungalower.com/events/rejuvenation-orchestra-sam-rivers-legacy-public-re-e36e57be/",
+      "image": "https://timucua.com/wp-content/uploads/2024/05/Rejuvenation-Orchestra-1600x900-Edited-1.jpg",
+      "source": "Bungalower"
     },
     {
       "id": "candlelight-the-lord-of-the-rings-2027-01-03-orlando-museum-of-art",
