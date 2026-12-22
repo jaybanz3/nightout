@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T20:18:40-05:00",
+  "updated": "2026-12-22T08:13:42-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -14,18 +14,6 @@
       "source": "Things To Do ORL"
     },
     {
-      "id": "the-office-party-holiday-musical-extravaganza-show-2026-12-04-renaissance-theatre-co",
-      "title": "The Office Party Holiday Musical Extravaganza Show",
-      "category": "fun",
-      "start": "2026-12-04T00:00:00-05:00",
-      "end": "2026-12-21T23:59:00-05:00",
-      "venue": "Renaissance Theatre Co.",
-      "area": "Orlando (Ivanhoe Village)",
-      "price": "$23-$55",
-      "url": "https://www.orlandoweekly.com/orlando-guides/holiday-guide/a-rundown-of-orlandos-best-holiday-theatrical-offerings-for-2026/",
-      "source": "Orlando Weekly"
-    },
-    {
       "id": "orlando-ballet-the-nutcracker-2026-12-04-steinmetz-hall",
       "title": "Orlando Ballet's The Nutcracker",
       "category": "fun",
@@ -36,30 +24,6 @@
       "price": "See link",
       "url": "https://www.orlandoballet.org/performances-events/the-nutcracker/",
       "source": "Orlando Ballet"
-    },
-    {
-      "id": "orlandopreneur-cigar-mastermind-2026-12-21-wall-street-cantina",
-      "title": "OrlandoPreneur Cigar Mastermind!",
-      "category": "business",
-      "start": "2026-12-21T20:30:00-05:00",
-      "end": "2026-12-21T22:30:00-05:00",
-      "venue": "Wall Street Cantina",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.meetup.com/orlandopreneur/events/pffhbvyjcqbcc/",
-      "source": "Meetup"
-    },
-    {
-      "id": "launch-increase-deal-flow-business-using-ai-2026-12-21-online",
-      "title": "Special Event: Launch Increase your Deal Flow & Business Using AI",
-      "category": "business",
-      "start": "2026-12-21T20:35:00-05:00",
-      "venue": "Online",
-      "area": "Online (Orlando)",
-      "price": "See link",
-      "url": "https://www.meetup.com/real-estate-wealth-institute-orlando/events/317598977/",
-      "image": "https://secure.meetupstatic.com/photos/event/3/a/7/3/600_537314963.jpeg",
-      "source": "Meetup"
     },
     {
       "id": "using-media-and-ai-literacy-tools-2026-12-22-south-trail-branch-library",
@@ -708,6 +672,17 @@
       "source": "Bungalower"
     },
     {
+      "id": "oviedo-business-networking-meeting-2026-12-29-marlows-tavern-oviedo",
+      "title": "Oviedo Business Networking Meeting",
+      "category": "business",
+      "start": "2026-12-29T07:45:00-05:00",
+      "venue": "Marlow's Tavern",
+      "area": "Oviedo",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/oviedo-business-networking-meeting-tickets-2005786798308",
+      "source": "Eventbrite"
+    },
+    {
       "id": "free-sax-concert-motown-hits-2026-12-29-corner-rose-tea-room",
       "title": "Free Sax Concert: Motown Hits",
       "category": "fun",
@@ -848,6 +823,17 @@
       "url": "https://bungalower.com/events/adi-s-love-fest-at-anthem-orlando-tuesday-december-f059461f/",
       "image": "https://anthemorlando.com/wp-content/uploads/2026/12/adis-love-fest-new-years-edition-drag-show-anthem-orlando-12-29-2026-scaled.jpg",
       "source": "Bungalower"
+    },
+    {
+      "id": "referral-networking-meeting-winter-park-area-2026-12-30-369-n-new-york-ave",
+      "title": "Referral Networking Meeting Winter Park Area",
+      "category": "business",
+      "start": "2026-12-30T07:45:00-05:00",
+      "venue": "369 N New York Ave",
+      "area": "Winter Park",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/referral-networking-meeting-winter-park-area-tickets-530816896627",
+      "source": "Eventbrite"
     },
     {
       "id": "1-million-cups-orlando-weekly-meetup-2026-12-30-frontline-innovation-studios",
@@ -1630,6 +1616,17 @@
       "source": "Eventbrite"
     },
     {
+      "id": "mecum-kissimmee-2027-2027-01-05-osceola-heritage-park",
+      "title": "Mecum Kissimmee 2027",
+      "category": "fun",
+      "start": "2027-01-05T08:00:00-05:00",
+      "venue": "Osceola Heritage Park",
+      "area": "Kissimmee",
+      "price": "$30 (kids 12 & under free)",
+      "url": "https://www.mecum.com/auctions/kissimmee-2027/",
+      "source": "Mecum Auctions"
+    },
+    {
       "id": "prosper-and-flourish-women-in-business-networking-2027-01-05-marketplace-at-avalon-park",
       "title": "Prosper & Flourish Women in Business Networking",
       "category": "business",
@@ -1691,6 +1688,17 @@
       "price": "See link",
       "url": "https://www.nba.com/magic/game/0022600518-clippers-vs-magic-orlando-fl-01-05-2027",
       "source": "NBA.com"
+    },
+    {
+      "id": "wayne-escoffery-quartet-2027-01-05-judsons-live-dr-phillips-center",
+      "title": "Wayne Escoffery Quartet",
+      "category": "fun",
+      "start": "2027-01-05T19:30:00-05:00",
+      "venue": "Judson's Live at Dr. Phillips Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://allevents.in/orlando/wayne-escoffery-quartet/200031010573522",
+      "source": "AllEvents"
     }
   ]
 }
