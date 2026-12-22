@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T14:13:07-05:00",
+  "updated": "2026-12-21T20:18:40-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -36,85 +36,6 @@
       "price": "See link",
       "url": "https://www.orlandoballet.org/performances-events/the-nutcracker/",
       "source": "Orlando Ballet"
-    },
-    {
-      "id": "orlandopreneur-monthly-startup-happy-hour-2026-12-21-debonair",
-      "title": "OrlandoPreneur Monthly Startup Happy Hour",
-      "category": "business",
-      "start": "2026-12-21T17:30:00-05:00",
-      "end": "2026-12-21T20:00:00-05:00",
-      "venue": "Debonair Supper Club",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.meetup.com/orlandopreneur/events/wrwdbvyjcqbcc/",
-      "source": "Meetup"
-    },
-    {
-      "id": "adam-biner-a-jewish-boys-love-letter-to-christmas-2026-12-21-judsons-live",
-      "title": "Adam Biner: A Jewish Boy's Love Letter to Christmas",
-      "category": "fun",
-      "start": "2026-12-21T19:00:00-05:00",
-      "venue": "Judson's Live at Dr. Phillips Center",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.visitorlando.com/event/adam-biner%3a-a-jewish-boys-love-letter-to-christmas/35436/",
-      "source": "Visit Orlando"
-    },
-    {
-      "id": "nurse-blake-2026-12-21-funny-bone-comedy-club",
-      "title": "Nurse Blake",
-      "category": "fun",
-      "start": "2026-12-21T19:00:00-05:00",
-      "venue": "Funny Bone Comedy Club",
-      "area": "Orlando (I-Drive area)",
-      "price": "See link",
-      "url": "https://orlandoshowguide.com/calendar/2026-12/",
-      "source": "Orlando Show Guide"
-    },
-    {
-      "id": "orlando-magic-vs-sacramento-kings-2026-12-21-kia-center",
-      "title": "Orlando Magic vs. Sacramento Kings",
-      "category": "fun",
-      "start": "2026-12-21T19:00:00-05:00",
-      "venue": "Kia Center",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.kiacenter.com/events/detail/orlando-magic-vs-sacramento-kings-122126",
-      "source": "Kia Center"
-    },
-    {
-      "id": "the-moss-park-strings-2026-12-21-lil-indies",
-      "title": "The Moss Park Strings",
-      "category": "fun",
-      "start": "2026-12-21T19:00:00-05:00",
-      "venue": "Lil' Indies",
-      "area": "Mills 50",
-      "price": "Free (21+)",
-      "url": "https://concerts.consequence.net/events/the-moss-park-strings-at-lil-indies-on-2026-12-21-19-00",
-      "source": "Consequence Live"
-    },
-    {
-      "id": "duane-forrest-tenderly-a-nat-king-cole-christmas-2026-12-21-pugh-theater",
-      "title": "Duane Forrest, Tenderly: A Nat King Cole Christmas",
-      "category": "fun",
-      "start": "2026-12-21T19:30:00-05:00",
-      "venue": "Alexis & Jim Pugh Theater at Dr. Phillips Center",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://artsinorlando.com/events/duane-forrest-tenderly-a-nat-king-cole-christmas/",
-      "source": "Arts in Orlando"
-    },
-    {
-      "id": "a-solaria-solstice-2026-12-21-orlando-museum-of-art",
-      "title": "Orlando Sings: A Solaria Solstice",
-      "category": "fun",
-      "start": "2026-12-21T20:00:00-05:00",
-      "venue": "Orlando Museum of Art",
-      "area": "Loch Haven Park",
-      "price": "See link",
-      "url": "https://orlandosings.org/26-27-season-program-3-a-solaria-solstice/",
-      "image": "https://orlandosings.org/wp-content/uploads/2026/10/A-Solaria-Solstice-1920x1080-1.png",
-      "source": "Orlando Sings"
     },
     {
       "id": "orlandopreneur-cigar-mastermind-2026-12-21-wall-street-cantina",
@@ -430,18 +351,6 @@
       "price": "See link",
       "url": "https://www.axs.com/events/1552822/a-very-broadway-christmas-tickets",
       "source": "AXS"
-    },
-    {
-      "id": "yoga-on-the-rooftop-2026-12-23-celine-orlando",
-      "title": "YOGA on the Rooftop",
-      "category": "fun",
-      "start": "2026-12-23T19:30:00-05:00",
-      "end": "2026-12-23T21:30:00-05:00",
-      "venue": "Celine Orlando",
-      "area": "Downtown Orlando",
-      "price": "Free (donations welcome)",
-      "url": "https://www.eventbrite.com/e/yoga-on-the-rooftop-wednesday-1223-tickets-2005636735466",
-      "source": "Eventbrite"
     },
     {
       "id": "christmas-pajama-party-r-b-vs-trap-2026-12-23-cosmo-downtown",
@@ -1719,6 +1628,69 @@
       "price": "$13 at door (Free RSVP)",
       "url": "https://www.eventbrite.com/e/dragged-from-the-grave-goth-drag-at-anthem-orlando-tickets-2005716445882",
       "source": "Eventbrite"
+    },
+    {
+      "id": "prosper-and-flourish-women-in-business-networking-2027-01-05-marketplace-at-avalon-park",
+      "title": "Prosper & Flourish Women in Business Networking",
+      "category": "business",
+      "start": "2027-01-05T09:00:00-05:00",
+      "end": "2027-01-05T11:00:00-05:00",
+      "venue": "Marketplace at Avalon Park",
+      "area": "Avalon Park",
+      "price": "See link",
+      "url": "https://allevents.in/bithlo/prosper-and-flourish-women-in-business-networking/200031187209900",
+      "image": "https://cdn-az.allevents.in/events7/banners/495f2935194e2e75d2f0c6a553d1ee228782c6c6172fe03cd55bb9df3d89b739-rimg-w1200-h676-dcf8f8f8-gmir?v=1796167859",
+      "source": "AllEvents"
+    },
+    {
+      "id": "musical-insights-demons-and-destiny-2027-01-05-the-plaza-live",
+      "title": "Musical Insights: \"Demons & Destiny\" Tchaikovsky's 4th Symphony with Eric Jacobsen",
+      "category": "fun",
+      "start": "2027-01-05T17:00:00-05:00",
+      "end": "2027-01-05T19:00:00-05:00",
+      "venue": "The Plaza Live",
+      "area": "The Milk District",
+      "price": "See link",
+      "url": "https://orlandophil.org/event/musical-insights-demons-destiny-tchaikovskys-4th-symphony-with-eric-jacobsen/",
+      "image": "https://orlandophil.org/wp-content/uploads/2026/07/Musical-Insights-Eric-1.jpg",
+      "source": "Orlando Philharmonic"
+    },
+    {
+      "id": "business-after-hours-lake-nona-chamber-of-commerce-2027-01-05-lime-fresh-mexican-grill",
+      "title": "Business After Hours Hosted by Lake Nona Chamber of Commerce",
+      "category": "business",
+      "start": "2027-01-05T17:30:00-05:00",
+      "end": "2027-01-05T19:30:00-05:00",
+      "venue": "Lime Fresh Mexican Grill, 7004 Tavistock Lakes Blvd Suite 132",
+      "area": "Lake Nona",
+      "price": "See link",
+      "url": "https://allevents.in/meadow-woods/business-after-hours-hosted-by-lake-nona-chamber-of-commerce-sponsored-by-lime-fresh-mexican-grill/200031080170809",
+      "image": "https://cdn-az.allevents.in/events2/banners/80e564bcbafb3d30fb6c2a47e5514136ff10eacc6696f9eb4a3eee8448860f6b-rimg-w960-h540-dcf8f8f8-gmir?v=1795093869",
+      "source": "AllEvents"
+    },
+    {
+      "id": "state-of-the-market-lessons-learned-and-2027-predictions-2027-01-05-grid-orlando",
+      "title": "State of the Market, Lessons Learned, and 2027 Predictions",
+      "category": "business",
+      "start": "2027-01-05T18:00:00-05:00",
+      "end": "2027-01-05T20:00:00-05:00",
+      "venue": "GRID Orlando, 11 S. Bumby Ave",
+      "area": "The Milk District",
+      "price": "See link",
+      "url": "https://www.meetup.com/grid-orlando/events/312772488/",
+      "image": "https://secure.meetupstatic.com/photos/event/1/0/2/8/600_532144136.jpeg",
+      "source": "Meetup"
+    },
+    {
+      "id": "orlando-magic-vs-la-clippers-2027-01-05-kia-center",
+      "title": "Orlando Magic vs. LA Clippers",
+      "category": "fun",
+      "start": "2027-01-05T19:00:00-05:00",
+      "venue": "Kia Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.nba.com/magic/game/0022600518-clippers-vs-magic-orlando-fl-01-05-2027",
+      "source": "NBA.com"
     }
   ]
 }
