@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T20:10:03-05:00",
+  "updated": "2026-12-23T08:19:18-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -24,99 +24,6 @@
       "price": "See link",
       "url": "https://www.orlandoballet.org/performances-events/the-nutcracker/",
       "source": "Orlando Ballet"
-    },
-    {
-      "id": "merry-market-2026-12-22-lake-eola-park",
-      "title": "Merry Market",
-      "category": "fun",
-      "start": "2026-12-22T17:30:00-05:00",
-      "end": "2026-12-22T21:30:00-05:00",
-      "venue": "Lake Eola Park",
-      "area": "Downtown Orlando",
-      "price": "Free",
-      "url": "https://www.orlando.gov/Events/Merry-Market-2026",
-      "source": "City of Orlando"
-    },
-    {
-      "id": "build-a-wine-workshop-at-cityarts-2026-12-22-cityarts",
-      "title": "Build-A-Wine Workshop at CityArts",
-      "category": "fun",
-      "start": "2026-12-22T18:00:00-05:00",
-      "end": "2026-12-22T20:15:00-05:00",
-      "venue": "CityArts",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/build-a-wine-workshop-at-cityarts-december-22-tickets-2004496243223",
-      "source": "Eventbrite"
-    },
-    {
-      "id": "holiday-market-2026-12-22-kaleidoscope-thornton-park",
-      "title": "Holiday Market",
-      "category": "fun",
-      "start": "2026-12-22T18:00:00-05:00",
-      "end": "2026-12-22T21:00:00-05:00",
-      "venue": "Kaleidoscope Thornton Park",
-      "area": "Thornton Park, Orlando",
-      "price": "See link",
-      "url": "https://www.kaleidoscopethorntonpark.com/calendar/holiday-market-1-wpnw8",
-      "source": "Kaleidoscope Thornton Park"
-    },
-    {
-      "id": "blue-man-group-2026-12-22-icon-park",
-      "title": "Blue Man Group",
-      "category": "fun",
-      "start": "2026-12-22T19:00:00-05:00",
-      "venue": "ICON Park",
-      "area": "International Drive",
-      "price": "See link",
-      "url": "https://concerts.consequence.net/events/blue-man-group-at-icon-park-on-2026-12-22-19-00",
-      "source": "Consequence Live"
-    },
-    {
-      "id": "long-for-rest-with-katana-torn-from-silence-breach-of-peace-and-playing-with-knives-2026-12-22-wills-pub",
-      "title": "Long For Rest with Katana, Torn From Silence, Breach of Peace, and Playing With Knives",
-      "category": "fun",
-      "start": "2026-12-22T19:00:00-05:00",
-      "venue": "Will's Pub",
-      "area": "Mills 50, Orlando",
-      "price": "$10/$15",
-      "url": "https://willspub.org/tm-attraction/long-for-rest/",
-      "source": "Will's Pub"
-    },
-    {
-      "id": "networking-and-new-connections-2026-12-22-online",
-      "title": "Networking and New Connections",
-      "category": "business",
-      "start": "2026-12-22T19:00:00-05:00",
-      "venue": "Online",
-      "area": "Orlando (Online)",
-      "price": "See link",
-      "url": "https://www.meetup.com/networking-with-the-right-ones/events/317756626/",
-      "image": "https://secure.meetupstatic.com/photos/event/3/3/0/5/600_537493061.jpeg",
-      "source": "Meetup"
-    },
-    {
-      "id": "christmas-with-soul-2026-12-22-wayne-densch-performing-arts-center",
-      "title": "Christmas with Soul",
-      "category": "fun",
-      "start": "2026-12-22T19:30:00-05:00",
-      "venue": "Wayne Densch Performing Arts Center",
-      "area": "Sanford",
-      "price": "$85.10 - $152.95",
-      "url": "https://eventguide.com/orlando/d/515618.htm",
-      "source": "EventGuide Orlando"
-    },
-    {
-      "id": "lip-gloss-id-s-2026-12-22-cosmo-downtown",
-      "title": "Lip Gloss & ID's",
-      "category": "fun",
-      "start": "2026-12-22T22:00:00-05:00",
-      "end": "2026-12-23T02:00:00-05:00",
-      "venue": "Cosmo Downtown",
-      "area": "Downtown Orlando",
-      "price": "Free for ladies with RSVP until 12 AM",
-      "url": "https://www.eventbrite.com/e/lip-gloss-ids-tickets-2006109679053",
-      "source": "Eventbrite"
     },
     {
       "id": "1-million-cups-orlando-weekly-meetup-2026-12-23-frontline-innovation-studios-organizer-notes-new-location-tbd-zoom-option",
@@ -1593,6 +1500,18 @@
       "source": "Orlando Philharmonic"
     },
     {
+      "id": "the-manifestation-club-gratitude-walk-2027-01-05-aguila-coffee",
+      "title": "The Manifestation Club Gratitude Walk",
+      "category": "fun",
+      "start": "2027-01-05T17:00:00-05:00",
+      "end": "2027-01-05T18:00:00-05:00",
+      "venue": "Águila Coffee",
+      "area": "Ivanhoe Village",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/the-manifestation-club-gratitude-walk-tickets-2006795109193",
+      "source": "Eventbrite"
+    },
+    {
       "id": "business-after-hours-lake-nona-chamber-of-commerce-2027-01-05-lime-fresh-mexican-grill",
       "title": "Business After Hours Hosted by Lake Nona Chamber of Commerce",
       "category": "business",
@@ -1663,6 +1582,42 @@
       "price": "See link",
       "url": "https://www.eventbrite.com/e/2027-future-ready-tickets-2007026609617",
       "source": "Eventbrite"
+    },
+    {
+      "id": "hevanx-dingo-release-show-2027-01-06-wills-pub",
+      "title": "HevanX Dingo Release Show with Montclair, huffaluffaguff, and Fortune Teller",
+      "category": "fun",
+      "start": "2027-01-06T19:00:00-05:00",
+      "venue": "Will's Pub",
+      "area": "Mills 50",
+      "price": "$10",
+      "url": "https://www.concertlands.com/events-aff/hevanx-dingo-release-show-with-montclair-huffaluffaguff-and-catnap-orlando-2027-01-06-c74dbe0e896942ac",
+      "image": "https://www.concertlands.com/images/events/a/v1/f2b1e5d85e41f8ec5c928eb86c4635e544d85f1f1a55c7af69e1c8c3eebaad63/m/img.jpg",
+      "source": "ConcertLands"
+    },
+    {
+      "id": "wicked-2027-01-06-walt-disney-theater",
+      "title": "Wicked",
+      "category": "fun",
+      "start": "2027-01-06T19:30:00-05:00",
+      "venue": "Walt Disney Theater at Dr. Phillips Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.drphillipscenter.org/events/tickets/2027/wicked/",
+      "image": "https://img.drphillipscenter.org/VowqqrBnLn4_w-dpedgTYUOMepTauKBN0sV-mWnywnY/c:1714:900/s:1200:630:1/aHR0cHM6Ly9kcnBoaWxsaXBzY2VudGVyLm9yZy8vY21zX2ZpbGVzL3N5c3RlbS9pbWFnZXMvaW1nNjg5Nl9vcmlnLmpwZw",
+      "source": "Dr. Phillips Center"
+    },
+    {
+      "id": "the-drag-queen-muppet-show-spectacular-2027-01-06-savoy-orlando",
+      "title": "The (Drag Queen) Muppet Show Spectacular",
+      "category": "fun",
+      "start": "2027-01-06T22:00:00-05:00",
+      "venue": "Savoy Orlando",
+      "area": "Ivanhoe Village",
+      "price": "$7",
+      "url": "https://www.savoyorlando.com/pages/events/drag-queen-muppet-show-spectacular-january-6",
+      "image": "https://www.savoyorlando.com/cdn/shop/files/Screenshot_2026-03-11_at_9.03.20_PM.png?v=1773278071",
+      "source": "Savoy Orlando"
     }
   ]
 }
