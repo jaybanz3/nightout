@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T14:10:25-05:00",
+  "updated": "2026-12-22T20:10:03-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -24,41 +24,6 @@
       "price": "See link",
       "url": "https://www.orlandoballet.org/performances-events/the-nutcracker/",
       "source": "Orlando Ballet"
-    },
-    {
-      "id": "rotary-club-of-winter-garden-lunch-meeting-2026-12-22-30-w-garden-ave",
-      "title": "Rotary Club of Winter Garden Lunch / Meeting",
-      "category": "business",
-      "start": "2026-12-22T11:45:00-05:00",
-      "end": "2026-12-22T15:00:00-05:00",
-      "venue": "30 W Garden Ave",
-      "area": "Winter Garden",
-      "price": "See link",
-      "url": "https://events.yodel.today/sworlando-fl/event/Rotary-Club-of-Winter-Garden/Rotary-Club-of-Winter-Garden-Lunch---Meeting/6a9b342f9e234e02195375f2",
-      "source": "Yodel SW Orlando"
-    },
-    {
-      "id": "look-for-clients-in-2027-four-steps-to-follow-2026-12-22-online",
-      "title": "Look for Clients in 2027: Four Steps to Follow [ONLINE]",
-      "category": "business",
-      "start": "2026-12-22T15:00:00-05:00",
-      "end": "2026-12-22T15:35:00-05:00",
-      "venue": "Online",
-      "area": "Online (Orlando)",
-      "price": "Free",
-      "url": "https://www.meetup.com/the-ai-launchpad/",
-      "source": "Meetup"
-    },
-    {
-      "id": "staffdna-cure-bowl-2026-12-22-acrisure-bounce-house",
-      "title": "StaffDNA Cure Bowl: Toledo vs. Georgia Southern",
-      "category": "fun",
-      "start": "2026-12-22T17:00:00-05:00",
-      "venue": "Acrisure Bounce House",
-      "area": "East Orlando (UCF)",
-      "price": "See link",
-      "url": "https://www.curebowl.com/toledo-and-georgia-southern-set-to-take-part-in-2026-staffdna-cure-bowl/",
-      "source": "StaffDNA Cure Bowl"
     },
     {
       "id": "merry-market-2026-12-22-lake-eola-park",
@@ -517,6 +482,17 @@
       "source": "Bungalower"
     },
     {
+      "id": "vibe-sip-and-learn-entrepreneurs-support-group-2026-12-27-central-business-district",
+      "title": "VIBE, Sip and Learn Entrepreneurs Support Group",
+      "category": "business",
+      "start": "2026-12-27T15:00:00-05:00",
+      "venue": "Central Business District",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/vibe-sip-and-learn-entrepreneurs-support-group-tickets-784863366457",
+      "source": "Eventbrite"
+    },
+    {
       "id": "tech-careers-skill-share-game-night-2026-12-27-ten10-brewing-company",
       "title": "Tech Careers Skill Share & Game Night @ Ten10 Brewing Company",
       "category": "business",
@@ -775,6 +751,18 @@
       "url": "https://bungalower.com/events/adi-s-love-fest-at-anthem-orlando-tuesday-december-f059461f/",
       "image": "https://anthemorlando.com/wp-content/uploads/2026/12/adis-love-fest-new-years-edition-drag-show-anthem-orlando-12-29-2026-scaled.jpg",
       "source": "Bungalower"
+    },
+    {
+      "id": "downtown-orlando-toastmasters-weekly-meeting-2026-12-30-unionwest",
+      "title": "Master Public Speaking with Downtown Orlando Toastmasters – Weekly Meeting",
+      "category": "business",
+      "start": "2026-12-30T07:30:00-05:00",
+      "end": "2026-12-30T08:45:00-05:00",
+      "venue": "UnionWest (601 W Livingston St, Room 111)",
+      "area": "Downtown Orlando",
+      "price": "Free",
+      "url": "https://www.eventbrite.com/e/master-public-speaking-with-downtown-orlando-toastmasters-weekly-meeting-tickets-1956442414929",
+      "source": "Eventbrite"
     },
     {
       "id": "referral-networking-meeting-winter-park-area-2026-12-30-369-n-new-york-ave",
