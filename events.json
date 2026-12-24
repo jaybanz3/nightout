@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T14:17:35-05:00",
+  "updated": "2026-12-23T20:11:15-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -26,18 +26,6 @@
       "source": "Orlando Ballet"
     },
     {
-      "id": "social-video-for-local-businesses-edit-faster-with-claude-2026-12-23-online",
-      "title": "Social Video for Local Businesses: Edit Faster with Claude [ONLINE]",
-      "category": "business",
-      "start": "2026-12-23T15:00:00-05:00",
-      "end": "2026-12-23T15:45:00-05:00",
-      "venue": "Online",
-      "area": "Online (Orlando)",
-      "price": "Free",
-      "url": "https://www.meetup.com/the-ai-launchpad/",
-      "source": "Meetup"
-    },
-    {
       "id": "asian-lantern-festival-into-the-wild-santa-nights-2026-12-23-central-florida-zoo",
       "title": "Asian Lantern Festival: Into the Wild - Santa Nights",
       "category": "fun",
@@ -45,17 +33,6 @@
       "end": "2026-12-23T22:00:00-05:00",
       "venue": "Central Florida Zoo",
       "area": "Sanford",
-      "price": "See link",
-      "url": "https://eventguide.com/orlando/days/2026/12/23.htm",
-      "source": "EventGuide"
-    },
-    {
-      "id": "candlelight-mozart-vs-beethoven-2026-12-23-orlando-museum-of-art",
-      "title": "Candlelight: Mozart vs. Beethoven",
-      "category": "fun",
-      "start": "2026-12-23T18:00:00-05:00",
-      "venue": "Orlando Museum of Art",
-      "area": "Loch Haven Park",
       "price": "See link",
       "url": "https://eventguide.com/orlando/days/2026/12/23.htm",
       "source": "EventGuide"
@@ -1561,6 +1538,19 @@
       "source": "Orlando AI Events"
     },
     {
+      "id": "orlando-fringe-winter-mini-fest-2027-01-06-orlando-family-stage",
+      "title": "The Orlando Fringe Winter Mini-Fest",
+      "category": "fun",
+      "start": "2027-01-06T13:00:00-05:00",
+      "end": "2027-01-10T23:55:00-05:00",
+      "venue": "Orlando Family Stage, 1001 E Princeton St",
+      "area": "Loch Haven Park",
+      "price": "$18 per show",
+      "url": "https://artsinorlando.com/events/the-orlando-fringe-winter-mini-fest/",
+      "image": "https://artsinorlando.com/wp-content/uploads/2026/10/event-featured-the-orlando-fringe-winter-mini-fest-1791298821-scaled-1024x683.jpeg",
+      "source": "Arts in Orlando"
+    },
+    {
       "id": "piroshky-piroshky-pop-up-orlando-2027-01-06-ivanhoe-park-lager-house",
       "title": "Piroshky Piroshky Pop-Up — Orlando",
       "category": "fun",
@@ -1597,6 +1587,18 @@
       "source": "ConcertLands"
     },
     {
+      "id": "vision-board-soulcial-2027-01-06-allure-restaurant-and-lounge",
+      "title": "Vision Board Soulcial",
+      "category": "fun",
+      "start": "2027-01-06T19:00:00-05:00",
+      "end": "2027-01-06T21:00:00-05:00",
+      "venue": "Allure Restaurant and Lounge, 13 W Pine St",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/vision-board-soulcial-tickets-2007168970422",
+      "source": "Eventbrite"
+    },
+    {
       "id": "wicked-2027-01-06-walt-disney-theater",
       "title": "Wicked",
       "category": "fun",
@@ -1619,6 +1621,17 @@
       "url": "https://www.savoyorlando.com/pages/events/drag-queen-muppet-show-spectacular-january-6",
       "image": "https://www.savoyorlando.com/cdn/shop/files/Screenshot_2026-03-11_at_9.03.20_PM.png?v=1773278071",
       "source": "Savoy Orlando"
+    },
+    {
+      "id": "bachman-turner-overdrive-no-speed-limit-tour-2027-2027-01-07-hard-rock-live-orlando",
+      "title": "Bachman-Turner Overdrive: No Speed Limit Tour 2027",
+      "category": "fun",
+      "start": "2027-01-07T19:30:00-05:00",
+      "venue": "Hard Rock Live Orlando",
+      "area": "Universal Orlando / CityWalk",
+      "price": "From $67.50",
+      "url": "https://entertainment.hardrock.com/events/bachman-turner-2027",
+      "source": "Hard Rock Live Orlando"
     }
   ]
 }
