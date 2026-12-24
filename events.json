@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T20:11:15-05:00",
+  "updated": "2026-12-24T08:18:00-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -24,63 +24,6 @@
       "price": "See link",
       "url": "https://www.orlandoballet.org/performances-events/the-nutcracker/",
       "source": "Orlando Ballet"
-    },
-    {
-      "id": "asian-lantern-festival-into-the-wild-santa-nights-2026-12-23-central-florida-zoo",
-      "title": "Asian Lantern Festival: Into the Wild - Santa Nights",
-      "category": "fun",
-      "start": "2026-12-23T18:00:00-05:00",
-      "end": "2026-12-23T22:00:00-05:00",
-      "venue": "Central Florida Zoo",
-      "area": "Sanford",
-      "price": "See link",
-      "url": "https://eventguide.com/orlando/days/2026/12/23.htm",
-      "source": "EventGuide"
-    },
-    {
-      "id": "orlando-magic-vs-charlotte-hornets-2026-12-23-kia-center",
-      "title": "Orlando Magic vs. Charlotte Hornets",
-      "category": "fun",
-      "start": "2026-12-23T19:00:00-05:00",
-      "venue": "Kia Center",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.kiacenter.com/events/detail/orlando-magic-vs-charlotte-hornets-122326",
-      "source": "Kia Center"
-    },
-    {
-      "id": "tanner-johnson-quartet-2026-12-23-judsons-live",
-      "title": "Tanner Johnson Quartet",
-      "category": "fun",
-      "start": "2026-12-23T19:00:00-05:00",
-      "venue": "Judson's Live at Dr. Phillips Center",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://concerts.consequence.net/events/tanner-johnson-quartet-at-judsons-live-at-dr-phillips-center-for-the-performing-arts-complex-on-2026-12-23-18-00",
-      "source": "Consequence Live"
-    },
-    {
-      "id": "a-very-broadway-christmas-2026-12-23-walt-disney-theater",
-      "title": "A Very Broadway Christmas",
-      "category": "fun",
-      "start": "2026-12-23T19:30:00-05:00",
-      "venue": "Walt Disney Theater at Dr. Phillips Center",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.axs.com/events/1552822/a-very-broadway-christmas-tickets",
-      "source": "AXS"
-    },
-    {
-      "id": "christmas-pajama-party-r-b-vs-trap-2026-12-23-cosmo-downtown",
-      "title": "CHRISTMAS PAJAMA PARTY: R&B VS TRAP",
-      "category": "fun",
-      "start": "2026-12-23T22:00:00-05:00",
-      "end": "2026-12-24T02:00:00-05:00",
-      "venue": "Cosmo Downtown",
-      "area": "Downtown Orlando",
-      "price": "See link (21+)",
-      "url": "https://www.eventbrite.com/e/christmas-pajama-party-rb-vs-trap-tickets-2000234948576",
-      "source": "Eventbrite"
     },
     {
       "id": "christmas-at-nona-church-moss-park-campus-2026-12-24-nona-church-moss-park-campus-11221-john-wycliffe-blvd",
@@ -1491,6 +1434,18 @@
       "source": "AllEvents"
     },
     {
+      "id": "grid-orlando-state-of-the-market-2027-01-05-alliance-culture-center",
+      "title": "GRID Orlando: State of the Market, Lessons Learned & 2027 Predictions",
+      "category": "business",
+      "start": "2027-01-05T17:30:00-05:00",
+      "end": "2027-01-05T20:00:00-05:00",
+      "venue": "Alliance Culture Center",
+      "area": "Orlando",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/grid-orlando-state-of-the-market-lessons-learned-2027-predictions-tickets-2006228341977",
+      "source": "Eventbrite"
+    },
+    {
       "id": "state-of-the-market-lessons-learned-and-2027-predictions-2027-01-05-grid-orlando",
       "title": "State of the Market, Lessons Learned, and 2027 Predictions",
       "category": "business",
@@ -1502,6 +1457,19 @@
       "url": "https://www.meetup.com/grid-orlando/events/312772488/",
       "image": "https://secure.meetupstatic.com/photos/event/1/0/2/8/600_532144136.jpeg",
       "source": "Meetup"
+    },
+    {
+      "id": "surf-expo-2027-01-05-orange-county-convention-center",
+      "title": "Surf Expo",
+      "category": "business",
+      "start": "2027-01-05T18:30:00-05:00",
+      "end": "2027-01-07T18:30:00-05:00",
+      "venue": "Orange County Convention Center",
+      "area": "I-Drive",
+      "price": "See link",
+      "url": "https://allevents.in/orlando/surf-expo/3700030978004148",
+      "image": "https://cdn-az.allevents.in/events7/banners/ef018ea0-d94a-11f1-903c-1fb53f357c14-rimg-w1200-h800-dc080808-gmir.jpg?v=1793905128",
+      "source": "AllEvents"
     },
     {
       "id": "orlando-magic-vs-la-clippers-2027-01-05-kia-center",
@@ -1623,6 +1591,31 @@
       "source": "Savoy Orlando"
     },
     {
+      "id": "scaling-without-scaling-overhead-2027-01-07-the-citrus-club",
+      "title": "Scaling Without Scaling Overhead | Defense & Aerospace Executive Workshop",
+      "category": "business",
+      "start": "2027-01-07T17:30:00-05:00",
+      "end": "2027-01-07T20:30:00-05:00",
+      "venue": "The Citrus Club",
+      "area": "Downtown Orlando",
+      "price": "$49–$69",
+      "url": "https://allevents.in/orlando/scaling-without-scaling-overhead-defense-and-aerospace-executive-workshop/100002006253350779",
+      "image": "https://cdn2.allevents.in/thumbs/thumb6b26c90c81e99.jpg",
+      "source": "AllEvents"
+    },
+    {
+      "id": "orlando-magic-vs-cleveland-cavaliers-2027-01-07-kia-center",
+      "title": "Orlando Magic vs. Cleveland Cavaliers",
+      "category": "fun",
+      "start": "2027-01-07T19:00:00-05:00",
+      "venue": "Kia Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.nba.com/magic/game/0022600532-cavaliers-vs-magic-orlando-fl-01-07-2027",
+      "image": "https://cdn.nba.com/teams/uploads/sites/1610612753/2025/06/Orlando-Magic-icon-logo.png",
+      "source": "Orlando Show Guide"
+    },
+    {
       "id": "bachman-turner-overdrive-no-speed-limit-tour-2027-2027-01-07-hard-rock-live-orlando",
       "title": "Bachman-Turner Overdrive: No Speed Limit Tour 2027",
       "category": "fun",
@@ -1632,6 +1625,18 @@
       "price": "From $67.50",
       "url": "https://entertainment.hardrock.com/events/bachman-turner-2027",
       "source": "Hard Rock Live Orlando"
+    },
+    {
+      "id": "big-ed-and-friends-comedy-tour-2027-01-07-orlando-comedy-club",
+      "title": "Big Ed & Friends Comedy Tour – Thursday, January 7th",
+      "category": "fun",
+      "start": "2027-01-07T20:00:00-05:00",
+      "end": "2027-01-07T22:00:00-05:00",
+      "venue": "Orlando Comedy Club at Calypso Bar & Grill",
+      "area": "Orlando",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/big-ed-friends-comedy-tour-thursday-january-7th-tickets-2004266581298",
+      "source": "Eventbrite"
     }
   ]
 }
