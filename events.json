@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T14:12:09-05:00",
+  "updated": "2026-12-24T20:15:20-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -24,18 +24,6 @@
       "price": "See link",
       "url": "https://www.orlandoballet.org/performances-events/the-nutcracker/",
       "source": "Orlando Ballet"
-    },
-    {
-      "id": "christmas-at-nona-church-moss-park-campus-2026-12-24-nona-church-moss-park-campus-11221-john-wycliffe-blvd",
-      "title": "Christmas at Nona Church Moss Park Campus",
-      "category": "fun",
-      "start": "2026-12-24T15:30:00-05:00",
-      "end": "2026-12-24T19:30:00-05:00",
-      "venue": "Nona Church Moss Park Campus, 11221 John Wycliffe Blvd",
-      "area": "Lake Nona",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/christmas-at-nona-church-moss-park-campus-tickets-2004953873006",
-      "source": "Eventbrite"
     },
     {
       "id": "grand-market-party-orlando-2026-12-24-star-ballroom",
@@ -1579,6 +1567,18 @@
       "source": "Savoy Orlando"
     },
     {
+      "id": "w-park-national-title-ai-real-estate-ce-by-craig-grant-2027-01-07-mpire-financial",
+      "title": "W. Park National Title presents AI & Real Estate CE by Craig Grant",
+      "category": "business",
+      "start": "2027-01-07T12:00:00-05:00",
+      "end": "2027-01-07T15:00:00-05:00",
+      "venue": "Mpire Financial NMLS 2108504, 189 S Orange Ave #2020",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.orlandoaievents.com/",
+      "source": "Orlando AI Events"
+    },
+    {
       "id": "futura-nona-cove-grand-opening-2027-01-07-futura-at-nona-cove",
       "title": "FUTURA Nona Cove Grand Opening & Ribbon Cutting",
       "category": "business",
@@ -1650,6 +1650,98 @@
       "url": "https://www.meetup.com/downtown-orlando-social/events/xbtjcvykccbkb/",
       "image": "https://secure.meetupstatic.com/photos/event/1/8/e/5/600_537546373.jpeg",
       "source": "Meetup"
+    },
+    {
+      "id": "using-media-and-ai-literacy-tools-2027-01-08-fairview-shores-branch-library",
+      "title": "Using Media & AI Literacy Tools",
+      "category": "business",
+      "start": "2027-01-08T10:30:00-05:00",
+      "end": "2027-01-08T11:30:00-05:00",
+      "venue": "Fairview Shores Branch Library",
+      "area": "Fairview Shores / North Orlando",
+      "price": "Free (in-district) / $10 out-of-district",
+      "url": "https://www.orlandoaievents.com/",
+      "source": "Orlando AI Events"
+    },
+    {
+      "id": "accelerators-networking-event-january-2027-2027-01-08-online",
+      "title": "Accelerators Networking Event - January 2027",
+      "category": "business",
+      "start": "2027-01-08T12:00:00-05:00",
+      "end": "2027-01-08T13:30:00-05:00",
+      "venue": "Online",
+      "area": "Online",
+      "price": "See link",
+      "url": "https://allevents.in/orlando-florida/accelerators-networking-event-january-2027/200030936627045",
+      "image": "https://cdn-az.allevents.in/events3/banners/2a82e0c6c517828219652ba5c67fef8aa4218a8ea82ab38aa66190c0fdbd212a-rimg-w1200-h630-dc081828-gmir?v=1793319284",
+      "source": "AllEvents"
+    },
+    {
+      "id": "ordinary-boys-smiths-morrissey-tribute-2027-01-08-house-of-blues-orlando",
+      "title": "Ordinary Boys - The Smiths & Morrissey Tribute",
+      "category": "fun",
+      "start": "2027-01-08T19:00:00-05:00",
+      "venue": "House of Blues Orlando",
+      "area": "Disney Springs",
+      "price": "From $45",
+      "url": "https://orlandoshowguide.com/calendar/2027-01/",
+      "source": "Orlando Show Guide"
+    },
+    {
+      "id": "orlando-solar-bears-vs-jacksonville-icemen-2027-01-08-kia-center",
+      "title": "Orlando Solar Bears vs. Jacksonville IceMen",
+      "category": "fun",
+      "start": "2027-01-08T19:00:00-05:00",
+      "venue": "Kia Center",
+      "area": "Downtown Orlando",
+      "price": "From $50",
+      "url": "https://orlandoshowguide.com/calendar/2027-01/",
+      "source": "Orlando Show Guide"
+    },
+    {
+      "id": "special-efx-featuring-chieli-minucci-2027-01-08-judsons-live-dr-phillips-center",
+      "title": "Special EFX featuring Chieli Minucci",
+      "category": "fun",
+      "start": "2027-01-08T19:00:00-05:00",
+      "venue": "Judson's Live at Dr. Phillips Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.songkick.com/concerts/43355164-special-efx-featuring-chieli-minucci-at-judsons-live-dr-phillips-center",
+      "image": "https://images.sk-static.com/images/media/img/col6/20241123-004058-114920.jpg",
+      "source": "Songkick"
+    },
+    {
+      "id": "danny-gokey-2027-01-08-the-plaza-live",
+      "title": "Danny Gokey",
+      "category": "fun",
+      "start": "2027-01-08T20:00:00-05:00",
+      "venue": "The Plaza Live",
+      "area": "Milk District",
+      "price": "From $91",
+      "url": "https://orlandoshowguide.com/calendar/2027-01/",
+      "source": "Orlando Show Guide"
+    },
+    {
+      "id": "queensryche-2027-01-08-hard-rock-live-orlando",
+      "title": "Queensryche",
+      "category": "fun",
+      "start": "2027-01-08T20:00:00-05:00",
+      "venue": "Hard Rock Live Orlando",
+      "area": "Universal CityWalk",
+      "price": "From $97",
+      "url": "https://orlandoshowguide.com/calendar/2027-01/",
+      "source": "Orlando Show Guide"
+    },
+    {
+      "id": "bradeazy-2027-01-08-celine-orlando",
+      "title": "bradeazy",
+      "category": "fun",
+      "start": "2027-01-08T22:00:00-05:00",
+      "venue": "Celine Orlando",
+      "area": "Downtown Orlando",
+      "price": "From $45",
+      "url": "https://orlandoshowguide.com/calendar/2027-01/",
+      "source": "Orlando Show Guide"
     }
   ]
 }
