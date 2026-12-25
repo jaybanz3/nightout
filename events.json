@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T20:15:20-05:00",
+  "updated": "2026-12-25T08:18:58-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -24,30 +24,6 @@
       "price": "See link",
       "url": "https://www.orlandoballet.org/performances-events/the-nutcracker/",
       "source": "Orlando Ballet"
-    },
-    {
-      "id": "grand-market-party-orlando-2026-12-24-star-ballroom",
-      "title": "GRAND MARKET PARTY ORLANDO",
-      "category": "fun",
-      "start": "2026-12-24T21:00:00-05:00",
-      "end": "2026-12-25T02:00:00-05:00",
-      "venue": "Star Ballroom",
-      "area": "Orlando (Orange Blossom Trail)",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/grand-market-party-orlando-tickets-2005297877934",
-      "source": "Eventbrite"
-    },
-    {
-      "id": "prelude-music-to-midnight-mass-2026-12-24-cathedral-church-of-saint-luke",
-      "title": "Prelude Music to Midnight Mass",
-      "category": "fun",
-      "start": "2026-12-24T22:30:00-05:00",
-      "end": "2026-12-24T23:00:00-05:00",
-      "venue": "Cathedral Church of Saint Luke",
-      "area": "Downtown Orlando",
-      "price": "Free",
-      "url": "https://www.downtownorlando.com/Fun/Events/Prelude-Music-to-Midnight-Mass",
-      "source": "Downtown Orlando"
     },
     {
       "id": "wall-street-plaza-rolling-2026-12-25-wall-street-plaza",
@@ -1675,6 +1651,17 @@
       "url": "https://allevents.in/orlando-florida/accelerators-networking-event-january-2027/200030936627045",
       "image": "https://cdn-az.allevents.in/events3/banners/2a82e0c6c517828219652ba5c67fef8aa4218a8ea82ab38aa66190c0fdbd212a-rimg-w1200-h630-dc081828-gmir?v=1793319284",
       "source": "AllEvents"
+    },
+    {
+      "id": "candlelight-featuring-vivaldis-four-seasons-2027-01-08-azalea-lodge-at-mead-garden",
+      "title": "Candlelight: Featuring Vivaldi's Four Seasons",
+      "category": "fun",
+      "start": "2027-01-08T18:15:00-05:00",
+      "venue": "Azalea Lodge at Mead Botanical Garden",
+      "area": "Winter Park",
+      "price": "See link",
+      "url": "https://feverup.com/m/124721",
+      "source": "Fever"
     },
     {
       "id": "ordinary-boys-smiths-morrissey-tribute-2027-01-08-house-of-blues-orlando",
