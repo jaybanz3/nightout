@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T08:18:58-05:00",
+  "updated": "2026-12-25T14:19:02-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -199,6 +199,18 @@
       "price": "See link",
       "url": "https://www.eventbrite.com/e/habibi-x-mas-orlando-sat-dec-26-hottest-arabic-x-latin-party-18-tickets-2005999871616",
       "source": "Eventbrite"
+    },
+    {
+      "id": "sabado-gigante-celine-saturdays-2026-12-26-celine-orlando",
+      "title": "Sabado Gigante @ Celine Saturdays",
+      "category": "fun",
+      "start": "2026-12-26T23:00:00-05:00",
+      "venue": "Celine Orlando",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.orlandoweekly.com/events//details/sabado-gigante-celine-saturdays/19682535/2026-12-26T23",
+      "image": "https://orlandoweekly.cityspark.co/socimg/19682535/2026-12-26T23.jpg",
+      "source": "Orlando Weekly"
     },
     {
       "id": "downtown-orlando-farmer-s-market-2026-12-27-lake-eola-park",
@@ -1578,6 +1590,29 @@
       "url": "https://allevents.in/orlando/scaling-without-scaling-overhead-defense-and-aerospace-executive-workshop/100002006253350779",
       "image": "https://cdn2.allevents.in/thumbs/thumb6b26c90c81e99.jpg",
       "source": "AllEvents"
+    },
+    {
+      "id": "candlelight-tribute-to-the-beatles-2027-01-07-orlando-museum-of-art",
+      "title": "Candlelight: Tribute to The Beatles",
+      "category": "fun",
+      "start": "2027-01-07T18:30:00-05:00",
+      "venue": "Orlando Museum of Art",
+      "area": "Loch Haven Park",
+      "price": "From $39.94",
+      "url": "https://www.concertlands.com/events-aff/candlelight-tribute-to-the-beatles-orlando-2027-01-07-b8bcc09a927c44f7",
+      "image": "https://www.concertlands.com/images/events/c/v1/5faf9577d2c377c7c206eba2f7ba411e86bf8051c5928e7e4a979412b2411889/m/img.jpg",
+      "source": "ConcertLands"
+    },
+    {
+      "id": "carolyn-wonderland-2027-01-07-judsons-live",
+      "title": "Carolyn Wonderland",
+      "category": "fun",
+      "start": "2027-01-07T18:30:00-05:00",
+      "venue": "Judson's Live at Dr. Phillips Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.downtownorlando.com/Fun/Events/Carolyn-Wonderland",
+      "source": "Downtown Orlando"
     },
     {
       "id": "orlando-magic-vs-cleveland-cavaliers-2027-01-07-kia-center",
