@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T08:16:51-05:00",
+  "updated": "2026-12-26T14:18:42-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -215,16 +215,16 @@
       "source": "Meetup"
     },
     {
-      "id": "asian-lantern-festival-into-the-wild-festival-nights-2026-12-27-central-florida-zoo",
-      "title": "Asian Lantern Festival: Into the Wild - Festival Nights",
+      "id": "parrandeando-con-las-pilas-puestas-2026-12-27-11701-international-dr",
+      "title": "Parrandeando Con Las Pilas Puestas",
       "category": "fun",
-      "start": "2026-12-27T18:00:00-05:00",
-      "end": "2026-12-27T22:00:00-05:00",
-      "venue": "Central Florida Zoo",
-      "area": "Sanford",
+      "start": "2026-12-27T17:00:00-05:00",
+      "end": "2026-12-27T19:00:00-05:00",
+      "venue": "11701 International Dr",
+      "area": "International Drive",
       "price": "See link",
-      "url": "https://eventguide.com/orlando/days/2026/12/27.htm",
-      "source": "EventGuide"
+      "url": "https://www.eventbrite.com/e/parrandeando-con-las-pilas-puestas-tickets-2005555372106",
+      "source": "Eventbrite"
     },
     {
       "id": "orlando-magic-vs-milwaukee-bucks-2026-12-27-kia-center",
@@ -236,17 +236,6 @@
       "price": "See link",
       "url": "https://www.kiacenter.com/events/detail/orlando-magic-vs-milwaukee-bucks-122726",
       "source": "Kia Center"
-    },
-    {
-      "id": "ron-taylor-2026-12-27-funny-bone-comedy-club",
-      "title": "Ron Taylor",
-      "category": "fun",
-      "start": "2026-12-27T18:00:00-05:00",
-      "venue": "Funny Bone Comedy Club",
-      "area": "Orlando (I-Drive area)",
-      "price": "See link",
-      "url": "https://eventguide.com/orlando/days/2026/12/27.htm",
-      "source": "EventGuide"
     },
     {
       "id": "straight-no-chaser-2026-12-27-walt-disney-theater-at-dr-phillips-center",
@@ -270,6 +259,18 @@
       "image": "https://i.ticketweb.com/i/00/13/68/30/83_Listings.jpg?v=3",
       "source": "Bungalower",
       "id": "deer-dance-as-system-of-a-down-tyrant-s-circle-as-celtic-frost-2026-12-27-will-s-pub"
+    },
+    {
+      "id": "soul-ties-live-rb-experience-2026-12-27-aria-hookah-and-bar",
+      "title": "Soul Ties Live R&B Experience",
+      "category": "fun",
+      "start": "2026-12-27T20:00:00-05:00",
+      "end": "2026-12-28T00:00:00-05:00",
+      "venue": "Aria Hookah & Bar",
+      "area": "Orlando",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/soul-ties-live-rb-experience-tickets-2006640507776",
+      "source": "Eventbrite"
     },
     {
       "id": "asian-lantern-festival-into-the-wild-festival-nights-2026-12-28-central-florida-zoo",
@@ -380,18 +381,6 @@
       "source": "Camping World Stadium"
     },
     {
-      "id": "asian-lantern-festival-into-the-wild-festival-nights-2026-12-29-central-florida-zoo",
-      "title": "Asian Lantern Festival: Into the Wild - Festival Nights",
-      "category": "fun",
-      "start": "2026-12-29T18:00:00-05:00",
-      "end": "2026-12-29T22:00:00-05:00",
-      "venue": "Central Florida Zoo",
-      "area": "Sanford",
-      "price": "See link",
-      "url": "https://eventguide.com/orlando/days/2026/12/29.htm",
-      "source": "EventGuide"
-    },
-    {
       "id": "glitz-and-glamour-gala-2026-12-29-coopers-hawk-international-dr",
       "title": "Glitz & Glamour Gala Wine Club Pairing Dinner",
       "category": "fun",
@@ -493,18 +482,6 @@
       "area": "Orlando (Parramore)",
       "price": "Free",
       "url": "https://www.meetup.com/1millioncupsorlando/events/",
-      "source": "Meetup"
-    },
-    {
-      "id": "short-form-video-in-2027-use-claude-to-edit-and-repurpose-2026-12-30-online",
-      "title": "Short-Form Video in 2027: Use Claude to Edit and Repurpose [ONLINE]",
-      "category": "business",
-      "start": "2026-12-30T15:00:00-05:00",
-      "end": "2026-12-30T15:45:00-05:00",
-      "venue": "Online",
-      "area": "Online (Orlando)",
-      "price": "Free",
-      "url": "https://www.meetup.com/the-ai-launchpad/",
       "source": "Meetup"
     },
     {
@@ -708,6 +685,18 @@
       "source": "Arts in Orlando"
     },
     {
+      "id": "fresh-start-new-years-eve-2027-countdown-2026-12-31-djunction-island-bar",
+      "title": "Fresh Start | New Year's Eve 2027 Countdown",
+      "category": "fun",
+      "start": "2026-12-31T21:00:00-05:00",
+      "end": "2027-01-01T02:30:00-05:00",
+      "venue": "D'Junction Island Bar & Restaurant",
+      "area": "Orlando",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/fresh-start-new-years-eve-2027-countdown-tickets-2005942654478",
+      "source": "Eventbrite"
+    },
+    {
       "id": "gimme-gimme-disco-nye-celebration-2026-12-31-conduit",
       "title": "Gimme Gimme Disco (NYE Celebration)",
       "category": "fun",
@@ -819,18 +808,6 @@
       "source": "Bungalower"
     },
     {
-      "id": "wall-street-plaza-rolling-2027-01-01-wall-street-plaza",
-      "title": "Wall Street Plaza Rolling",
-      "category": "fun",
-      "start": "2027-01-01T16:00:00-05:00",
-      "end": "2027-01-01T23:59:00-05:00",
-      "venue": "Wall Street Plaza",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.orlando.gov/Events/Wall-Street-Rolling-2027",
-      "source": "City of Orlando"
-    },
-    {
       "id": "gorgeous-first-fridays-day-one-2027-01-01-blue-martini-lounge-pointe-orlando",
       "title": "Gorgeous - First Fridays - DAY ONE",
       "category": "fun",
@@ -841,17 +818,6 @@
       "price": "See link",
       "url": "https://www.eventbrite.com/e/gorgeous-first-fridays-day-one-tickets-2005723988442",
       "source": "Eventbrite"
-    },
-    {
-      "id": "orlando-solar-bears-vs-south-carolina-stingrays-2027-01-01-kia-center",
-      "title": "Orlando Solar Bears vs. South Carolina Stingrays",
-      "category": "fun",
-      "start": "2027-01-01T19:00:00-05:00",
-      "venue": "Kia Center",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://orlandoshowguide.com/calendar/2027-01/",
-      "source": "Orlando Show Guide"
     },
     {
       "id": "1st-day-out-new-year-s-day-celebration-2027-in-orlando-2027-01-01-euphoria-downtown-orlando",
@@ -1616,18 +1582,6 @@
       "source": "Meetup"
     },
     {
-      "id": "using-media-and-ai-literacy-tools-2027-01-08-fairview-shores-branch-library",
-      "title": "Using Media & AI Literacy Tools",
-      "category": "business",
-      "start": "2027-01-08T10:30:00-05:00",
-      "end": "2027-01-08T11:30:00-05:00",
-      "venue": "Fairview Shores Branch Library",
-      "area": "Fairview Shores / North Orlando",
-      "price": "Free (in-district) / $10 out-of-district",
-      "url": "https://www.orlandoaievents.com/",
-      "source": "Orlando AI Events"
-    },
-    {
       "id": "accelerators-networking-event-january-2027-2027-01-08-online",
       "title": "Accelerators Networking Event - January 2027",
       "category": "business",
@@ -1652,28 +1606,6 @@
       "source": "Fever"
     },
     {
-      "id": "ordinary-boys-smiths-morrissey-tribute-2027-01-08-house-of-blues-orlando",
-      "title": "Ordinary Boys - The Smiths & Morrissey Tribute",
-      "category": "fun",
-      "start": "2027-01-08T19:00:00-05:00",
-      "venue": "House of Blues Orlando",
-      "area": "Disney Springs",
-      "price": "From $45",
-      "url": "https://orlandoshowguide.com/calendar/2027-01/",
-      "source": "Orlando Show Guide"
-    },
-    {
-      "id": "orlando-solar-bears-vs-jacksonville-icemen-2027-01-08-kia-center",
-      "title": "Orlando Solar Bears vs. Jacksonville IceMen",
-      "category": "fun",
-      "start": "2027-01-08T19:00:00-05:00",
-      "venue": "Kia Center",
-      "area": "Downtown Orlando",
-      "price": "From $50",
-      "url": "https://orlandoshowguide.com/calendar/2027-01/",
-      "source": "Orlando Show Guide"
-    },
-    {
       "id": "special-efx-featuring-chieli-minucci-2027-01-08-judsons-live-dr-phillips-center",
       "title": "Special EFX featuring Chieli Minucci",
       "category": "fun",
@@ -1686,39 +1618,6 @@
       "source": "Songkick"
     },
     {
-      "id": "danny-gokey-2027-01-08-the-plaza-live",
-      "title": "Danny Gokey",
-      "category": "fun",
-      "start": "2027-01-08T20:00:00-05:00",
-      "venue": "The Plaza Live",
-      "area": "Milk District",
-      "price": "From $91",
-      "url": "https://orlandoshowguide.com/calendar/2027-01/",
-      "source": "Orlando Show Guide"
-    },
-    {
-      "id": "queensryche-2027-01-08-hard-rock-live-orlando",
-      "title": "Queensryche",
-      "category": "fun",
-      "start": "2027-01-08T20:00:00-05:00",
-      "venue": "Hard Rock Live Orlando",
-      "area": "Universal CityWalk",
-      "price": "From $97",
-      "url": "https://orlandoshowguide.com/calendar/2027-01/",
-      "source": "Orlando Show Guide"
-    },
-    {
-      "id": "bradeazy-2027-01-08-celine-orlando",
-      "title": "bradeazy",
-      "category": "fun",
-      "start": "2027-01-08T22:00:00-05:00",
-      "venue": "Celine Orlando",
-      "area": "Downtown Orlando",
-      "price": "From $45",
-      "url": "https://orlandoshowguide.com/calendar/2027-01/",
-      "source": "Orlando Show Guide"
-    },
-    {
       "id": "2027-kickoff-beyond-the-moment-build-whats-next-2027-01-09-parramore",
       "title": "2027 Kickoff: Beyond the Moment. Build What's Next",
       "category": "business",
@@ -1729,6 +1628,31 @@
       "price": "See link",
       "url": "https://www.eventbrite.com/e/2027-kickoff-beyond-the-moment-build-whats-next-tickets-2005205993104",
       "source": "Eventbrite"
+    },
+    {
+      "id": "9th-annual-vision-board-and-goal-setting-party-2027-01-09-university-club-of-winter-park",
+      "title": "9th Annual Vision Board and Goal Setting Party",
+      "category": "business",
+      "start": "2027-01-09T10:00:00-05:00",
+      "end": "2027-01-09T14:00:00-05:00",
+      "venue": "University Club of Winter Park",
+      "area": "Winter Park",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/9th-annual-vision-board-and-goal-setting-party-tickets-2004547060218",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "2027-holiday-new-years-gaming-celebration-2027-01-09-summit-church-herndon",
+      "title": "2027 Holiday & New Years Gaming Celebration",
+      "category": "fun",
+      "start": "2027-01-09T11:00:00-05:00",
+      "end": "2027-01-09T19:00:00-05:00",
+      "venue": "Summit Church Herndon",
+      "area": "East Orlando",
+      "price": "See link",
+      "url": "https://www.meetup.com/east-orlando-board-gamers/events/317893028/",
+      "image": "https://secure.meetupstatic.com/photos/event/7/7/e/0/600_525030688.jpeg",
+      "source": "Meetup"
     },
     {
       "id": "coffee-connections-new-year-new-goals-2027-01-09-haraz-coffee-house",
@@ -1755,6 +1679,19 @@
       "source": "Eventbrite"
     },
     {
+      "id": "find-your-fit-2027-spot-community-event-2027-01-09-a-la-cart-city",
+      "title": "Find Your Fit 2027: Free Family-Friendly Spot Community Event in Orlando",
+      "category": "fun",
+      "start": "2027-01-09T13:00:00-05:00",
+      "end": "2027-01-09T17:00:00-05:00",
+      "venue": "À La Cart - City",
+      "area": "Downtown Orlando",
+      "price": "Free",
+      "url": "https://www.meetup.com/findyourfit/events/317821608/",
+      "image": "https://secure.meetupstatic.com/photos/event/2/2/f/600_537600559.jpeg",
+      "source": "Meetup"
+    },
+    {
       "id": "lime-coconut-island-inspired-day-party-2027-01-09-veranda-thornton-park",
       "title": "LIME & COCONUT: An Island-Inspired Day Party",
       "category": "fun",
@@ -1765,50 +1702,6 @@
       "price": "See link",
       "url": "https://www.eventbrite.com/e/lime-coconut-an-island-inspired-day-party-tickets-2004795492285",
       "source": "Eventbrite"
-    },
-    {
-      "id": "candlelight-mozart-vs-beethoven-2027-01-09-orlando-museum-of-art",
-      "title": "Candlelight: Mozart vs. Beethoven",
-      "category": "fun",
-      "start": "2027-01-09T18:00:00-05:00",
-      "venue": "Orlando Museum of Art",
-      "area": "Loch Haven Park",
-      "price": "See link",
-      "url": "https://orlandoshowguide.com/calendar/2027-01/",
-      "source": "Orlando Show Guide"
-    },
-    {
-      "id": "orlando-valkyries-vs-indy-ignite-2027-01-09-addition-financial-arena",
-      "title": "Orlando Valkyries vs. Indy Ignite",
-      "category": "fun",
-      "start": "2027-01-09T19:00:00-05:00",
-      "venue": "Addition Financial Arena",
-      "area": "UCF / East Orlando",
-      "price": "See link",
-      "url": "https://orlandoshowguide.com/calendar/2027-01/",
-      "source": "Orlando Show Guide"
-    },
-    {
-      "id": "paula-poundstone-2027-01-09-the-plaza-live",
-      "title": "Paula Poundstone",
-      "category": "fun",
-      "start": "2027-01-09T19:30:00-05:00",
-      "venue": "The Plaza Live",
-      "area": "Milk District",
-      "price": "See link",
-      "url": "https://orlandoshowguide.com/calendar/2027-01/",
-      "source": "Orlando Show Guide"
-    },
-    {
-      "id": "saved-by-the-90s-2027-01-09-house-of-blues-orlando",
-      "title": "Saved By The 90s",
-      "category": "fun",
-      "start": "2027-01-09T19:30:00-05:00",
-      "venue": "House of Blues Orlando",
-      "area": "Disney Springs",
-      "price": "See link",
-      "url": "https://orlandoshowguide.com/calendar/2027-01/",
-      "source": "Orlando Show Guide"
     },
     {
       "id": "tchaikovsky-symphony-no-4-2027-01-09-steinmetz-hall",
@@ -1833,17 +1726,6 @@
       "url": "https://bungalower.com/events/grand-theft-after-dark-1d3fc434/",
       "image": "https://abbeyorlando.com/wp-content/uploads/2026/10/1.9_grandtheft.avif",
       "source": "Bungalower"
-    },
-    {
-      "id": "will-patrick-2027-01-09-wills-pub",
-      "title": "Will Patrick",
-      "category": "fun",
-      "start": "2027-01-09T20:00:00-05:00",
-      "venue": "Will's Pub",
-      "area": "Mills 50",
-      "price": "See link",
-      "url": "https://orlandoshowguide.com/calendar/2027-01/",
-      "source": "Orlando Show Guide"
     },
     {
       "id": "harmony-saturday-at-anthem-orlando-2027-01-09-anthem-orlando",
