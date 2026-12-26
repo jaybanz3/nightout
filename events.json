@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T20:15:23-05:00",
+  "updated": "2026-12-26T08:16:51-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -24,53 +24,6 @@
       "price": "See link",
       "url": "https://www.orlandoballet.org/performances-events/the-nutcracker/",
       "source": "Orlando Ballet"
-    },
-    {
-      "id": "wall-street-plaza-rolling-2026-12-25-wall-street-plaza",
-      "title": "Wall Street Plaza Rolling",
-      "category": "fun",
-      "start": "2026-12-25T16:00:00-05:00",
-      "end": "2026-12-25T23:59:00-05:00",
-      "venue": "Wall Street Plaza",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.orlando.gov/Events/Wall-Street-Rolling-2027",
-      "source": "City of Orlando"
-    },
-    {
-      "id": "drunk-on-xmas-at-cosmo-downtown-2026-12-25-cosmo-downtown",
-      "title": "DRUNK ON XMAS at COSMO DOWNTOWN",
-      "category": "fun",
-      "start": "2026-12-25T22:00:00-05:00",
-      "end": "2026-12-26T02:00:00-05:00",
-      "venue": "Cosmo Downtown",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/drunk-on-xmas-at-cosmo-downtown-tickets-2005484884275",
-      "source": "Eventbrite"
-    },
-    {
-      "id": "pop-emergency-a-xmas-night-of-pop-icons-with-dj-lukie-2026-12-25-ivanhoe-1915",
-      "title": "Pop Emergency: A Xmas Night of Pop Icons with DJ Lukie",
-      "category": "fun",
-      "start": "2026-12-25T22:00:00-05:00",
-      "venue": "Ivanhoe 1915",
-      "area": "Orlando (Ivanhoe Village)",
-      "price": "No Cover",
-      "url": "https://www.savoyorlando.com/pages/events/pop-emergency-dj-lukie-december-25",
-      "source": "Savoy Orlando"
-    },
-    {
-      "id": "the-perfect-holiday-christmas-night-in-orlando-2026-12-25-euphoria-downtown",
-      "title": "The Perfect Holiday | Christmas Night in Orlando",
-      "category": "fun",
-      "start": "2026-12-25T22:00:00-05:00",
-      "end": "2026-12-26T02:00:00-05:00",
-      "venue": "Euphoria Downtown",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/the-perfect-holiday-christmas-night-in-orlando-euphoria-downtown-tickets-2005829831020",
-      "source": "Eventbrite"
     },
     {
       "id": "rompiendo-el-2027-2026-12-26-evolution-network",
@@ -1836,18 +1789,6 @@
       "source": "Orlando Show Guide"
     },
     {
-      "id": "tchaikovsky-symphony-no-4-2027-01-09-steinmetz-hall",
-      "title": "Orlando Philharmonic Orchestra: Tchaikovsky Symphony No. 4",
-      "category": "fun",
-      "start": "2027-01-09T19:30:00-05:00",
-      "venue": "Steinmetz Hall at Dr. Phillips Center",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://orlandophil.org/event/tchaikovsky-symphony-no-4/",
-      "image": "https://orlandophil.org/wp-content/uploads/2026/02/CL3-2027-2.jpg",
-      "source": "Orlando Philharmonic"
-    },
-    {
       "id": "paula-poundstone-2027-01-09-the-plaza-live",
       "title": "Paula Poundstone",
       "category": "fun",
@@ -1870,6 +1811,30 @@
       "source": "Orlando Show Guide"
     },
     {
+      "id": "tchaikovsky-symphony-no-4-2027-01-09-steinmetz-hall",
+      "title": "Orlando Philharmonic Orchestra: Tchaikovsky Symphony No. 4",
+      "category": "fun",
+      "start": "2027-01-09T19:30:00-05:00",
+      "venue": "Steinmetz Hall at Dr. Phillips Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://orlandophil.org/event/tchaikovsky-symphony-no-4/",
+      "image": "https://orlandophil.org/wp-content/uploads/2026/02/CL3-2027-2.jpg",
+      "source": "Orlando Philharmonic"
+    },
+    {
+      "id": "grand-theft-after-dark-2027-01-09-the-abbey",
+      "title": "Grand Theft After Dark",
+      "category": "fun",
+      "start": "2027-01-09T20:00:00-05:00",
+      "venue": "The Abbey",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://bungalower.com/events/grand-theft-after-dark-1d3fc434/",
+      "image": "https://abbeyorlando.com/wp-content/uploads/2026/10/1.9_grandtheft.avif",
+      "source": "Bungalower"
+    },
+    {
       "id": "will-patrick-2027-01-09-wills-pub",
       "title": "Will Patrick",
       "category": "fun",
@@ -1879,6 +1844,18 @@
       "price": "See link",
       "url": "https://orlandoshowguide.com/calendar/2027-01/",
       "source": "Orlando Show Guide"
+    },
+    {
+      "id": "harmony-saturday-at-anthem-orlando-2027-01-09-anthem-orlando",
+      "title": "Harmony Saturday at Anthem Orlando",
+      "category": "fun",
+      "start": "2027-01-09T22:00:00-05:00",
+      "end": "2027-01-10T02:45:00-05:00",
+      "venue": "Anthem Orlando",
+      "area": "Downtown Orlando",
+      "price": "Free - $10",
+      "url": "https://www.eventbrite.com/e/harmony-saturday-at-anthem-orlando-tickets-2005716531137",
+      "source": "Eventbrite"
     },
     {
       "id": "shoot-your-shot-saturdays-2027-01-09-cosmo-downtown",
