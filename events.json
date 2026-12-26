@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T14:19:02-05:00",
+  "updated": "2026-12-25T20:15:23-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -1764,6 +1764,133 @@
       "price": "From $45",
       "url": "https://orlandoshowguide.com/calendar/2027-01/",
       "source": "Orlando Show Guide"
+    },
+    {
+      "id": "2027-kickoff-beyond-the-moment-build-whats-next-2027-01-09-parramore",
+      "title": "2027 Kickoff: Beyond the Moment. Build What's Next",
+      "category": "business",
+      "start": "2027-01-09T09:30:00-05:00",
+      "end": "2027-01-09T12:30:00-05:00",
+      "venue": "323 N Parramore Ave Suite 100",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/2027-kickoff-beyond-the-moment-build-whats-next-tickets-2005205993104",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "coffee-connections-new-year-new-goals-2027-01-09-haraz-coffee-house",
+      "title": "Coffee & Connections — New Year, New Goals!",
+      "category": "business",
+      "start": "2027-01-09T11:00:00-05:00",
+      "end": "2027-01-09T13:00:00-05:00",
+      "venue": "Haraz Coffee House",
+      "area": "East Orlando",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/coffee-connections-new-year-new-goals-tickets-2006891092281",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "orlando-fire-flavor-festival-2027-01-09-festival-park",
+      "title": "Orlando Fire & Flavor Festival",
+      "category": "fun",
+      "start": "2027-01-09T12:00:00-05:00",
+      "end": "2027-01-09T21:00:00-05:00",
+      "venue": "Festival Park",
+      "area": "Milk District",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/orlando-fire-flavor-festival-tickets-1991726374201",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "lime-coconut-island-inspired-day-party-2027-01-09-veranda-thornton-park",
+      "title": "LIME & COCONUT: An Island-Inspired Day Party",
+      "category": "fun",
+      "start": "2027-01-09T16:00:00-05:00",
+      "end": "2027-01-09T22:00:00-05:00",
+      "venue": "The Veranda at Thornton Park",
+      "area": "Thornton Park",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/lime-coconut-an-island-inspired-day-party-tickets-2004795492285",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "candlelight-mozart-vs-beethoven-2027-01-09-orlando-museum-of-art",
+      "title": "Candlelight: Mozart vs. Beethoven",
+      "category": "fun",
+      "start": "2027-01-09T18:00:00-05:00",
+      "venue": "Orlando Museum of Art",
+      "area": "Loch Haven Park",
+      "price": "See link",
+      "url": "https://orlandoshowguide.com/calendar/2027-01/",
+      "source": "Orlando Show Guide"
+    },
+    {
+      "id": "orlando-valkyries-vs-indy-ignite-2027-01-09-addition-financial-arena",
+      "title": "Orlando Valkyries vs. Indy Ignite",
+      "category": "fun",
+      "start": "2027-01-09T19:00:00-05:00",
+      "venue": "Addition Financial Arena",
+      "area": "UCF / East Orlando",
+      "price": "See link",
+      "url": "https://orlandoshowguide.com/calendar/2027-01/",
+      "source": "Orlando Show Guide"
+    },
+    {
+      "id": "tchaikovsky-symphony-no-4-2027-01-09-steinmetz-hall",
+      "title": "Orlando Philharmonic Orchestra: Tchaikovsky Symphony No. 4",
+      "category": "fun",
+      "start": "2027-01-09T19:30:00-05:00",
+      "venue": "Steinmetz Hall at Dr. Phillips Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://orlandophil.org/event/tchaikovsky-symphony-no-4/",
+      "image": "https://orlandophil.org/wp-content/uploads/2026/02/CL3-2027-2.jpg",
+      "source": "Orlando Philharmonic"
+    },
+    {
+      "id": "paula-poundstone-2027-01-09-the-plaza-live",
+      "title": "Paula Poundstone",
+      "category": "fun",
+      "start": "2027-01-09T19:30:00-05:00",
+      "venue": "The Plaza Live",
+      "area": "Milk District",
+      "price": "See link",
+      "url": "https://orlandoshowguide.com/calendar/2027-01/",
+      "source": "Orlando Show Guide"
+    },
+    {
+      "id": "saved-by-the-90s-2027-01-09-house-of-blues-orlando",
+      "title": "Saved By The 90s",
+      "category": "fun",
+      "start": "2027-01-09T19:30:00-05:00",
+      "venue": "House of Blues Orlando",
+      "area": "Disney Springs",
+      "price": "See link",
+      "url": "https://orlandoshowguide.com/calendar/2027-01/",
+      "source": "Orlando Show Guide"
+    },
+    {
+      "id": "will-patrick-2027-01-09-wills-pub",
+      "title": "Will Patrick",
+      "category": "fun",
+      "start": "2027-01-09T20:00:00-05:00",
+      "venue": "Will's Pub",
+      "area": "Mills 50",
+      "price": "See link",
+      "url": "https://orlandoshowguide.com/calendar/2027-01/",
+      "source": "Orlando Show Guide"
+    },
+    {
+      "id": "shoot-your-shot-saturdays-2027-01-09-cosmo-downtown",
+      "title": "Shoot Your Shot Saturdays: What's Your Preference Edition",
+      "category": "fun",
+      "start": "2027-01-09T22:00:00-05:00",
+      "end": "2027-01-10T02:00:00-05:00",
+      "venue": "Cosmo Downtown",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/shoot-your-shot-saturdays-whats-your-preference-edition-tickets-2005830728705",
+      "source": "Eventbrite"
     }
   ]
 }
