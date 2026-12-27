@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T20:09:39-05:00",
+  "updated": "2026-12-27T08:14:35-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -24,122 +24,6 @@
       "price": "See link",
       "url": "https://www.orlandoballet.org/performances-events/the-nutcracker/",
       "source": "Orlando Ballet"
-    },
-    {
-      "id": "wall-street-plaza-rolling-2026-12-26-wall-street-plaza",
-      "title": "Wall Street Plaza Rolling",
-      "category": "fun",
-      "start": "2026-12-26T12:00:00-05:00",
-      "end": "2026-12-26T23:59:00-05:00",
-      "venue": "Wall Street Plaza",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.orlando.gov/Events/Wall-Street-Rolling-2027",
-      "source": "City of Orlando"
-    },
-    {
-      "id": "the-kings-of-latin-jazz-tito-puente-jr-nestor-torres-2026-12-26-judsons-live",
-      "title": "The Kings of Latin Jazz: Tito Puente, Jr. & Nestor Torres - Together!",
-      "category": "fun",
-      "start": "2026-12-26T18:30:00-05:00",
-      "venue": "Judson's Live at Dr. Phillips Center",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://bungalower.com/events/the-kings-of-latin-jazz-tito-puente-jr-and-nestor-0acf5ef2/",
-      "source": "Bungalower"
-    },
-    {
-      "id": "orlando-magic-vs-toronto-raptors-2026-12-26-kia-center",
-      "title": "Orlando Magic vs. Toronto Raptors",
-      "category": "fun",
-      "start": "2026-12-26T19:00:00-05:00",
-      "venue": "Kia Center",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://orlandoshowguide.com/calendar/2026-12/",
-      "source": "Orlando Show Guide"
-    },
-    {
-      "id": "eden-s-blessing-with-no-rum-and-gatorbaby-2026-12-26-will-s-pub",
-      "title": "Eden's Blessing with No Rum and GatorBaby",
-      "category": "fun",
-      "start": "2026-12-26T20:00:00-05:00",
-      "venue": "Will's Pub",
-      "area": "Mills 50",
-      "price": "See link",
-      "url": "https://www.concertlands.com/events-aff/eden-s-blessing-with-no-rum-orlando-2026-12-26-4fb33afa13e34263865fc837c9b40e12",
-      "source": "ConcertLands"
-    },
-    {
-      "id": "ron-taylor-2026-12-26-funny-bone-comedy-club",
-      "title": "Ron Taylor",
-      "category": "fun",
-      "start": "2026-12-26T20:15:00-05:00",
-      "venue": "Funny Bone Comedy Club",
-      "area": "Orlando (I-Drive area)",
-      "price": "See link",
-      "url": "https://concerts.consequence.net/events/ron-taylor-at-funny-bone-comedy-club-orlando-on-2026-12-26-20-15",
-      "source": "Consequence Live"
-    },
-    {
-      "id": "santa-last-stop-with-cesar-hernandz-and-erik-armiliato-2026-12-26-anthem-orlando",
-      "title": "Santa Last Stop with Cesar Hernandz and Erik Armiliato",
-      "category": "fun",
-      "start": "2026-12-26T21:00:00-05:00",
-      "end": "2026-12-27T02:30:00-05:00",
-      "venue": "Anthem Orlando",
-      "area": "Downtown Orlando",
-      "price": "$10 cover (free and $5 online tickets while they last)",
-      "url": "https://anthemorlando.com/series/harmony-saturdays-orlando/",
-      "source": "Anthem Orlando"
-    },
-    {
-      "id": "harmony-saturday-at-anthem-orlando-2026-12-26-anthem-orlando",
-      "title": "Harmony Saturday at Anthem Orlando",
-      "category": "fun",
-      "start": "2026-12-26T22:00:00-05:00",
-      "end": "2026-12-27T02:30:00-05:00",
-      "venue": "Anthem Orlando",
-      "area": "Downtown Orlando",
-      "price": "Free ticket while they last, then $5-$10",
-      "url": "https://anthemorlando.com/event/harmony-saturday-anthem-orlando-12-26-2026/",
-      "image": "https://cdn.anthemorlando.com/wp-content/uploads/2026/12/harmony-saturday-erik-armiliato-juka-anthem-orlando-12-26-2026-scaled.jpg",
-      "source": "Anthem Orlando"
-    },
-    {
-      "id": "how-cosmo-stole-christmas-2026-12-26-cosmo-lounge-downtown",
-      "title": "How Cosmo Stole Christmas",
-      "category": "fun",
-      "start": "2026-12-26T22:00:00-05:00",
-      "end": "2026-12-27T02:00:00-05:00",
-      "venue": "Cosmo Lounge (Downtown)",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/how-cosmo-stole-christmas-tickets-2005732493882",
-      "source": "Eventbrite"
-    },
-    {
-      "id": "habibi-x-mas-orlando-arabic-x-latin-party-18-2026-12-26-debonair-supper-club",
-      "title": "HABIBI X-MAS Orlando: Arabic x Latin Party (18+)",
-      "category": "fun",
-      "start": "2026-12-26T22:30:00-05:00",
-      "venue": "Debonair Supper Club",
-      "area": "Orlando",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/habibi-x-mas-orlando-sat-dec-26-hottest-arabic-x-latin-party-18-tickets-2005999871616",
-      "source": "Eventbrite"
-    },
-    {
-      "id": "sabado-gigante-celine-saturdays-2026-12-26-celine-orlando",
-      "title": "Sabado Gigante @ Celine Saturdays",
-      "category": "fun",
-      "start": "2026-12-26T23:00:00-05:00",
-      "venue": "Celine Orlando",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.orlandoweekly.com/events//details/sabado-gigante-celine-saturdays/19682535/2026-12-26T23",
-      "image": "https://orlandoweekly.cityspark.co/socimg/19682535/2026-12-26T23.jpg",
-      "source": "Orlando Weekly"
     },
     {
       "id": "downtown-orlando-farmer-s-market-2026-12-27-lake-eola-park",
@@ -1755,6 +1639,18 @@
       "source": "Eventbrite"
     },
     {
+      "id": "central-florida-home-expo-2027-01-09-orange-county-convention-center",
+      "title": "Central Florida Home Expo",
+      "category": "fun",
+      "start": "2027-01-09T10:00:00-05:00",
+      "end": "2027-01-10T16:00:00-05:00",
+      "venue": "Orange County Convention Center, North Hall A",
+      "area": "International Drive",
+      "price": "Free",
+      "url": "https://www.eventbrite.com/e/central-florida-home-expo-tickets-2005834911215",
+      "source": "Eventbrite"
+    },
+    {
       "id": "2027-holiday-new-years-gaming-celebration-2027-01-09-summit-church-herndon",
       "title": "2027 Holiday & New Years Gaming Celebration",
       "category": "fun",
@@ -1930,6 +1826,17 @@
       "price": "See link",
       "url": "https://www.eventbrite.com/e/mova-experience-the-new-year-edition-tickets-2005493832038",
       "source": "Eventbrite"
+    },
+    {
+      "id": "first-light-2027-01-10-plaza-live-theatre",
+      "title": "First Light (Chance 2 Dance)",
+      "category": "fun",
+      "start": "2027-01-10T12:30:00-05:00",
+      "venue": "Plaza Live Theatre",
+      "area": "Orlando",
+      "price": "$10 - $25",
+      "url": "https://artsinorlando.com/events/first-light-2/",
+      "source": "Arts in Orlando"
     },
     {
       "id": "orlando-philharmonic-orchestra-tchaikovsky-symphony-no-4-2027-01-10-steinmetz-hall-at-dr-phillips-center",
