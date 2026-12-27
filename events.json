@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T14:19:03-05:00",
+  "updated": "2026-12-26T20:09:39-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -24,30 +24,6 @@
       "price": "See link",
       "url": "https://www.orlandoballet.org/performances-events/the-nutcracker/",
       "source": "Orlando Ballet"
-    },
-    {
-      "id": "rompiendo-el-2027-2026-12-26-evolution-network",
-      "title": "Rompiendo El 2027",
-      "category": "business",
-      "start": "2026-12-26T10:00:00-05:00",
-      "end": "2026-12-26T16:00:00-05:00",
-      "venue": "Evolution Network, 2400 Sand Lake Rd Ste 777",
-      "area": "South Orlando",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/rompiendo-el-2027-tickets-2005821406823",
-      "source": "Eventbrite"
-    },
-    {
-      "id": "midnight-on-horizon-2026-12-26-a-cup-of-tea",
-      "title": "Midnight on Horizon",
-      "category": "fun",
-      "start": "2026-12-26T12:00:00-05:00",
-      "end": "2026-12-26T18:00:00-05:00",
-      "venue": "A Cup of Tea",
-      "area": "Orlando (13874 Landstar Blvd)",
-      "price": "See link",
-      "url": "https://kpoptracker.net/us/events/orlando/midnight-on-horizon/",
-      "source": "Kpop Tracker"
     },
     {
       "id": "wall-street-plaza-rolling-2026-12-26-wall-street-plaza",
@@ -1942,6 +1918,29 @@
       "price": "See link",
       "url": "https://www.eventbrite.com/e/shoot-your-shot-saturdays-whats-your-preference-edition-tickets-2005830728705",
       "source": "Eventbrite"
+    },
+    {
+      "id": "mova-experience-the-new-year-edition-2027-01-10-bill-frederick-park",
+      "title": "MOVA Experience – The New Year Edition",
+      "category": "fun",
+      "start": "2027-01-10T10:00:00-05:00",
+      "end": "2027-01-10T14:00:00-05:00",
+      "venue": "Bill Frederick Park",
+      "area": "Orlando (3401 S Hiawassee Rd)",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/mova-experience-the-new-year-edition-tickets-2005493832038",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "orlando-philharmonic-orchestra-tchaikovsky-symphony-no-4-2027-01-10-steinmetz-hall-at-dr-phillips-center",
+      "title": "Orlando Philharmonic Orchestra: Tchaikovsky Symphony No. 4",
+      "category": "fun",
+      "start": "2027-01-10T14:30:00-05:00",
+      "venue": "Steinmetz Hall at Dr. Phillips Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://orlandophil.org/event/tchaikovsky-symphony-no-4/",
+      "source": "Orlando Philharmonic"
     }
   ]
 }
