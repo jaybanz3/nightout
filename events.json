@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T14:12:54-05:00",
+  "updated": "2026-12-27T20:13:38-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -12,79 +12,6 @@
       "price": "Free",
       "url": "https://thingstodoorl.com/events/frontyard-holiday-festival-2026",
       "source": "Things To Do ORL"
-    },
-    {
-      "id": "orlando-ballet-the-nutcracker-2026-12-04-steinmetz-hall",
-      "title": "Orlando Ballet's The Nutcracker",
-      "category": "fun",
-      "start": "2026-12-04T19:00:00-05:00",
-      "end": "2026-12-27T16:00:00-05:00",
-      "venue": "Steinmetz Hall at Dr. Phillips Center",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.orlandoballet.org/performances-events/the-nutcracker/",
-      "source": "Orlando Ballet"
-    },
-    {
-      "id": "downtown-orlando-farmer-s-market-2026-12-27-lake-eola-park",
-      "title": "Downtown Orlando Farmer's Market",
-      "category": "fun",
-      "start": "2026-12-27T10:00:00-05:00",
-      "end": "2026-12-27T15:00:00-05:00",
-      "venue": "Lake Eola Park",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://eventguide.com/orlando/days/2026/12/27.htm",
-      "source": "EventGuide"
-    },
-    {
-      "id": "group-sing-a-long-live-sunday-funday-2026-12-27-anthem-orlando",
-      "title": "Group Sing-A-Long LIVE: Sunday Funday at Anthem Orlando",
-      "category": "fun",
-      "start": "2026-12-27T15:00:00-05:00",
-      "end": "2026-12-27T19:00:00-05:00",
-      "venue": "Anthem Orlando",
-      "area": "Downtown Orlando",
-      "price": "Free (21+)",
-      "url": "https://bungalower.com/events/group-sing-a-long-live-sunday-funday-at-anthem-orl-81dc1302/",
-      "image": "https://anthemorlando.com/wp-content/uploads/2026/09/group-sing-a-long-live-sunday-funday-anthem-orlando-12-27-2026.jpeg",
-      "source": "Bungalower"
-    },
-    {
-      "id": "vibe-sip-and-learn-entrepreneurs-support-group-2026-12-27-central-business-district",
-      "title": "VIBE, Sip and Learn Entrepreneurs Support Group",
-      "category": "business",
-      "start": "2026-12-27T15:00:00-05:00",
-      "venue": "Central Business District",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/vibe-sip-and-learn-entrepreneurs-support-group-tickets-784863366457",
-      "source": "Eventbrite"
-    },
-    {
-      "id": "tech-careers-skill-share-game-night-2026-12-27-ten10-brewing-company",
-      "title": "Tech Careers Skill Share & Game Night @ Ten10 Brewing Company",
-      "category": "business",
-      "start": "2026-12-27T16:00:00-05:00",
-      "end": "2026-12-27T18:00:00-05:00",
-      "venue": "Ten10 Brewing Company, 1010 Virginia Dr",
-      "area": "Orlando (Mills 50 / Ivanhoe Village)",
-      "price": "See link",
-      "url": "https://www.meetup.com/the-world-might-be-ending-but-lets-have-fun-anyway-optimis/events/317706649/",
-      "image": "https://secure.meetupstatic.com/photos/event/1/6/4/b/600_537005707.jpeg",
-      "source": "Meetup"
-    },
-    {
-      "id": "parrandeando-con-las-pilas-puestas-2026-12-27-11701-international-dr",
-      "title": "Parrandeando Con Las Pilas Puestas",
-      "category": "fun",
-      "start": "2026-12-27T17:00:00-05:00",
-      "end": "2026-12-27T19:00:00-05:00",
-      "venue": "11701 International Dr",
-      "area": "International Drive",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/parrandeando-con-las-pilas-puestas-tickets-2005555372106",
-      "source": "Eventbrite"
     },
     {
       "id": "asian-lantern-festival-into-the-wild-festival-nights-2026-12-27-central-florida-zoo",
@@ -1861,6 +1788,31 @@
       "price": "See link",
       "url": "https://orlandophil.org/event/tchaikovsky-symphony-no-4/",
       "source": "Orlando Philharmonic"
+    },
+    {
+      "id": "local-live-mondays-2027-01-11-blue-martini-orlando",
+      "title": "Local & Live Mondays",
+      "category": "fun",
+      "start": "2027-01-11T18:00:00-05:00",
+      "end": "2027-01-12T02:00:00-05:00",
+      "venue": "Blue Martini – Orlando, 9101 International Dr #1182",
+      "area": "International Drive / Pointe Orlando",
+      "price": "See link",
+      "url": "https://orlando.bluemartini.com/event/local-live-mondays/2027-01-11/",
+      "source": "Blue Martini Orlando"
+    },
+    {
+      "id": "2027-new-year-networking-celebration-2027-01-12-eola-view",
+      "title": "2027 New Year Networking Celebration (ACG Orlando, EPI Orlando & TMA Florida)",
+      "category": "business",
+      "start": "2027-01-12T17:30:00-05:00",
+      "end": "2027-01-12T19:30:00-05:00",
+      "venue": "Eola View, 150 E Central Blvd",
+      "area": "Downtown Orlando",
+      "price": "$95 regular (before Jan 11), $120 on-site",
+      "url": "https://exit-planning-institute.org/events-detail/epi-orlando-january-2027-chapter-event",
+      "image": "https://exit-planning-institute.org/hubfs/6_Chapters/Chapters/Chapter%20Orlando/ORL%20JAN%202027%20Banner-1.png",
+      "source": "Exit Planning Institute"
     }
   ]
 }
