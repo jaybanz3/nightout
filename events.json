@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T20:13:38-05:00",
+  "updated": "2026-12-28T08:30:00-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -12,75 +12,6 @@
       "price": "Free",
       "url": "https://thingstodoorl.com/events/frontyard-holiday-festival-2026",
       "source": "Things To Do ORL"
-    },
-    {
-      "id": "asian-lantern-festival-into-the-wild-festival-nights-2026-12-27-central-florida-zoo",
-      "title": "Asian Lantern Festival: Into the Wild - Festival Nights",
-      "category": "fun",
-      "start": "2026-12-27T18:00:00-05:00",
-      "end": "2026-12-27T22:00:00-05:00",
-      "venue": "Central Florida Zoo",
-      "area": "Sanford",
-      "price": "See link",
-      "url": "https://eventguide.com/orlando/days/2026/12/27.htm",
-      "source": "EventGuide"
-    },
-    {
-      "id": "orlando-magic-vs-milwaukee-bucks-2026-12-27-kia-center",
-      "title": "Orlando Magic vs. Milwaukee Bucks",
-      "category": "fun",
-      "start": "2026-12-27T18:00:00-05:00",
-      "venue": "Kia Center",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.kiacenter.com/events/detail/orlando-magic-vs-milwaukee-bucks-122726",
-      "source": "Kia Center"
-    },
-    {
-      "id": "ron-taylor-2026-12-27-funny-bone-comedy-club",
-      "title": "Ron Taylor",
-      "category": "fun",
-      "start": "2026-12-27T18:00:00-05:00",
-      "venue": "Funny Bone Comedy Club",
-      "area": "Orlando (I-Drive area)",
-      "price": "See link",
-      "url": "https://eventguide.com/orlando/days/2026/12/27.htm",
-      "source": "EventGuide"
-    },
-    {
-      "id": "straight-no-chaser-2026-12-27-walt-disney-theater-at-dr-phillips-center",
-      "title": "Straight No Chaser",
-      "category": "fun",
-      "start": "2026-12-27T18:30:00-05:00",
-      "venue": "Walt Disney Theater at Dr. Phillips Center",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.jambase.com/show/straight-no-chaser-dr-phillips-center-for-the-performing-arts-20261227",
-      "source": "JamBase"
-    },
-    {
-      "title": "Deer Dance (as System of a Down), Tyrant's Circle (as Celtic Frost)",
-      "category": "fun",
-      "start": "2026-12-27T20:00:00-05:00",
-      "venue": "Will's Pub",
-      "area": "Mills 50",
-      "price": "See link",
-      "url": "https://bungalower.com/events/deer-dance-as-system-of-a-down-tyrant-s-circle-as-3a3a7d4f/",
-      "image": "https://i.ticketweb.com/i/00/13/68/30/83_Listings.jpg?v=3",
-      "source": "Bungalower",
-      "id": "deer-dance-as-system-of-a-down-tyrant-s-circle-as-celtic-frost-2026-12-27-will-s-pub"
-    },
-    {
-      "id": "soul-ties-live-rb-experience-2026-12-27-aria-hookah-and-bar",
-      "title": "Soul Ties Live R&B Experience",
-      "category": "fun",
-      "start": "2026-12-27T20:00:00-05:00",
-      "end": "2026-12-28T00:00:00-05:00",
-      "venue": "Aria Hookah & Bar",
-      "area": "Orlando",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/soul-ties-live-rb-experience-tickets-2006640507776",
-      "source": "Eventbrite"
     },
     {
       "id": "asian-lantern-festival-into-the-wild-festival-nights-2026-12-28-central-florida-zoo",
@@ -1802,6 +1733,18 @@
       "source": "Blue Martini Orlando"
     },
     {
+      "id": "come-what-may-a-tribute-to-moulin-rouge-the-greatest-showman-other-movie-musicals-2027-01-11-garden-theatre",
+      "title": "Come What May: A Tribute to Moulin Rouge, The Greatest Showman & Other Movie Musicals",
+      "category": "fun",
+      "start": "2027-01-11T19:30:00-05:00",
+      "end": "2027-01-11T21:00:00-05:00",
+      "venue": "Garden Theatre",
+      "area": "Winter Garden",
+      "price": "$54.00 to $76.00",
+      "url": "https://www.orlandoweekly.com/events//details/come-what-may/19458629/2027-01-11T19",
+      "source": "Orlando Weekly"
+    },
+    {
       "id": "2027-new-year-networking-celebration-2027-01-12-eola-view",
       "title": "2027 New Year Networking Celebration (ACG Orlando, EPI Orlando & TMA Florida)",
       "category": "business",
@@ -1813,6 +1756,30 @@
       "url": "https://exit-planning-institute.org/events-detail/epi-orlando-january-2027-chapter-event",
       "image": "https://exit-planning-institute.org/hubfs/6_Chapters/Chapters/Chapter%20Orlando/ORL%20JAN%202027%20Banner-1.png",
       "source": "Exit Planning Institute"
+    },
+    {
+      "id": "75th-orlando-networking-event-blue-and-white-edition-2027-01-12-jenny-s-eat-drink-socialize",
+      "title": "75th Orlando Networking Event (Blue and White Edition)",
+      "category": "business",
+      "start": "2027-01-12T17:30:00-05:00",
+      "end": "2027-01-12T21:30:00-05:00",
+      "venue": "Jenny's Eat Drink Socialize",
+      "area": "Orlando",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/75th-orlando-networking-event-blue-and-white-edition-tickets-1992540705889",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "central-fl-s-ceo-mixer-for-professionals-2027-01-12-aloft-by-marriott-orlando-downtown",
+      "title": "Central FL's CEO Mixer For Professionals",
+      "category": "business",
+      "start": "2027-01-12T17:30:00-05:00",
+      "end": "2027-01-12T20:30:00-05:00",
+      "venue": "Aloft by Marriott Orlando Downtown, 500 S Orange Ave",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/central-fls-ceo-mixer-for-professionals-tickets-2005921498199",
+      "source": "Eventbrite"
     }
   ]
 }
