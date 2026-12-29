@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T20:08:11-05:00",
+  "updated": "2026-12-29T08:09:29-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -12,43 +12,6 @@
       "price": "Free",
       "url": "https://thingstodoorl.com/events/frontyard-holiday-festival-2026",
       "source": "Things To Do ORL"
-    },
-    {
-      "id": "asian-lantern-festival-into-the-wild-festival-nights-2026-12-28-central-florida-zoo",
-      "title": "Asian Lantern Festival: Into the Wild - Festival Nights",
-      "category": "fun",
-      "start": "2026-12-28T18:00:00-05:00",
-      "end": "2026-12-28T22:00:00-05:00",
-      "venue": "Central Florida Zoo",
-      "area": "Sanford",
-      "price": "See link",
-      "url": "https://eventguide.com/orlando/days/2026/12/28.htm",
-      "source": "EventGuide"
-    },
-    {
-      "id": "women-only-dinner-2026-12-28-timeleft-orlando",
-      "title": "Women-only Dinner (Timeleft)",
-      "category": "fun",
-      "start": "2026-12-28T19:00:00-05:00",
-      "end": "2026-12-28T22:00:00-05:00",
-      "venue": "Restaurant shared after booking",
-      "area": "Orlando",
-      "price": "See link",
-      "url": "https://timeleft.com/orlando/events/2026-12-28-1900-dinner-women/",
-      "source": "Timeleft"
-    },
-    {
-      "id": "movie-mondays-home-alone-2026-12-28-anthem-orlando",
-      "title": "Movie Mondays: Home Alone at Anthem Orlando",
-      "category": "fun",
-      "start": "2026-12-28T20:00:00-05:00",
-      "end": "2026-12-28T22:30:00-05:00",
-      "venue": "Anthem Orlando",
-      "area": "Downtown Orlando",
-      "price": "Free (21+)",
-      "url": "https://bungalower.com/events/movie-mondays-home-alone-at-anthem-orlando-decembe-93d23763/",
-      "image": "https://anthemorlando.com/wp-content/uploads/2026/12/movie-mondays-home-alone-anthem-orlando-12-28-2026.jpeg",
-      "source": "Bungalower"
     },
     {
       "id": "oviedo-business-networking-meeting-2026-12-29-marlows-tavern-oviedo",
@@ -1595,6 +1558,17 @@
       "source": "Orlando Show Guide"
     },
     {
+      "id": "the-purple-project-2027-01-09-judsons-live-at-dr-phillips-center",
+      "title": "The Purple Project",
+      "category": "fun",
+      "start": "2027-01-09T18:30:00-05:00",
+      "venue": "Judson's Live at Dr. Phillips Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://orlandoshowguide.com/event/the-purple-project-january-09-2027/",
+      "source": "Orlando Show Guide"
+    },
+    {
       "id": "orlando-valkyries-vs-indy-ignite-2027-01-09-addition-financial-arena",
       "title": "Orlando Valkyries vs. Indy Ignite",
       "category": "fun",
@@ -1637,6 +1611,17 @@
       "area": "Disney Springs",
       "price": "See link",
       "url": "https://orlandoshowguide.com/calendar/2027-01/",
+      "source": "Orlando Show Guide"
+    },
+    {
+      "id": "the-long-run-a-tribute-to-the-eagles-2027-01-09-wayne-densch-performing-arts-center",
+      "title": "The Long Run - A Tribute to The Eagles",
+      "category": "fun",
+      "start": "2027-01-09T19:30:00-05:00",
+      "venue": "Wayne Densch Performing Arts Center",
+      "area": "Sanford",
+      "price": "From $86",
+      "url": "https://orlandoshowguide.com/event/the-long-run-a-tribute-to-the-eagles-january-09-2027/",
       "source": "Orlando Show Guide"
     },
     {
@@ -1698,6 +1683,17 @@
       "source": "Eventbrite"
     },
     {
+      "id": "malaa-2027-01-09-the-vanguard",
+      "title": "Malaa",
+      "category": "fun",
+      "start": "2027-01-09T22:00:00-05:00",
+      "venue": "The Vanguard",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://orlandoshowguide.com/event/malaa-january-09-2027/",
+      "source": "Orlando Show Guide"
+    },
+    {
       "id": "mova-experience-the-new-year-edition-2027-01-10-bill-frederick-park",
       "title": "MOVA Experience – The New Year Edition",
       "category": "fun",
@@ -1730,6 +1726,17 @@
       "price": "See link",
       "url": "https://orlandophil.org/event/tchaikovsky-symphony-no-4/",
       "source": "Orlando Philharmonic"
+    },
+    {
+      "id": "ascension-2027-01-10-the-plaza-live",
+      "title": "Ascension",
+      "category": "fun",
+      "start": "2027-01-10T16:30:00-05:00",
+      "venue": "The Plaza Live",
+      "area": "Orlando (Bumby Ave)",
+      "price": "See link",
+      "url": "https://orlandoshowguide.com/event/ascension-january-10-2027/",
+      "source": "Orlando Show Guide"
     },
     {
       "id": "candlelight-tribute-to-adele-2027-01-10-orlando-museum-of-art",
@@ -1765,6 +1772,39 @@
       "source": "Orlando FL Concerts"
     },
     {
+      "id": "orlando-magic-vs-oklahoma-city-thunder-2027-01-10-kia-center",
+      "title": "Orlando Magic vs. Oklahoma City Thunder",
+      "category": "fun",
+      "start": "2027-01-10T18:00:00-05:00",
+      "venue": "Kia Center",
+      "area": "Downtown Orlando",
+      "price": "From $90",
+      "url": "https://orlandoshowguide.com/event/orlando-magic-vs-oklahoma-city-thunder-january-10-2027/",
+      "source": "Orlando Show Guide"
+    },
+    {
+      "id": "gorgatron-2027-01-10-conduit",
+      "title": "Gorgatron",
+      "category": "fun",
+      "start": "2027-01-10T19:00:00-05:00",
+      "venue": "Conduit",
+      "area": "Winter Park",
+      "price": "From $56",
+      "url": "https://orlandoshowguide.com/event/gorgatron-january-10-2027/",
+      "source": "Orlando Show Guide"
+    },
+    {
+      "id": "dueling-divas-2027-01-10-judsons-live-at-dr-phillips-center",
+      "title": "Dueling Divas",
+      "category": "fun",
+      "start": "2027-01-10T19:30:00-05:00",
+      "venue": "Judson's Live at Dr. Phillips Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://orlandoshowguide.com/event/dueling-divas-january-10-2027/",
+      "source": "Orlando Show Guide"
+    },
+    {
       "id": "candlelight-tribute-to-dolly-parton-2027-01-10-orlando-museum-of-art",
       "title": "Candlelight: Tribute to Dolly Parton",
       "category": "fun",
@@ -1786,6 +1826,17 @@
       "price": "See link",
       "url": "https://orlando.bluemartini.com/event/local-live-mondays/2027-01-11/",
       "source": "Blue Martini Orlando"
+    },
+    {
+      "id": "orlando-solar-bears-vs-florida-everblades-2027-01-11-kia-center",
+      "title": "Orlando Solar Bears vs. Florida Everblades",
+      "category": "fun",
+      "start": "2027-01-11T19:00:00-05:00",
+      "venue": "Kia Center",
+      "area": "Downtown Orlando",
+      "price": "From $34",
+      "url": "https://orlandoshowguide.com/event/orlando-solar-bears-vs-florida-everblades-january-11-2027/",
+      "source": "Orlando Show Guide"
     },
     {
       "id": "come-what-may-a-tribute-to-moulin-rouge-the-greatest-showman-other-movie-musicals-2027-01-11-garden-theatre",
@@ -1859,6 +1910,28 @@
       "price": "See link",
       "url": "https://www.eventbrite.com/e/weekday-pick-me-up-make-a-wish-tin-workshop-tickets-2007457456291",
       "source": "Eventbrite"
+    },
+    {
+      "id": "ucf-knights-womens-basketball-vs-cincinnati-bearcats-2027-01-12-addition-financial-arena",
+      "title": "UCF Knights Women's Basketball vs. Cincinnati Bearcats",
+      "category": "fun",
+      "start": "2027-01-12T18:30:00-05:00",
+      "venue": "Addition Financial Arena",
+      "area": "UCF / East Orlando",
+      "price": "From $19",
+      "url": "https://orlandoshowguide.com/event/ucf-knights-womens-basketball-vs-cincinnati-bearcats-january-12-2027/",
+      "source": "Orlando Show Guide"
+    },
+    {
+      "id": "howie-day-2027-01-12-judsons-live-at-dr-phillips-center",
+      "title": "Howie Day",
+      "category": "fun",
+      "start": "2027-01-12T18:30:00-05:00",
+      "venue": "Judson's Live at Dr. Phillips Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://orlandoshowguide.com/event/howie-day-january-12-2027/",
+      "source": "Orlando Show Guide"
     }
   ]
 }
