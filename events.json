@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T14:30:00-05:00",
+  "updated": "2026-12-28T20:08:11-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -1800,6 +1800,18 @@
       "source": "Orlando Weekly"
     },
     {
+      "id": "lake-nona-tech-talk-conversational-ai-in-customer-experience-2027-01-12-guidewell-innovation-center",
+      "title": "Lake Nona Tech Talk: Conversational AI in Customer Experience",
+      "category": "business",
+      "start": "2027-01-12T08:00:00-05:00",
+      "end": "2027-01-12T10:00:00-05:00",
+      "venue": "GuideWell Innovation Center",
+      "area": "Lake Nona",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/lake-nona-tech-talk-conversational-ai-in-customer-experience-tickets-2006088323177",
+      "source": "Eventbrite"
+    },
+    {
       "id": "2027-new-year-networking-celebration-2027-01-12-eola-view",
       "title": "2027 New Year Networking Celebration (ACG Orlando, EPI Orlando & TMA Florida)",
       "category": "business",
@@ -1834,6 +1846,18 @@
       "area": "Downtown Orlando",
       "price": "See link",
       "url": "https://www.eventbrite.com/e/central-fls-ceo-mixer-for-professionals-tickets-2005921498199",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "weekday-pick-me-up-make-a-wish-tin-workshop-2027-01-12-bynx-orlando",
+      "title": "Weekday Pick Me Up: Make a Wish Tin Workshop",
+      "category": "fun",
+      "start": "2027-01-12T18:30:00-05:00",
+      "end": "2027-01-12T21:00:00-05:00",
+      "venue": "Bynx Orlando",
+      "area": "Orlando",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/weekday-pick-me-up-make-a-wish-tin-workshop-tickets-2007457456291",
       "source": "Eventbrite"
     }
   ]
