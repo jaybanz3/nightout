@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T08:09:29-05:00",
+  "updated": "2026-12-29T14:13:29-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -12,42 +12,6 @@
       "price": "Free",
       "url": "https://thingstodoorl.com/events/frontyard-holiday-festival-2026",
       "source": "Things To Do ORL"
-    },
-    {
-      "id": "oviedo-business-networking-meeting-2026-12-29-marlows-tavern-oviedo",
-      "title": "Oviedo Business Networking Meeting",
-      "category": "business",
-      "start": "2026-12-29T07:45:00-05:00",
-      "venue": "Marlow's Tavern",
-      "area": "Oviedo",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/oviedo-business-networking-meeting-tickets-2005786798308",
-      "source": "Eventbrite"
-    },
-    {
-      "id": "free-sax-concert-motown-hits-2026-12-29-corner-rose-tea-room",
-      "title": "Free Sax Concert: Motown Hits",
-      "category": "fun",
-      "start": "2026-12-29T12:00:00-05:00",
-      "end": "2026-12-29T13:00:00-05:00",
-      "venue": "Corner Rose Tea Room",
-      "area": "South Orlando",
-      "price": "Free",
-      "url": "https://happeningnext.com/event/free-sax-concert-motown-hits-eid1ef0la2csptr",
-      "image": "https://cdn.happeningnext.com/events5/banners/7c591f3c699edfd344039c4a3102ff2263783d56ab871f56cd11436e68ef1528-rimg-w1200-h600-dc180808-gmir.jpg?v=1796074274",
-      "source": "HappeningNext"
-    },
-    {
-      "id": "put-your-business-online-with-ai-a-live-build-2026-12-29-online",
-      "title": "Put Your Business Online with AI: A Live Build [ONLINE]",
-      "category": "business",
-      "start": "2026-12-29T12:00:00-05:00",
-      "end": "2026-12-29T12:45:00-05:00",
-      "venue": "Online",
-      "area": "Online (Orlando)",
-      "price": "Free",
-      "url": "https://www.meetup.com/the-ai-launchpad/",
-      "source": "Meetup"
     },
     {
       "id": "free-workshop-2027-vision-boards-2026-12-29-charter-research",
@@ -1932,6 +1896,31 @@
       "price": "See link",
       "url": "https://orlandoshowguide.com/event/howie-day-january-12-2027/",
       "source": "Orlando Show Guide"
+    },
+    {
+      "id": "young-entrepreneurs-circle-happy-hour-launch-mixer-2027-01-13-bar-louie-plaza-on-university",
+      "title": "Young Entrepreneurs Circle: Happy Hour Launch Mixer",
+      "category": "business",
+      "start": "2027-01-13T17:30:00-05:00",
+      "end": "2027-01-13T20:00:00-05:00",
+      "venue": "Bar Louie - Plaza on University, 4100 N Alafaya Trail",
+      "area": "UCF / East Orlando",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/young-entrepreneurs-circle-happy-hour-launch-mixer-tickets-2005926571373",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "january-happy-hour-nextgen-orlando-2027-01-13-480-n-wine-bar",
+      "title": "January Happy Hour - NextGen Orlando!",
+      "category": "business",
+      "start": "2027-01-13T17:30:00-05:00",
+      "end": "2027-01-13T19:30:00-05:00",
+      "venue": "480 N Wine Bar, 480 N Orlando Ave Ste 133",
+      "area": "Winter Park",
+      "price": "$15 donation at the door",
+      "url": "https://www.meetup.com/nextgen-orlando-a-professional-networking-group/events/317831428/",
+      "image": "https://secure.meetupstatic.com/photos/event/c/5/b/e/600_537590622.jpeg",
+      "source": "Meetup"
     }
   ]
 }
