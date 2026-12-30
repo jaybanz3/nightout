@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T08:13:32-05:00",
+  "updated": "2026-12-30T14:09:11-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -12,29 +12,6 @@
       "price": "Free",
       "url": "https://thingstodoorl.com/events/frontyard-holiday-festival-2026",
       "source": "Things To Do ORL"
-    },
-    {
-      "id": "downtown-orlando-toastmasters-weekly-meeting-2026-12-30-unionwest",
-      "title": "Master Public Speaking with Downtown Orlando Toastmasters – Weekly Meeting",
-      "category": "business",
-      "start": "2026-12-30T07:30:00-05:00",
-      "end": "2026-12-30T08:45:00-05:00",
-      "venue": "UnionWest (601 W Livingston St, Room 111)",
-      "area": "Downtown Orlando",
-      "price": "Free",
-      "url": "https://www.eventbrite.com/e/master-public-speaking-with-downtown-orlando-toastmasters-weekly-meeting-tickets-1956442414929",
-      "source": "Eventbrite"
-    },
-    {
-      "id": "1-million-cups-orlando-weekly-meetup-2026-12-30-frontline-innovation-studios",
-      "title": "1 Million Cups - Orlando Weekly Meetup",
-      "category": "business",
-      "start": "2026-12-30T08:30:00-05:00",
-      "venue": "Frontline Innovation Studios",
-      "area": "Orlando (Parramore)",
-      "price": "Free",
-      "url": "https://www.meetup.com/1millioncupsorlando/events/",
-      "source": "Meetup"
     },
     {
       "id": "short-form-video-in-2027-use-claude-to-edit-and-repurpose-2026-12-30-online",
@@ -2092,6 +2069,53 @@
       "url": "https://orlandoirl.com/events/wills-pub-larue-alexander-l-a-x-2027-01-13",
       "image": "https://orlandoirl.com/photos/place-wills-pub.jpg",
       "source": "OrlandoIRL"
+    },
+    {
+      "id": "cafecito-conexiones-orlando-2027-01-14-otro-coffee-bar",
+      "title": "Cafecito & Conexiones: Orlando",
+      "category": "business",
+      "start": "2027-01-14T17:30:00-05:00",
+      "end": "2027-01-14T20:30:00-05:00",
+      "venue": "Otro Coffee Bar, 1320 S. Crystal Lake Dr",
+      "area": "Curry Ford West",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/cafecito-conexiones-orlando-tickets-2007317088447",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "women-in-tech-entrepreneurship-orlando-chapter-new-year-happy-hour-2027-01-14-icebar-orlando",
+      "title": "Women in Tech & Entrepreneurship - Orlando Chapter New Year Happy Hour",
+      "category": "business",
+      "start": "2027-01-14T17:30:00-05:00",
+      "end": "2027-01-14T19:30:00-05:00",
+      "venue": "ICEBAR Orlando, 8967 International Dr",
+      "area": "International Drive",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/women-in-tech-entrepreneurship-orlando-chapter-new-year-happy-hour-tickets-2004406122670",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "pink-martini-in-concert-2027-01-14-steinmetz-hall-at-dr-phillips-center",
+      "title": "Pink Martini in Concert",
+      "category": "fun",
+      "start": "2027-01-14T20:00:00-05:00",
+      "venue": "Steinmetz Hall at Dr. Phillips Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.orlandoweekly.com/events//details/pink-martini-in-concert/19810304/2027-01-14T20",
+      "image": "https://orlandoweekly.cityspark.co/socimg/19810304/2027-01-14T20.jpg",
+      "source": "Orlando Weekly"
+    },
+    {
+      "id": "judy-collins-sweet-judy-blue-eyes-farewell-2027-01-14-the-plaza-live",
+      "title": "Judy Collins - Sweet Judy Blue Eyes: Farewell w/ Livingston Taylor",
+      "category": "fun",
+      "start": "2027-01-14T20:00:00-05:00",
+      "venue": "The Plaza Live",
+      "area": "The Milk District",
+      "price": "See link",
+      "url": "https://www.axs.com/events/1414948/judy-collins-sweet-judy-blue-eyes-farewell-tickets",
+      "source": "AXS"
     }
   ]
 }
