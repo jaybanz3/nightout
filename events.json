@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T20:13:00-05:00",
+  "updated": "2026-12-30T08:13:32-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -14,111 +14,6 @@
       "source": "Things To Do ORL"
     },
     {
-      "id": "dazzling-nights-2026-12-29-harry-p-leu-gardens",
-      "title": "Dazzling Nights",
-      "category": "fun",
-      "start": "2026-12-29T17:30:00-05:00",
-      "venue": "Harry P. Leu Gardens",
-      "area": "Orlando",
-      "price": "See link",
-      "url": "https://eventguide.com/orlando/days/2026/12/29.htm",
-      "source": "EventGuide"
-    },
-    {
-      "id": "pop-tarts-bowl-oklahoma-state-vs-clemson-2026-12-29-camping-world-stadium",
-      "title": "Pop-Tarts Bowl: Oklahoma State vs. Clemson",
-      "category": "fun",
-      "start": "2026-12-29T17:30:00-05:00",
-      "venue": "Camping World Stadium",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.campingworldstadium.com/events/detail/pop-tarts-bowl-2026",
-      "image": "https://www.campingworldstadium.com/assets/img/IMG_6892-a147e8c975.jpeg",
-      "source": "Camping World Stadium"
-    },
-    {
-      "id": "asian-lantern-festival-into-the-wild-festival-nights-2026-12-29-central-florida-zoo",
-      "title": "Asian Lantern Festival: Into the Wild - Festival Nights",
-      "category": "fun",
-      "start": "2026-12-29T18:00:00-05:00",
-      "end": "2026-12-29T22:00:00-05:00",
-      "venue": "Central Florida Zoo",
-      "area": "Sanford",
-      "price": "See link",
-      "url": "https://eventguide.com/orlando/days/2026/12/29.htm",
-      "source": "EventGuide"
-    },
-    {
-      "id": "glitz-and-glamour-gala-2026-12-29-coopers-hawk-international-dr",
-      "title": "Glitz & Glamour Gala Wine Club Pairing Dinner",
-      "category": "fun",
-      "start": "2026-12-29T19:00:00-05:00",
-      "end": "2026-12-29T22:00:00-05:00",
-      "venue": "Cooper's Hawk Winery & Restaurant, 8005 International Dr",
-      "area": "International Drive",
-      "price": "$100 per person",
-      "url": "https://www.eventbrite.com/e/1229-orlando-i-drive-fl-glitz-glamour-gala-tickets-2003620643280",
-      "source": "Eventbrite"
-    },
-    {
-      "id": "hannah-stokes-band-2026-12-29-judson-s-live-at-dr-phillips-center",
-      "title": "Hannah Stokes Band",
-      "category": "fun",
-      "start": "2026-12-29T19:00:00-05:00",
-      "venue": "Judson's Live at Dr. Phillips Center",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://orlandoirl.com/events/dpc-hannah-stokes-2026",
-      "source": "OrlandoIRL"
-    },
-    {
-      "id": "orlando-solar-bears-vs-florida-everblades-2026-12-29-kia-center",
-      "title": "Orlando Solar Bears vs. Florida Everblades",
-      "category": "fun",
-      "start": "2026-12-29T19:00:00-05:00",
-      "venue": "Kia Center",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://orlandoirl.com/events/orlando-solar-bears-vs-florida-everblades-2026-12-29",
-      "source": "OrlandoIRL"
-    },
-    {
-      "id": "spikeball-happy-hole-idays-2026-12-29-will-s-pub",
-      "title": "Spikeball: Happy Hole-idays",
-      "category": "fun",
-      "start": "2026-12-29T20:00:00-05:00",
-      "venue": "Will's Pub",
-      "area": "Mills 50",
-      "price": "$14.98",
-      "url": "https://orlandoirl.com/events/wills-pub-spikeball-happy-hole-idays-2026-12-29",
-      "source": "OrlandoIRL"
-    },
-    {
-      "id": "spotlight-tuesday-at-anthem-orlando-2026-12-29-anthem-orlando",
-      "title": "Spotlight Tuesday at Anthem Orlando",
-      "category": "fun",
-      "start": "2026-12-29T20:00:00-05:00",
-      "venue": "Anthem Orlando",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://www.orlandoweekly.com/events//details/spotlight-tuesday-at-anthem-orlando/19790205/2026-12-29T20",
-      "image": "https://orlandoweekly.cityspark.co/socimg/19790205/2026-12-29T20.jpg",
-      "source": "Orlando Weekly"
-    },
-    {
-      "id": "adis-love-fest-new-years-edition-2026-12-29-anthem-orlando",
-      "title": "Adi's Love Fest: New Year's Edition",
-      "category": "fun",
-      "start": "2026-12-29T21:30:00-05:00",
-      "end": "2026-12-30T01:00:00-05:00",
-      "venue": "Anthem Orlando",
-      "area": "Downtown Orlando",
-      "price": "$5",
-      "url": "https://bungalower.com/events/adi-s-love-fest-at-anthem-orlando-tuesday-december-f059461f/",
-      "image": "https://anthemorlando.com/wp-content/uploads/2026/12/adis-love-fest-new-years-edition-drag-show-anthem-orlando-12-29-2026-scaled.jpg",
-      "source": "Bungalower"
-    },
-    {
       "id": "downtown-orlando-toastmasters-weekly-meeting-2026-12-30-unionwest",
       "title": "Master Public Speaking with Downtown Orlando Toastmasters – Weekly Meeting",
       "category": "business",
@@ -128,17 +23,6 @@
       "area": "Downtown Orlando",
       "price": "Free",
       "url": "https://www.eventbrite.com/e/master-public-speaking-with-downtown-orlando-toastmasters-weekly-meeting-tickets-1956442414929",
-      "source": "Eventbrite"
-    },
-    {
-      "id": "referral-networking-meeting-winter-park-area-2026-12-30-369-n-new-york-ave",
-      "title": "Referral Networking Meeting Winter Park Area",
-      "category": "business",
-      "start": "2026-12-30T07:45:00-05:00",
-      "venue": "369 N New York Ave",
-      "area": "Winter Park",
-      "price": "See link",
-      "url": "https://www.eventbrite.com/e/referral-networking-meeting-winter-park-area-tickets-530816896627",
       "source": "Eventbrite"
     },
     {
@@ -186,6 +70,43 @@
       "price": "See link",
       "url": "https://www.concertaddicts.com/new/concert-event-listings/usa/orlando-area/eternal-nye--orlando-amphitheater-at-the-central-florida-fair--2026-12-30--17FOv0G6CkpI33X/",
       "source": "Concert Addicts"
+    },
+    {
+      "id": "follow-the-smoke-bbq-at-digress-wine-2026-12-30-digress-wine",
+      "title": "Follow the Smoke BBQ at Digress Wine",
+      "category": "fun",
+      "start": "2026-12-30T17:00:00-05:00",
+      "end": "2026-12-30T21:00:00-05:00",
+      "venue": "Digress Wine",
+      "area": "College Park",
+      "price": "See link",
+      "url": "https://orlandoirl.com/events/follow-the-smoke-bbq-at-digress-wine-2026",
+      "image": "https://orlandoirl.com/share/events/follow-the-smoke-bbq-at-digress-wine-2026.jpg",
+      "source": "OrlandoIRL"
+    },
+    {
+      "id": "dazzling-nights-at-leu-gardens-2026-12-30-harry-p-leu-gardens",
+      "title": "Dazzling Nights at Leu Gardens",
+      "category": "fun",
+      "start": "2026-12-30T17:30:00-05:00",
+      "venue": "Harry P. Leu Gardens",
+      "area": "Audubon Park",
+      "price": "$35",
+      "url": "https://orlandoirl.com/events/dazzling-nights-leu-gardens-2026",
+      "image": "https://orlandoirl.com/photos/place-leu-gardens.jpg",
+      "source": "OrlandoIRL"
+    },
+    {
+      "id": "werwulf-35mm-engagement-2026-12-30-enzian-theater",
+      "title": "Werwulf: 35mm Engagement",
+      "category": "fun",
+      "start": "2026-12-30T18:15:00-05:00",
+      "venue": "Enzian Theater",
+      "area": "Maitland",
+      "price": "See link",
+      "url": "https://orlandoirl.com/events/werwulf-35mm-enzian-2026-1815",
+      "image": "https://orlandoirl.com/share/events/werwulf-35mm-enzian-2026-1815.jpg",
+      "source": "OrlandoIRL"
     },
     {
       "id": "don-soledad-group-featuring-laura-pirela-2026-12-30-judson-s-live-at-dr-phillips-center",
@@ -1007,6 +928,19 @@
       "source": "Orlando AI Events"
     },
     {
+      "id": "cocktails-and-connections-lunch-edition-2027-01-05-citrus-club",
+      "title": "Cocktails and Connections - Lunch Edition",
+      "category": "business",
+      "start": "2027-01-05T12:00:00-05:00",
+      "end": "2027-01-05T13:30:00-05:00",
+      "venue": "Citrus Club",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.meetup.com/cocktails-connections-orlando/events/318007390/",
+      "image": "https://secure-content.meetupstatic.com/images/classic-events/536470959/676x676.jpg",
+      "source": "Meetup"
+    },
+    {
       "id": "musical-insights-demons-and-destiny-2027-01-05-the-plaza-live",
       "title": "Musical Insights: \"Demons & Destiny\" Tchaikovsky's 4th Symphony with Eric Jacobsen",
       "category": "fun",
@@ -1190,6 +1124,19 @@
       "source": "Savoy Orlando"
     },
     {
+      "id": "orlando-career-fair-2027-01-07-doubletree-by-hilton-orlando-downtown",
+      "title": "Orlando Career Fair",
+      "category": "business",
+      "start": "2027-01-07T09:30:00-05:00",
+      "end": "2027-01-07T12:30:00-05:00",
+      "venue": "DoubleTree by Hilton Orlando Downtown",
+      "area": "Downtown Orlando",
+      "price": "Free",
+      "url": "https://www.eventbrite.com/e/orlando-career-fair-tickets-2007211206752",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200033730%2F3011764357906%2F1%2Foriginal.20261218-130914?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=3d83d0357047059b9a379b24669d7e33",
+      "source": "Eventbrite"
+    },
+    {
       "id": "w-park-national-title-ai-real-estate-ce-by-craig-grant-2027-01-07-mpire-financial",
       "title": "W. Park National Title presents AI & Real Estate CE by Craig Grant",
       "category": "business",
@@ -1310,6 +1257,31 @@
       "source": "Orlando AI Events"
     },
     {
+      "id": "sistemas-que-trabajan-por-ti-taller-gratis-para-agentes-de-real-estate-2027-01-08-orlando-public-library",
+      "title": "Sistemas que Trabajan por Ti: Taller Gratis para Agentes de Real Estate",
+      "category": "business",
+      "start": "2027-01-08T10:30:00-05:00",
+      "end": "2027-01-08T12:00:00-05:00",
+      "venue": "Orlando Public Library",
+      "area": "Downtown Orlando",
+      "price": "Free",
+      "url": "https://www.eventbrite.com/e/sistemas-que-trabajan-por-ti-taller-gratis-para-agentes-de-real-estate-tickets-2006859959161",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "winter-park-join-us-for-outrageous-connection-growth-and-networking-too-2027-01-08-bar-louie",
+      "title": "WINTER PARK: Join us for outrageous connection, growth and networking too!",
+      "category": "business",
+      "start": "2027-01-08T11:30:00-05:00",
+      "end": "2027-01-08T13:30:00-05:00",
+      "venue": "Bar Louie",
+      "area": "Winter Park",
+      "price": "See link",
+      "url": "https://www.meetup.com/powerfulwomennetworking/events/317810944/",
+      "image": "https://secure-content.meetupstatic.com/images/classic-events/533150023/676x676.jpg",
+      "source": "Meetup"
+    },
+    {
       "id": "accelerators-networking-event-january-2027-2027-01-08-online",
       "title": "Accelerators Networking Event - January 2027",
       "category": "business",
@@ -1399,6 +1371,19 @@
       "price": "From $45",
       "url": "https://orlandoshowguide.com/calendar/2027-01/",
       "source": "Orlando Show Guide"
+    },
+    {
+      "id": "my-rei-local-leveraging-ai-for-your-real-estate-business-2027-01-09-501-s-new-york-ave-suite-200",
+      "title": "My REI Local: Leveraging AI for Your Real Estate Business",
+      "category": "business",
+      "start": "2027-01-09T09:00:00-05:00",
+      "end": "2027-01-09T11:00:00-05:00",
+      "venue": "501 S New York Ave suite 200",
+      "area": "Winter Park",
+      "price": "Free",
+      "url": "https://www.eventbrite.com/e/my-rei-local-leveraging-ai-for-your-real-estate-business-tickets-2007757482678",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F663295009%2F1076766972993%2F1%2Foriginal.20231226-131313?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C22%2C1640%2C820&s=f44798d71972d5666083722770651103",
+      "source": "Eventbrite"
     },
     {
       "id": "2027-kickoff-beyond-the-moment-build-whats-next-2027-01-09-parramore",
@@ -1658,6 +1643,19 @@
       "source": "Eventbrite"
     },
     {
+      "id": "the-so-pretty-experience-makeup-beauty-and-networking-2027-01-10-9715-stanza-wy",
+      "title": "The So Pretty Experience: Makeup, Beauty & Networking",
+      "category": "fun",
+      "start": "2027-01-10T12:00:00-05:00",
+      "end": "2027-01-10T15:30:00-05:00",
+      "venue": "9715 Stanza Wy",
+      "area": "Orlando",
+      "price": "$257.67",
+      "url": "https://www.eventbrite.com/e/the-so-pretty-experience-makeup-beauty-networking-tickets-2005576355869",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198834989%2F444418208342%2F1%2Foriginal.20261128-184234?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.497&fp-y=0.281&s=2f79aed8c7cb31e8af0777708426c195",
+      "source": "Eventbrite"
+    },
+    {
       "id": "first-light-2027-01-10-plaza-live-theatre",
       "title": "First Light (Chance 2 Dance)",
       "category": "fun",
@@ -1768,6 +1766,18 @@
       "source": "Orlando FL Concerts"
     },
     {
+      "id": "small-business-enterprise-certification-workshop-2027-01-11-national-entrepreneur-center",
+      "title": "Small Business Enterprise Certification Workshop",
+      "category": "business",
+      "start": "2027-01-11T10:00:00-05:00",
+      "venue": "National Entrepreneur Center",
+      "area": "Parramore",
+      "price": "See link",
+      "url": "https://orlandoirl.com/events/small-business-enterprise-certification-workshop-1000",
+      "image": "https://orlandoirl.com/share/events/small-business-enterprise-certification-workshop-1000.jpg",
+      "source": "OrlandoIRL"
+    },
+    {
       "id": "local-live-mondays-2027-01-11-blue-martini-orlando",
       "title": "Local & Live Mondays",
       "category": "fun",
@@ -1780,6 +1790,18 @@
       "source": "Blue Martini Orlando"
     },
     {
+      "id": "gro-run-club-monday-run-2027-01-11-lake-lorna-doone-park",
+      "title": "GRO Run Club Monday Run",
+      "category": "fun",
+      "start": "2027-01-11T18:45:00-05:00",
+      "venue": "Lake Lorna Doone Park",
+      "area": "Parramore",
+      "price": "Free",
+      "url": "https://orlandoirl.com/events/gro-run-club-mondays",
+      "image": "https://orlandoirl.com/share/events/gro-run-club-mondays.jpg",
+      "source": "OrlandoIRL"
+    },
+    {
       "id": "orlando-solar-bears-vs-florida-everblades-2027-01-11-kia-center",
       "title": "Orlando Solar Bears vs. Florida Everblades",
       "category": "fun",
@@ -1789,6 +1811,19 @@
       "price": "From $34",
       "url": "https://orlandoshowguide.com/event/orlando-solar-bears-vs-florida-everblades-january-11-2027/",
       "source": "Orlando Show Guide"
+    },
+    {
+      "id": "texas-hold-em-mondays-at-ivanhoe-park-brewing-2027-01-11-ivanhoe-park-brewing-company",
+      "title": "Texas Hold ’Em Mondays at Ivanhoe Park Brewing",
+      "category": "fun",
+      "start": "2027-01-11T19:00:00-05:00",
+      "end": "2027-01-11T22:00:00-05:00",
+      "venue": "Ivanhoe Park Brewing Company",
+      "area": "Ivanhoe Village",
+      "price": "Free",
+      "url": "https://orlandoirl.com/events/ivanhoe-park-brewing-texas-hold-em-2027-01-11",
+      "image": "https://orlandoirl.com/share/events/ivanhoe-park-brewing-texas-hold-em-2027-01-11.jpg",
+      "source": "OrlandoIRL"
     },
     {
       "id": "come-what-may-a-tribute-to-moulin-rouge-the-greatest-showman-other-movie-musicals-2027-01-11-garden-theatre",
@@ -1886,6 +1921,32 @@
       "source": "Orlando Show Guide"
     },
     {
+      "id": "orlando-wealth-and-investing-january-meetup-2027-01-12-the-glass-knife",
+      "title": "Orlando Wealth & Investing — January Meetup",
+      "category": "business",
+      "start": "2027-01-12T18:30:00-05:00",
+      "end": "2027-01-12T20:00:00-05:00",
+      "venue": "The Glass Knife",
+      "area": "Winter Park",
+      "price": "See link",
+      "url": "https://www.meetup.com/orlando-gain-freedom-from-time-money-meetup-group/events/317821363/",
+      "image": "https://secure-content.meetupstatic.com/images/classic-events/534796986/676x676.jpg",
+      "source": "Meetup"
+    },
+    {
+      "id": "coffee-and-wordpress-at-foxtail-coffee-howell-branch-2027-01-13-foxtail-coffee-howell-branch",
+      "title": "Coffee & WordPress at Foxtail Coffee - Howell Branch",
+      "category": "business",
+      "start": "2027-01-13T09:30:00-05:00",
+      "end": "2027-01-13T11:00:00-05:00",
+      "venue": "Foxtail Coffee - Howell Branch",
+      "area": "Winter Park",
+      "price": "See link",
+      "url": "https://www.meetup.com/wordpress-orlando/events/315151282/",
+      "image": "https://secure-content.meetupstatic.com/images/classic-events/509649261/676x676.jpg",
+      "source": "Meetup"
+    },
+    {
       "id": "young-entrepreneurs-circle-happy-hour-launch-mixer-2027-01-13-bar-louie-plaza-on-university",
       "title": "Young Entrepreneurs Circle: Happy Hour Launch Mixer",
       "category": "business",
@@ -1909,6 +1970,128 @@
       "url": "https://www.meetup.com/nextgen-orlando-a-professional-networking-group/events/317831428/",
       "image": "https://secure.meetupstatic.com/photos/event/c/5/b/e/600_537590622.jpeg",
       "source": "Meetup"
+    },
+    {
+      "id": "cash-flow-breakfast-club-orlando-fl-brandon-turners-club-2027-01-13-winter-park-community-center",
+      "title": "Cash-Flow Breakfast Club Orlando FL | Brandon Turner's Club",
+      "category": "business",
+      "start": "2027-01-13T17:45:00-05:00",
+      "end": "2027-01-13T21:00:00-05:00",
+      "venue": "Winter Park Community Center",
+      "area": "Winter Park",
+      "price": "Free",
+      "url": "https://www.eventbrite.com/e/cash-flow-breakfast-club-orlando-fl-brandon-turners-club-tickets-2004843278214",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197982700%2F3016621509622%2F1%2Foriginal.20261114-171125?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=f6f1f905adc8eec3fb013b74d39cd121",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "odevs-and-aws-kick-off-2027-2027-01-13-bush-science-center-rollins-college",
+      "title": "ODevs & AWS - kick off 2027!",
+      "category": "business",
+      "start": "2027-01-13T18:00:00-05:00",
+      "end": "2027-01-13T21:00:00-05:00",
+      "venue": "Bush Science Center, Rollins College",
+      "area": "Winter Park",
+      "price": "See link",
+      "url": "https://www.meetup.com/orlandodevs/events/317834814/",
+      "image": "https://secure-content.meetupstatic.com/images/classic-events/484686197/676x676.jpg",
+      "source": "Meetup"
+    },
+    {
+      "id": "percaso-2027-01-13-the-abbey",
+      "title": "Percaso",
+      "category": "fun",
+      "start": "2027-01-13T19:00:00-05:00",
+      "venue": "The Abbey",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://orlandoirl.com/events/percaso-abbey-2027",
+      "image": "https://orlandoirl.com/share/events/percaso-abbey-2027.jpg",
+      "source": "OrlandoIRL"
+    },
+    {
+      "id": "ryan-devlin-quartet-2027-01-13-judsons-live-at-dr-phillips-center",
+      "title": "Ryan Devlin Quartet",
+      "category": "fun",
+      "start": "2027-01-13T19:00:00-05:00",
+      "venue": "Judson's Live at Dr. Phillips Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://orlandoirl.com/events/dpc-ryan-devlin-quartet-2027",
+      "image": "https://orlandoirl.com/photos/place-dr-phillips-center.jpg",
+      "source": "OrlandoIRL"
+    },
+    {
+      "id": "orlando-solar-bears-vs-jacksonville-icemen-2027-01-13-kia-center",
+      "title": "Orlando Solar Bears vs. Jacksonville Icemen",
+      "category": "fun",
+      "start": "2027-01-13T19:00:00-05:00",
+      "venue": "Kia Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://orlandoirl.com/events/orlando-solar-bears-vs-jacksonville-icemen-2027-01-13",
+      "image": "https://orlandoirl.com/photos/place-kia-center.jpg",
+      "source": "OrlandoIRL"
+    },
+    {
+      "id": "richard-iii-the-bottled-spider-2027-01-13-orlando-shakes",
+      "title": "Richard III: The Bottled Spider",
+      "category": "fun",
+      "start": "2027-01-13T19:30:00-05:00",
+      "venue": "Orlando Shakes",
+      "area": "Orlando",
+      "price": "See link",
+      "url": "https://orlandoirl.com/events/richard-iii-orlando-shakes-2027-1930",
+      "image": "https://orlandoirl.com/share/events/richard-iii-orlando-shakes-2027-1930.jpg",
+      "source": "OrlandoIRL"
+    },
+    {
+      "id": "jazz-jam-2027-01-13-timucua-arts-foundation",
+      "title": "Jazz Jam",
+      "category": "fun",
+      "start": "2027-01-13T19:30:00-05:00",
+      "venue": "Timucua Arts Foundation",
+      "area": "Orlando",
+      "price": "See link",
+      "url": "https://orlandoirl.com/events/jazz-jam-2027",
+      "image": "https://orlandoirl.com/share/events/jazz-jam-2027.jpg",
+      "source": "OrlandoIRL"
+    },
+    {
+      "id": "wicked-2027-01-13-walt-disney-theater-at-dr-phillips-center",
+      "title": "Wicked",
+      "category": "fun",
+      "start": "2027-01-13T19:30:00-05:00",
+      "venue": "Walt Disney Theater at Dr. Phillips Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://orlandoirl.com/events/wicked-2027-1930",
+      "image": "https://orlandoirl.com/photos/place-dr-phillips-center.jpg",
+      "source": "OrlandoIRL"
+    },
+    {
+      "id": "ucf-mens-basketball-vs-baylor-2027-01-13-addition-financial-arena",
+      "title": "UCF Men’s Basketball vs. Baylor",
+      "category": "fun",
+      "start": "2027-01-13T20:00:00-05:00",
+      "venue": "Addition Financial Arena",
+      "area": "UCF",
+      "price": "See link",
+      "url": "https://orlandoirl.com/events/ucf-men-s-basketball-vs-baylor-2027-01-13",
+      "image": "https://orlandoirl.com/photos/place-addition-financial-arena.jpg",
+      "source": "OrlandoIRL"
+    },
+    {
+      "id": "larue-alexander-l-a-x-2027-01-13-wills-pub",
+      "title": "LaRue/Alexander: L.A.X.",
+      "category": "fun",
+      "start": "2027-01-13T20:00:00-05:00",
+      "venue": "Will’s Pub",
+      "area": "Mills 50",
+      "price": "See link",
+      "url": "https://orlandoirl.com/events/wills-pub-larue-alexander-l-a-x-2027-01-13",
+      "image": "https://orlandoirl.com/photos/place-wills-pub.jpg",
+      "source": "OrlandoIRL"
     }
   ]
 }
