@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T08:13:30-05:00",
+  "updated": "2026-12-31T14:08:10-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -1952,6 +1952,18 @@
       "source": "OrlandoIRL"
     },
     {
+      "title": "Cre8tive Con OTR Orlando",
+      "category": "business",
+      "start": "2027-01-14T13:00:00-05:00",
+      "end": "2027-01-14T18:00:00-05:00",
+      "venue": "Secret Office Studio (SOS)",
+      "area": "Orlando",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/cre8tive-con-otr-orlando-tickets-2002967174738",
+      "source": "Eventbrite",
+      "id": "cre8tive-con-otr-orlando-2027-01-14-secret-office-studio"
+    },
+    {
       "id": "cafecito-conexiones-orlando-2027-01-14-otro-coffee-bar",
       "title": "Cafecito & Conexiones: Orlando",
       "category": "business",
@@ -1974,6 +1986,18 @@
       "price": "See link",
       "url": "https://www.eventbrite.com/e/women-in-tech-entrepreneurship-orlando-chapter-new-year-happy-hour-tickets-2004406122670",
       "source": "Eventbrite"
+    },
+    {
+      "title": "Thornton Park District 2nd Thursday Wine & Art Walk",
+      "category": "fun",
+      "start": "2027-01-14T18:30:00-05:00",
+      "end": "2027-01-14T21:30:00-05:00",
+      "venue": "Thornton Park District (check-in at Koffee Sutra, 707 E Washington St)",
+      "area": "Thornton Park / Downtown Orlando",
+      "price": "$10 early bird, $15 pre-sale, $20 day of",
+      "url": "https://www.eventbrite.com/e/thornton-park-district-2nd-thursday-wine-art-walk-tickets-2007665143489",
+      "source": "Eventbrite",
+      "id": "thornton-park-district-2nd-thursday-wine-art-walk-2027-01-14-thornton-park-district"
     },
     {
       "id": "ari-cecil-alexander-quartet-2027-01-14-judson-s-live-at-dr-phillips-center",
@@ -2073,6 +2097,17 @@
       "price": "See link",
       "url": "https://www.axs.com/events/1418403/felipe-esparza-tickets",
       "source": "AXS"
+    },
+    {
+      "title": "Emo Nite",
+      "category": "fun",
+      "start": "2027-01-15T21:00:00-05:00",
+      "venue": "The Beacham, 46 N Orange Ave",
+      "area": "Downtown Orlando",
+      "price": "From $46 before fees",
+      "url": "https://orlando-events.com/tickets/emo-nite-orlando-the-beacham-friday-january-15-2027-9-00-pm/",
+      "source": "Orlando Events",
+      "id": "emo-nite-2027-01-15-the-beacham"
     }
   ]
 }
