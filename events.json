@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T08:25:00-05:00",
+  "updated": "2027-01-01T14:16:00-05:00",
   "events": [
     {
       "id": "tke-x-celine-presents-new-years-day-fitness-rave-2027-01-01-celine-orlando",
@@ -1854,6 +1854,17 @@
       "source": "Fever"
     },
     {
+      "id": "tyreek-mcdole-live-in-orlando-2027-01-15-judsons-live-at-dr-phillips-center",
+      "title": "Tyreek McDole Live in Orlando",
+      "category": "fun",
+      "start": "2027-01-15T18:30:00-05:00",
+      "venue": "Judson's Live at Dr. Phillips Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://bungalower.com/events/events/tyreek-mcdole-live-in-orlando-dr-phillips-center-b1caa2e8/",
+      "source": "Bungalower"
+    },
+    {
       "id": "infected-mushroom-2027-01-15-house-of-blues-orlando",
       "title": "Infected Mushroom",
       "category": "fun",
@@ -1898,6 +1909,30 @@
       "source": "Vivid Seats"
     },
     {
+      "id": "hills-celine-orlando-2027-01-15-celine-orlando-22-s-magnolia-ave",
+      "title": "HILLS @ Celine Orlando",
+      "category": "fun",
+      "start": "2027-01-15T22:00:00-05:00",
+      "end": "2027-01-16T02:00:00-05:00",
+      "venue": "Celine Orlando, 22 S Magnolia Ave",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/hills-celine-orlando-tickets-2005033474095",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "mason-jennings-2027-01-16-judsons-live-at-dr-phillips-center",
+      "title": "Mason Jennings",
+      "category": "fun",
+      "start": "2027-01-16T17:00:00-05:00",
+      "venue": "Judson's Live at Dr. Phillips Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://drphillipscenter.org/show/mason-jennings-cq21",
+      "image": "https://img.drphillipscenter.org/eQL3d_p6LhlxcuY75dVie1egIaSLgT8Lt5a-3Os19oA/c:4002:2101:fp:0.5:0.33/s:1200:630:1/aHR0cHM6Ly9kcnBoaWxsaXBzY2VudGVyLm9yZy8vY21zX2ZpbGVzL3N5c3RlbS9pbWFnZXMvaW1nNjE4Ml9vcmlnLmpwZw",
+      "source": "Dr. Phillips Center"
+    },
+    {
       "id": "cosmic-concerts-laser-genesis-prince-pink-floyd-2027-01-16-orlando-science-center",
       "title": "Cosmic Concerts: Laser Genesis, Prince & Pink Floyd",
       "category": "fun",
@@ -1909,6 +1944,29 @@
       "url": "https://www.osc.org/event/cosmic-concerts-2027/",
       "image": "https://www.osc.org/wp-content/uploads/2026/08/CosmicConcerts_Tickets_1920x1080.jpg",
       "source": "Orlando Science Center"
+    },
+    {
+      "id": "global-anthem-pop-it-with-jose-ruiz-2027-01-16-anthem-orlando-100-n-orange-ave",
+      "title": "Global Anthem: Pop It with Jose Ruiz",
+      "category": "fun",
+      "start": "2027-01-16T21:00:00-05:00",
+      "end": "2027-01-17T02:45:00-05:00",
+      "venue": "Anthem Orlando, 100 N Orange Ave",
+      "area": "Downtown Orlando",
+      "price": "$0–$20 (21+)",
+      "url": "https://www.eventbrite.com/e/global-anthem-pop-it-with-jose-ruiz-at-anthem-orlando-tickets-2005716569251",
+      "source": "Eventbrite"
+    },
+    {
+      "id": "jonathan-scales-fourchestra-2027-01-16-judsons-live-at-dr-phillips-center",
+      "title": "Jonathan Scales Fourchestra",
+      "category": "fun",
+      "start": "2027-01-16T21:00:00-05:00",
+      "venue": "Judson's Live at Dr. Phillips Center",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://drphillipscenter.org/show/jonathan-scales-fourchestra-f5pq",
+      "source": "Dr. Phillips Center"
     }
   ]
 }
