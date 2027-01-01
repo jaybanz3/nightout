@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T14:08:10-05:00",
+  "updated": "2026-12-31T20:14:07-05:00",
   "events": [
     {
       "id": "frontyard-holiday-festival-2026-11-27-dr-phillips-center",
@@ -360,6 +360,17 @@
       "price": "See link",
       "url": "https://www.eventbrite.com/e/lostboyjay-celine-orlando-rooftop-tickets-2004821750825",
       "source": "Eventbrite"
+    },
+    {
+      "id": "citrus-bowl-fan-fest-2027-01-02-tinker-field",
+      "title": "Citrus Bowl Fan Fest",
+      "category": "fun",
+      "start": "2027-01-02T08:00:00-05:00",
+      "venue": "Tinker Field",
+      "area": "Camping World Stadium / West Orlando",
+      "price": "Free",
+      "url": "https://www.citrusbowlorlando.com/event/fanfest/",
+      "source": "Ethos Citrus Bowl"
     },
     {
       "id": "repticon-orlando-2027-01-02-central-florida-fair",
@@ -2108,6 +2119,19 @@
       "url": "https://orlando-events.com/tickets/emo-nite-orlando-the-beacham-friday-january-15-2027-9-00-pm/",
       "source": "Orlando Events",
       "id": "emo-nite-2027-01-15-the-beacham"
+    },
+    {
+      "id": "cosmic-concerts-laser-genesis-prince-pink-floyd-2027-01-16-orlando-science-center",
+      "title": "Cosmic Concerts: Laser Genesis, Prince & Pink Floyd",
+      "category": "fun",
+      "start": "2027-01-16T18:00:00-05:00",
+      "end": "2027-01-16T22:00:00-05:00",
+      "venue": "Orlando Science Center",
+      "area": "Loch Haven Park",
+      "price": "$15 per show",
+      "url": "https://www.osc.org/event/cosmic-concerts-2027/",
+      "image": "https://www.osc.org/wp-content/uploads/2026/08/CosmicConcerts_Tickets_1920x1080.jpg",
+      "source": "Orlando Science Center"
     }
   ]
 }
