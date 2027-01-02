@@ -1,17 +1,6 @@
 {
-  "updated": "2027-01-01T14:16:00-05:00",
+  "updated": "2027-01-01T20:11:00-05:00",
   "events": [
-    {
-      "id": "tke-x-celine-presents-new-years-day-fitness-rave-2027-01-01-celine-orlando",
-      "title": "TKE x CELINE Presents: New Year's Day Fitness Rave",
-      "category": "fun",
-      "start": "2027-01-01T12:30:00-05:00",
-      "venue": "Celine Orlando",
-      "area": "Downtown Orlando",
-      "price": "$28.79–$51.47",
-      "url": "https://bungalower.com/events/tke-x-celine-presents-new-year-s-day-fitness-rave-be1865fd/",
-      "source": "Bungalower"
-    },
     {
       "id": "wall-street-plaza-rolling-2027-01-01-wall-street-plaza",
       "title": "Wall Street Plaza Rolling",
@@ -35,17 +24,6 @@
       "price": "See link",
       "url": "https://www.eventbrite.com/e/gorgeous-first-fridays-day-one-tickets-2005723988442",
       "source": "Eventbrite"
-    },
-    {
-      "id": "orlando-solar-bears-vs-south-carolina-stingrays-2027-01-01-kia-center",
-      "title": "Orlando Solar Bears vs. South Carolina Stingrays",
-      "category": "fun",
-      "start": "2027-01-01T19:00:00-05:00",
-      "venue": "Kia Center",
-      "area": "Downtown Orlando",
-      "price": "See link",
-      "url": "https://orlandoshowguide.com/calendar/2027-01/",
-      "source": "Orlando Show Guide"
     },
     {
       "id": "1st-day-out-new-year-s-day-celebration-2027-in-orlando-2027-01-01-euphoria-downtown-orlando",
@@ -1865,6 +1843,17 @@
       "source": "Bungalower"
     },
     {
+      "id": "the-jazz-room-a-journey-to-the-heart-of-new-orleans-2027-01-15-the-abbey",
+      "title": "The Jazz Room – A Journey to the Heart of New Orleans",
+      "category": "fun",
+      "start": "2027-01-15T18:30:00-05:00",
+      "venue": "The Abbey",
+      "area": "Downtown Orlando",
+      "price": "See link",
+      "url": "https://www.orlandomagazine.com/orlando-event-calendar-for-january-2027/",
+      "source": "Orlando Magazine"
+    },
+    {
       "id": "infected-mushroom-2027-01-15-house-of-blues-orlando",
       "title": "Infected Mushroom",
       "category": "fun",
@@ -1921,6 +1910,18 @@
       "source": "Eventbrite"
     },
     {
+      "id": "vision-brunch-a-2027-success-planning-workshop-2027-01-16-even-hotel-orlando-universal-blvd",
+      "title": "Vision Brunch: A 2027 Success Planning Workshop",
+      "category": "business",
+      "start": "2027-01-16T11:00:00-05:00",
+      "end": "2027-01-16T16:00:00-05:00",
+      "venue": "EVEN Hotel Orlando Universal Blvd",
+      "area": "Universal / I-Drive",
+      "price": "See link",
+      "url": "https://www.eventbrite.com/e/vision-brunch-a-2027-success-planning-workshop-tickets-2007030644686",
+      "source": "Eventbrite"
+    },
+    {
       "id": "mason-jennings-2027-01-16-judsons-live-at-dr-phillips-center",
       "title": "Mason Jennings",
       "category": "fun",
@@ -1944,6 +1945,17 @@
       "url": "https://www.osc.org/event/cosmic-concerts-2027/",
       "image": "https://www.osc.org/wp-content/uploads/2026/08/CosmicConcerts_Tickets_1920x1080.jpg",
       "source": "Orlando Science Center"
+    },
+    {
+      "id": "sister-hazel-with-dyer-davis-2027-01-16-house-of-blues-orlando",
+      "title": "Sister Hazel with Dyer Davis",
+      "category": "fun",
+      "start": "2027-01-16T19:00:00-05:00",
+      "venue": "House of Blues Orlando",
+      "area": "Disney Springs / Lake Buena Vista",
+      "price": "See link",
+      "url": "https://www.bandsintown.com/e/1040737608-sister-hazel-at-house-of-blues-orlando",
+      "source": "Bandsintown"
     },
     {
       "id": "global-anthem-pop-it-with-jose-ruiz-2027-01-16-anthem-orlando-100-n-orange-ave",
